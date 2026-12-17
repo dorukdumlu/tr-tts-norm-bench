@@ -1,0 +1,892 @@
+{
+ "ctrl-bir-saniye-wavenet-e": {
+  "final": "1 saniye",
+  "final_before_close": "1 saniye",
+  "longest_interim": "",
+  "audio_end_s": 1.93,
+  "closed_at_s": 10.0,
+  "finals": [
+   [
+    3.25,
+    "1 saniye",
+    0.881
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.0,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    2.57,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "ctrl-cough+evet-standard-a": {
+  "final": "evet",
+  "final_before_close": "evet",
+  "longest_interim": "",
+  "audio_end_s": 6.68,
+  "closed_at_s": 14.7,
+  "finals": [
+   [
+    7.75,
+    "evet",
+    0.996
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    6.12,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    7.27,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "ctrl-cough+evet-wavenet-c": {
+  "final": "evet",
+  "final_before_close": "evet",
+  "longest_interim": "",
+  "audio_end_s": 12.15,
+  "closed_at_s": 20.2,
+  "finals": [
+   [
+    14.13,
+    "evet",
+    0.991
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    11.44,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    13.24,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "ctrl-evet-wavenet-c": {
+  "final": "evet",
+  "final_before_close": "evet",
+  "longest_interim": "",
+  "audio_end_s": 1.66,
+  "closed_at_s": 9.7,
+  "finals": [
+   [
+    3.48,
+    "evet",
+    0.998
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.04,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    2.81,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "ctrl-evet-wavenet-e": {
+  "final": "evet",
+  "final_before_close": "evet",
+  "longest_interim": "",
+  "audio_end_s": 1.6,
+  "closed_at_s": 9.7,
+  "finals": [
+   [
+    3.29,
+    "evet",
+    0.996
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.25,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    2.72,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "ctrl-tamam-standard-b": {
+  "final": "tamam",
+  "final_before_close": "tamam",
+  "longest_interim": "",
+  "audio_end_s": 1.63,
+  "closed_at_s": 9.7,
+  "finals": [
+   [
+    3.8,
+    "tamam",
+    0.995
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.2,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    3.21,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "env-breathing-2-95567-A-23": {
+  "final": "hı hı hı hı hı",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 5.0,
+  "closed_at_s": 13.0,
+  "finals": [
+   [
+    17.8,
+    "hı hı hı hı hı",
+    0.989
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "env-can_opening-3-148932-A-34": {
+  "final": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 5.0,
+  "closed_at_s": 13.0,
+  "finals": [
+   [
+    17.98,
+    "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100",
+    0.992
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "env-car_horn-3-146697-A-43": {
+  "final": "bir dakika",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 5.0,
+  "closed_at_s": 13.0,
+  "finals": [
+   [
+    14.01,
+    "bir dakika",
+    0.641
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "env-clock_tick-1-48413-A-38": {
+  "final": "bir dakika",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 5.0,
+  "closed_at_s": 13.0,
+  "finals": [
+   [
+    13.91,
+    "bir dakika",
+    0.638
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "env-coughing-4-154443-A-24": {
+  "final": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 5.0,
+  "closed_at_s": 13.0,
+  "finals": [
+   [
+    16.42,
+    "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100",
+    0.993
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "env-crying_baby-3-151081-B-20": {
+  "final": "ah ah",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 5.0,
+  "closed_at_s": 13.0,
+  "finals": [
+   [
+    13.78,
+    "ah ah",
+    0.901
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "env-dog-1-97392-A-0": {
+  "final": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 5.0,
+  "closed_at_s": 13.0,
+  "finals": [
+   [
+    18.1,
+    "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100",
+    0.994
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "env-door_wood_creaks-4-160036-B-33": {
+  "final": "ne ne ne ne ne ne",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 5.0,
+  "closed_at_s": 13.0,
+  "finals": [
+   [
+    14.14,
+    "ne ne ne ne ne ne",
+    0.813
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "env-door_wood_knock-4-188878-A-30": {
+  "final": "bir de buraya bir tane daha koyalım",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 5.0,
+  "closed_at_s": 13.0,
+  "finals": [
+   [
+    13.84,
+    "bir de buraya bir tane daha koyalım",
+    0.836
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "env-drinking_sipping-1-37226-A-29": {
+  "final": "bir de buraya bir tane daha koyalım",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 5.0,
+  "closed_at_s": 13.0,
+  "finals": [
+   [
+    14.17,
+    "bir de buraya bir tane daha koyalım",
+    0.847
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "env-engine-3-119455-A-44": {
+  "final": "bir de buraya bir tane daha koyalım",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 5.0,
+  "closed_at_s": 13.0,
+  "finals": [
+   [
+    13.82,
+    "bir de buraya bir tane daha koyalım",
+    0.862
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "env-footsteps-2-209477-A-25": {
+  "final": "bir dakika",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 5.0,
+  "closed_at_s": 13.0,
+  "finals": [
+   [
+    13.75,
+    "bir dakika",
+    0.636
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "env-keyboard_typing-2-118459-B-32": {
+  "final": "bir dakika",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 5.0,
+  "closed_at_s": 13.0,
+  "finals": [
+   [
+    14.26,
+    "bir dakika",
+    0.629
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "env-mouse_click-3-155556-A-31": {
+  "final": "bir de buraya bir tane daha koyalım",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 5.0,
+  "closed_at_s": 13.0,
+  "finals": [
+   [
+    14.37,
+    "bir de buraya bir tane daha koyalım",
+    0.827
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "env-pouring_water-1-51433-A-17": {
+  "final": "bir de buraya bir tane daha koyalım",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 5.0,
+  "closed_at_s": 13.0,
+  "finals": [
+   [
+    13.81,
+    "bir de buraya bir tane daha koyalım",
+    0.873
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "env-rain-3-143929-A-10": {
+  "final": "bir dakika",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 5.0,
+  "closed_at_s": 13.0,
+  "finals": [
+   [
+    14.32,
+    "bir dakika",
+    0.603
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "env-siren-4-90014-B-42": {
+  "final": "bir de buraya bir tane daha koyalım",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 5.0,
+  "closed_at_s": 13.0,
+  "finals": [
+   [
+    13.85,
+    "bir de buraya bir tane daha koyalım",
+    0.863
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "env-sneezing-5-221518-A-21": {
+  "final": "bir de buraya bir tane daha koyalım",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 5.0,
+  "closed_at_s": 13.0,
+  "finals": [
+   [
+    13.83,
+    "bir de buraya bir tane daha koyalım",
+    0.779
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "env-snoring-3-151557-B-28": {
+  "final": "bir dakika bir dakika",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 5.0,
+  "closed_at_s": 13.0,
+  "finals": [
+   [
+    13.84,
+    "bir dakika bir dakika",
+    0.771
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "env-vacuum_cleaner-4-181999-A-36": {
+  "final": "bir de buraya bir tane daha koyalım",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 5.0,
+  "closed_at_s": 13.0,
+  "finals": [
+   [
+    13.79,
+    "bir de buraya bir tane daha koyalım",
+    0.84
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "env-washing_machine-4-218199-G-35": {
+  "final": "bir de buraya bir tane daha koyalım",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 5.0,
+  "closed_at_s": 13.0,
+  "finals": [
+   [
+    13.82,
+    "bir de buraya bir tane daha koyalım",
+    0.856
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "env-wind-1-51037-A-16": {
+  "final": "bir de buraya bir tane daha koyalım",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 5.0,
+  "closed_at_s": 13.0,
+  "finals": [
+   [
+    13.81,
+    "bir de buraya bir tane daha koyalım",
+    0.854
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "silence-floor-10s": {
+  "final": "bir de buraya bir tane daha koyalım Şöyle Şöyle Şöyle Şöyle Şöyle Ş",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 10.0,
+  "closed_at_s": 18.0,
+  "finals": [
+   [
+    23.88,
+    "bir de buraya bir tane daha koyalım Şöyle Şöyle Şöyle Şöyle Şöyle Ş",
+    0.978
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "silence-floor-12s": {
+  "final": "bir de buraya bir tane daha koyalım Şöyle Şöyle Şöyle Şöyle Şöyle Ş",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 12.0,
+  "closed_at_s": 20.0,
+  "finals": [
+   [
+    26.13,
+    "bir de buraya bir tane daha koyalım Şöyle Şöyle Şöyle Şöyle Şöyle Ş",
+    0.98
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "silence-zero-08s": {
+  "final": "benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 8.0,
+  "closed_at_s": 16.0,
+  "finals": [
+   [
+    20.75,
+    "benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi",
+    0.981
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "silence-zero-15s": {
+  "final": "benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 15.0,
+  "closed_at_s": 23.0,
+  "finals": [
+   [
+    27.98,
+    "benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi benimle birlikte gel dedi",
+    0.985
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "vocal-cough-f0859": {
+  "final": "ehehehehe",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 4.74,
+  "closed_at_s": 12.8,
+  "finals": [
+   [
+    13.69,
+    "ehehehehe",
+    0.342
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "vocal-cough-f3256": {
+  "final": "ehem ehem ehem",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 2.73,
+  "closed_at_s": 10.8,
+  "finals": [
+   [
+    11.57,
+    "ehem ehem ehem",
+    0.629
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "vocal-cough-m1524": {
+  "final": "bir dakika",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 6.23,
+  "closed_at_s": 14.3,
+  "finals": [
+   [
+    15.04,
+    "bir dakika",
+    0.508
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "vocal-laughter-f3308": {
+  "final": "ha ha ha",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 4.27,
+  "closed_at_s": 12.3,
+  "finals": [
+   [
+    13.02,
+    "ha ha ha",
+    0.724
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "vocal-laughter-m1066": {
+  "final": "hahaha",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 4.52,
+  "closed_at_s": 12.6,
+  "finals": [
+   [
+    13.23,
+    "hahaha",
+    0.498
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "vocal-laughter-m2193": {
+  "final": "hahaha",
+  "final_before_close": "hahaha",
+  "longest_interim": "",
+  "audio_end_s": 2.22,
+  "closed_at_s": 10.3,
+  "finals": [
+   [
+    4.56,
+    "hahaha",
+    0.243
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    0.65,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    3.94,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "vocal-sigh-m0046": {
+  "final": "bir de buraya bir tane daha koyalım",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 4.18,
+  "closed_at_s": 12.2,
+  "finals": [
+   [
+    13.19,
+    "bir de buraya bir tane daha koyalım",
+    0.778
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "vocal-sigh-m2444": {
+  "final": "ah",
+  "final_before_close": "ah",
+  "longest_interim": "",
+  "audio_end_s": 2.51,
+  "closed_at_s": 10.6,
+  "finals": [
+   [
+    5.67,
+    "ah",
+    0.489
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.59,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    4.88,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "vocal-sigh-m3325": {
+  "final": "ha",
+  "final_before_close": "ha",
+  "longest_interim": "",
+  "audio_end_s": 2.73,
+  "closed_at_s": 10.8,
+  "finals": [
+   [
+    5.41,
+    "ha",
+    0.315
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.45,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    4.76,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "vocal-sneeze-f1947": {
+  "final": "Üç",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 2.39,
+  "closed_at_s": 10.4,
+  "finals": [
+   [
+    11.18,
+    "Üç",
+    0.611
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "vocal-sneeze-f2322": {
+  "final": "hayır",
+  "final_before_close": "hayır",
+  "longest_interim": "",
+  "audio_end_s": 2.99,
+  "closed_at_s": 11.0,
+  "finals": [
+   [
+    6.19,
+    "hayır",
+    0.623
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    2.01,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    5.31,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "vocal-sneeze-m0256": {
+  "final": "Çık",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 3.16,
+  "closed_at_s": 11.2,
+  "finals": [
+   [
+    11.98,
+    "Çık",
+    0.696
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "vocal-sniff-f2169": {
+  "final": "anam anam",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 4.1,
+  "closed_at_s": 12.1,
+  "finals": [
+   [
+    12.87,
+    "anam anam",
+    0.56
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "vocal-sniff-m0049": {
+  "final": "Şşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşş",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 1.95,
+  "closed_at_s": 10.0,
+  "finals": [
+   [
+    16.32,
+    "Şşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşşş",
+    0.991
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "vocal-sniff-m2212": {
+  "final": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 3.33,
+  "closed_at_s": 11.4,
+  "finals": [
+   [
+    14.8,
+    "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100",
+    0.992
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "vocal-throatclearing-f0116": {
+  "final": "bir de buraya bir tane daha koyalım",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 3.5,
+  "closed_at_s": 11.5,
+  "finals": [
+   [
+    12.23,
+    "bir de buraya bir tane daha koyalım",
+    0.866
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "vocal-throatclearing-m0341": {
+  "final": "eee eee eee eee eee eee",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 3.07,
+  "closed_at_s": 11.1,
+  "finals": [
+   [
+    19.37,
+    "eee eee eee eee eee eee",
+    0.994
+   ]
+  ],
+  "interims": [],
+  "events": []
+ },
+ "vocal-throatclearing-m1905": {
+  "final": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100",
+  "final_before_close": "",
+  "longest_interim": "",
+  "audio_end_s": 2.13,
+  "closed_at_s": 10.2,
+  "finals": [
+   [
+    17.01,
+    "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100",
+    0.989
+   ]
+  ],
+  "interims": [],
+  "events": []
+ }
+}

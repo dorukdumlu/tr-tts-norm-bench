@@ -52,6 +52,9 @@ def main():
     for path in sys.argv[2:]:
         name = os.path.splitext(os.path.basename(path))[0]
         rec = {k: v for k, v in json.load(open(path, encoding="utf-8")).items() if "error" not in v}
+        if not any("text" in v for v in rec.values()):
+            print(f"{name}: no transcripts (a sound-event score file?), skipped; see answers_eval.py\n")
+            continue
         ns = [k for k in rec if meta[k]["group"] != "ctrl"]
         yc = [k for k in rec if meta[k]["group"] == "ctrl" and meta[k]["cls"] in YES_CTRL]
         onay = [k for k in yc if meta[k]["cls"] == "evet-onay"]

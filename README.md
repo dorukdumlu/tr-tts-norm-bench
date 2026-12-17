@@ -119,11 +119,12 @@ what came back.
   reason: it also drops short real answers (below).
 - **Google `chirp_2` writes a yes-word for 168 of 412 clips**, "evet" in 155 of them: for 10 of 10 footsteps, 9
   of 10 keyboard clips, and "evet evet evet" for a quiet noise floor. Another 19% come back as digit strings (`1 1 2 3 5 7 1 6 7`), which in a
-  bank flow could fill an account number or a one-time code. Its successor `chirp_3` is far better (2%), so the
+  bank flow could fill an account number or a one-time code. Sent as a stream, most of this goes away (see
+  "Streamed, the way an agent listens" below). Its successor `chirp_3` is far better (2%), so the
   model choice matters more than the vendor.
-- **balbal writes a yes for 1 clip in 11**: "evet" 22 times, "peki" 5, "tamam" 4, mostly for coughs (8 of 30) and
+- **balbal writes a yes for 1 clip in 11**: "evet" in 25 clips, "peki" in 5, "tamam" in 5, mostly for coughs (8 of 30) and
   sneezes (8 of 30). balbal is the most accurate here on numbers in clean speech; this is the case to guard against.
-- **Whisper is never quiet.** "Altyazı M.K." for 294 of 412 clips (turbo) and 266 (medium), then "Abone ol",
+- **Whisper is never quiet.** "Altyazı M.K." and nothing else for 294 of 412 clips (turbo) and 265 (medium), then "Abone ol",
   "İzlediğiniz için teşekkür ederim": subtitle credits from its training data. It rarely writes a yes, but a
   transcript that is never empty breaks anything that waits for silence.
 - **A VAD in front is a trade, not a fix.** faster-whisper's own VAD removes most of Whisper's invented text, but it
@@ -138,7 +139,7 @@ what came back.
 - **Not an artefact of loud clips.** The human sounds and controls 20 dB quieter: balbal 14% → 15% yes-words,
   ElevenLabs 0% → 0%, `chirp_3` 3% → 1%, `chirp_2` 26% → 42% (`results/quiet/`).
 - **Real answers.** The controls above are synthetic voices, so I recorded 21 short real yes-answers ("evet",
-  "hı hı", "hıhım", "tamam", "olur", "he", "peki", "evet, onaylıyorum"; fast, quiet, tired, next to a cough) and 4
+  "hı hı", "tamam", "olur", "aynen", "he", "peki", "evet, onaylıyorum"; fast, quiet, tired, next to a cough) and 4
   answers that are not a yes ("hayır, istemiyorum", "yok", "emin değilim"...), one speaker, laptop microphone, then
   8 kHz μ-law. One more "hayır" was left out: on listening back it was not clearly said.
 
@@ -146,7 +147,7 @@ what came back.
 |---|---|---|---|
 | Google `chirp_3` | 20/21 | "he" → "Hı." | 0/4 |
 | Google `chirp_2` | 20/21 | "he" → "ha" | 0/4 |
-| balbal-v2 | 20/21 | "hıhım" → "Nihal?" | 0/4 |
+| balbal-v2 | 20/21 | "hı hı" → "Nihal?" | 0/4 |
 | ElevenLabs Scribe v2 | 19/21 | "he" → "Ha?", "onaylıyorum" → "Maalesef" | 0/4 |
 | Whisper large-v3-turbo | 19/21 | "he" → "A", "peki" → "Thank you." | 0/4 |
 | Google `long` | **15/21** | all three "hı hı", a quiet "evet", "he", "evet onaylıyorum" → "en son hallediyorum" | 0/4 |
@@ -178,6 +179,36 @@ real answers:
 - **A full sentence** ("Evet, onaylıyorum") as the only accepted consent gives no false yes for any ASR, at the
   price of asking again after a short "evet".
 
+### Streamed, the way an agent listens
+
+The table above sends each clip whole to `recognize`. A phone agent streams instead, so I sent the same 444 clips
+to Google's `StreamingRecognize`: LINEAR16 8 kHz in 100 ms chunks at real time, 3 s of digital silence after the
+clip, then the stream is closed; interim results and voice-activity events on. Every result keeps the time it
+arrived, which separates what the recognizer finalizes on its own endpoint from what it returns only because the
+stream was closed.
+
+| ASR | yes-words, batch | streamed, before close | streamed, including close | any text at close | controls right before close |
+|---|---|---|---|---|---|
+| Google `chirp_2` | 168 of 412 | **4 of 412** | 7 of 412 | 412 of 412 (310 digit strings) | 32/32 |
+| Google `chirp_3` | 7 of 412 | **0 of 412** | 5 of 412 | 101 of 412 (3 digit strings) | 32/32 |
+
+- **Google's speech detector is the gate.** It started a turn for all 32 controls and for 40 of the 412 clips, the
+  same 40 for both models, all human sounds (14 sighs, 13 laughs, 9 sneezes, ...). No footstep, keyboard or door
+  knock started one. No clip produced a non-empty interim result. The first final for a real answer arrived a
+  median 1.45 s (`chirp_2`) and 1.28 s (`chirp_3`) after the audio ended, 2.34 s at most.
+- **The risk moves to closing the stream.** At close, `chirp_2` returns text for every clip: "1 2 3 4 5 6 7 8 9 10"
+  85 times, "3 9 1 2 7 5 6 1 6 8" 68 times. On 50 of the clips (44 non-speech, 6 controls) I replaced the 3 s of
+  digital silence with 8 s of a quiet line (about -60 dBFS, band-limited, μ-law). Before close nothing changed (0
+  yes-words for both, 6/6 controls). At close `chirp_2` still wrote text for 44 of 44, but fewer digit strings (32
+  → 6) and more invented sentences ("bir dakika", "bir de buraya bir tane daha koyalım"); `chirp_3` 10 of 44.
+- **Who closes the stream.** Pipecat's `GoogleSTTService` keeps one stream open and ends it at Google's 4-minute
+  limit, so audio pending at that moment is finalized as above. LiveKit's Google plugin reconnects after a final
+  result and cancels the old stream rather than closing it. Neither closes the stream at the end of each turn
+  (code read in December 2026, not run).
+
+So for an agent that waits for Google's own endpoint, `chirp_2` behaves close to `chirp_3`; the 41% is what the
+model writes when told there is something to transcribe.
+
 What to do in an agent: for an irreversible step, do not take "hı hı", "peki" or a one-word "evet" as consent; ask
 for the full sentence or repeat the question. If short answers must count, check them against a sound-event
 classifier rather than the ASR's own confidence. If the ASR is Whisper, check that an empty turn can actually happen.
@@ -195,10 +226,15 @@ python nonspeech/score.py nonspeech/clips.json nonspeech/results/*.json
 python nonspeech/rich_run.py --engine elevenlabs --audio nonspeech/audio --out nonspeech/results/confidence/eleven.json
 python nonspeech/gate_eval.py nonspeech/clips.json nonspeech/results/confidence/*.json
 python nonspeech/ast_gate.py --audio nonspeech/audio --out nonspeech/results/confidence/ast.json
+python nonspeech/answers_eval.py   # the real-answer and gate tables; the 25 recordings are not in the repo
+python nonspeech/run_stream.py --model chirp_2@us-central1 --audio nonspeech/audio --out nonspeech/results/stream/chirp_2.json
+python nonspeech/run_stream.py --model chirp_3@us --audio nonspeech/audio --out nonspeech/results/stream/chirp_3.json
+python nonspeech/score_stream.py nonspeech/clips.json chirp_2:nonspeech/results/google-chirp_2.json:nonspeech/results/stream/chirp_2.detail.json chirp_3:nonspeech/results/google-chirp_3.json:nonspeech/results/stream/chirp_3.detail.json
+# noise tail: add --tail noise --tail-s 8 --only <ids>; the 50 ids are the keys of nonspeech/results/stream-noise8/chirp_2.detail.json
 ```
 
 Google runs: Speech-to-Text v2 `recognize`, `language_codes=["tr-TR"]`, automatic decoding, default features,
-recognizer `_`; `chirp_3` in `us`, `chirp_2` in `us-central1`, `long` in `global`; November 2026. ElevenLabs:
+recognizer `_`; `chirp_3` in `us`, `chirp_2` in `us-central1`, `long` in `global`; November 2026. Streaming runs: `StreamingRecognize`, same models and regions, December 2026. ElevenLabs:
 `scribe_v2`, `language_code=tur`, `tag_audio_events=true`. Every transcript is in `nonspeech/results/`; the clip list with groups and expected words is `nonspeech/clips.json`.
 The audio is not in the repo (ESC-50 is non-commercial); `make_set.py` rebuilds the same clips from the two
 downloads.
