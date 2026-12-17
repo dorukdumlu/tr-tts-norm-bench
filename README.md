@@ -120,7 +120,7 @@ what came back.
 - **Google `chirp_2` writes a yes-word for 168 of 412 clips**, "evet" in 155 of them: for 10 of 10 footsteps, 9
   of 10 keyboard clips, and "evet evet evet" for a quiet noise floor. Another 19% come back as digit strings (`1 1 2 3 5 7 1 6 7`), which in a
   bank flow could fill an account number or a one-time code. Sent as a stream, most of this goes away (see
-  "Streamed, the way an agent listens" below). Its successor `chirp_3` is far better (2%), so the
+  "Streamed, the way an agent listens" below: which words come back moves with the framing). Its successor `chirp_3` is far better (2%), so the
   model choice matters more than the vendor.
 - **balbal writes a yes for 1 clip in 11**: "evet" in 25 clips, "peki" in 5, "tamam" in 5, mostly for coughs (8 of 30) and
   sneezes (8 of 30). balbal is the most accurate here on numbers in clean speech; this is the case to guard against.
@@ -206,8 +206,25 @@ stream was closed.
   result and cancels the old stream rather than closing it. Neither closes the stream at the end of each turn
   (code read in December 2026, not run).
 
-So for an agent that waits for Google's own endpoint, `chirp_2` behaves close to `chirp_3`; the 41% is what the
-model writes when told there is something to transcribe.
+**The 41% depends on how the clip is framed.** I took 44 clips where batch `chirp_2` wrote a yes-word and 6
+controls, and sent them again (`results/isolate/`):
+
+| same 44 clips, `chirp_2` | yes-words | text of any kind | controls right |
+|---|---|---|---|
+| batch, WAV as in the table above (sent again in December) | 44 of 44 | 44 of 44 | 6/6 |
+| batch, raw LINEAR16 instead of a WAV file | 33 of 44 | 44 of 44 | 6/6 |
+| batch, WAV + 3 s of digital silence | 5 of 44 | 44 of 44 | 6/6 |
+| batch, raw LINEAR16 + 3 s of digital silence | 4 of 44 | 44 of 44 | 6/6 |
+| streamed, closed right after the clip | 7 of 44 | 44 of 44 | 6/6 |
+| streamed, closed after 1 s of silence | 5 of 44 | 44 of 44 | 6/6 |
+| streamed, closed after 3 s of silence | 1 of 44 | 44 of 44 | 6/6 |
+| streamed, finalized before close (any tail) | 0 of 44 | 0 or 1 of 44 | 6/6 with a 3 s tail, 0/6 with 0 or 1 s |
+
+The December WAV run gave the November text for 50 of 50. What does not move: `chirp_2` writes something for every
+non-speech clip whenever it is made to finalize. What moves is which words: 3 s of silence after the clip turns
+most of the "evet" into digit strings, in batch as in streaming. The yes-word rate is a property of the framing
+as much as of the model; the any-text rate and the endpoint are the stable results. With 0 or 1 s of silence after
+a real answer, Google had not yet finalized it before close: its endpoint needs more than a second.
 
 What to do in an agent: for an irreversible step, do not take "hı hı", "peki" or a one-word "evet" as consent; ask
 for the full sentence or repeat the question. If short answers must count, check them against a sound-event
@@ -231,6 +248,7 @@ python nonspeech/run_stream.py --model chirp_2@us-central1 --audio nonspeech/aud
 python nonspeech/run_stream.py --model chirp_3@us --audio nonspeech/audio --out nonspeech/results/stream/chirp_3.json
 python nonspeech/score_stream.py nonspeech/clips.json chirp_2:nonspeech/results/google-chirp_2.json:nonspeech/results/stream/chirp_2.detail.json chirp_3:nonspeech/results/google-chirp_3.json:nonspeech/results/stream/chirp_3.detail.json
 # noise tail: add --tail noise --tail-s 8 --only <ids>; the 50 ids are the keys of nonspeech/results/stream-noise8/chirp_2.detail.json
+# framing: run_api.py --engine google:chirp_2@us-central1 [--explicit] [--tail-s 3] --only <ids>, run_stream.py --tail-s 0|1 --only <ids>; ids are the keys of results/isolate/chirp_2-wav.json
 ```
 
 Google runs: Speech-to-Text v2 `recognize`, `language_codes=["tr-TR"]`, automatic decoding, default features,

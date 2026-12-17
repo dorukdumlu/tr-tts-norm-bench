@@ -22,6 +22,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 
 import librosa
+import numpy as np
 import requests
 import soundfile as sf
 from dotenv import load_dotenv
@@ -51,7 +52,7 @@ def elevenlabs(y, sr):
         return r.json().get("text", "")
 
 
-def google(spec):
+def google(spec, explicit=False, tail_s=0.0):
     from google.api_core import exceptions, retry
     from google.api_core.client_options import ClientOptions
     from google.cloud.speech_v2 import SpeechClient
@@ -62,14 +63,25 @@ def google(spec):
     project = os.environ["GOOGLE_CLOUD_PROJECT"]
     client = SpeechClient(client_options=ClientOptions(api_endpoint=f"{loc}-speech.googleapis.com")
                           if loc != "global" else None)
-    cfg = cs.RecognitionConfig(auto_decoding_config=cs.AutoDetectDecodingConfig(), language_codes=["tr-TR"],
-                               model=model)
+    if explicit:  # raw LINEAR16, no WAV header, as run_stream.py sends it
+        dec = dict(explicit_decoding_config=cs.ExplicitDecodingConfig(
+            encoding=cs.ExplicitDecodingConfig.AudioEncoding.LINEAR16, sample_rate_hertz=8000, audio_channel_count=1))
+    else:
+        dec = dict(auto_decoding_config=cs.AutoDetectDecodingConfig())
+    cfg = cs.RecognitionConfig(**dec, language_codes=["tr-TR"], model=model)
     again = retry.Retry(predicate=retry.if_exception_type(exceptions.ResourceExhausted,
                                                           exceptions.ServiceUnavailable), timeout=300)
 
     def run(y, sr):
+        if tail_s:  # the digital silence run_stream.py sends after each clip
+            y = np.concatenate([y, np.zeros(int(tail_s * sr), y.dtype)])
+        if explicit:
+            assert sr == 8000
+            data = (np.clip(y, -1, 1) * 32767).astype("<i2").tobytes()
+        else:
+            data = wav_bytes(y, sr)
         req = cs.RecognizeRequest(recognizer=f"projects/{project}/locations/{loc}/recognizers/_", config=cfg,
-                                  content=wav_bytes(y, sr))
+                                  content=data)
         resp = client.recognize(request=req, retry=again)
         return " ".join(r.alternatives[0].transcript for r in resp.results if r.alternatives).strip()
     return run
@@ -102,13 +114,17 @@ def main():
     ap.add_argument("--audio", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--explicit", action="store_true", help="google: send raw LINEAR16 8 kHz instead of a WAV file")
+    ap.add_argument("--tail-s", type=float, default=0.0, help="google: append this many seconds of digital silence")
+    ap.add_argument("--only", help="comma-separated clip ids")
     args = ap.parse_args()
-    eng = elevenlabs if args.engine == "elevenlabs" else google(args.engine.split(":", 1)[1])
+    eng = elevenlabs if args.engine == "elevenlabs" else google(args.engine.split(":", 1)[1], args.explicit, args.tail_s)
     if args.vad is not None:
         eng = vad_gate(eng, args.vad)
     out = json.load(open(args.out, encoding="utf-8")) if os.path.exists(args.out) else {}
     todo = [p for p in sorted(glob.glob(os.path.join(args.audio, "*.wav")))
-            if os.path.splitext(os.path.basename(p))[0] not in out]
+            if os.path.splitext(os.path.basename(p))[0] not in out
+            and (not args.only or os.path.splitext(os.path.basename(p))[0] in args.only.split(","))]
 
     def one(p):
         y, sr = sf.read(p, dtype="float32")
