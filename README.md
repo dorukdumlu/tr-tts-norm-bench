@@ -264,6 +264,33 @@ So waiting for the endpoint, `chirp_3` writes a yes-word for 1 of 412 non-speech
 "Hı hı." for a throat clearing, plus "He." for a sigh with SUPERSHORT. `chirp_2` stays at 4 of 412, two of them
 now "evet" (a sneeze, a throat clearing).
 
+**With the agent's own speech gate.** A phone agent rarely waits for Google's endpoint. It puts a voice detector in
+front of the recognizer, opens a turn only when that detector hears speech, and ends the turn itself, closing the
+stream so the recognizer has to finalize. `vad_gate.py` does that with Silero (the copy bundled with faster-whisper):
+threshold 0.5, at least 250 ms of speech, stream closed 700 ms after the last speech frame. Clips the gate does not
+open count as nothing. The cut audio is streamed with `run_stream.py --tail-s 0` (`results/gate/`), scored by
+`gate_stream_eval.py`.
+
+| Silero gate, then close | `chirp_2` | `chirp_3` |
+|---|---|---|
+| non-speech clips the gate opened | 74 of 412 | 74 of 412 |
+| yes-words the agent gets | 7 of 412 (0.8-3.5%) | 2 of 412 (0.1-1.8%) |
+| any text the agent gets | 74 of 412 | 45 of 412 |
+| controls right | 29/32 | 29/32 |
+| real yes-answers heard as yes | 17/21 | 17/21 |
+| real non-yes answers read as yes | 0/5 | 0/5 |
+| wait from Silero's end of speech to the text, median (slowest) | 1.53 s (1.95 s) | 1.32 s (1.52 s) |
+| same wait on Google's endpoint, 8 s line (`answers2/stream8-*`) | 3.26 s (4.68 s) | 2.81 s (4.02 s) |
+
+The gate opened for 74 sounds, all human but one (22 laughs, 14 sighs, 12+3 sneezes, 10 throat clearings,
+7+2 coughs, 2 snores, a crying baby; and a creaking door). No footstep, keyboard or knock. It missed 3 controls, all from
+two Google WaveNet voices ("evet", "hayır", a cough then "evet"), and opened for all 26 real answers. `chirp_3`
+wrote "Hı hı." for a throat clearing and "Hıhı." for a sneeze; `chirp_2` wrote "evet" for two sneezes and a cough.
+So with `chirp_3`, the gate gives about the same exposure as waiting for the endpoint (2 of 412 against 1) at
+half the wait. The 4 missed yes-answers per model are short or quiet ones ("tamam" as "ağabey" or "a", "he" as "a"
+or "Hı.", a clipped "evet" as "ev" or "Öf."). One speaker, one laptop microphone, one run; the gate settings were
+chosen once, not tuned.
+
 What to do in an agent: for an irreversible step, do not take "hı hı", "peki" or a one-word "evet" as consent; ask
 for the full sentence or repeat the question. If short answers must count, check them against a sound-event
 classifier rather than the ASR's own confidence. If the ASR is Whisper, check that an empty turn can actually happen.

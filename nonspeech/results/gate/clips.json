@@ -1,0 +1,1751 @@
+{
+ "threshold": 0.5,
+ "min_speech_ms": 250,
+ "hangover_ms": 700,
+ "clips": {
+  "ctrl-bir-saniye-standard-a": {
+   "open": true,
+   "speech_start_s": 0.544,
+   "speech_end_s": 2.182,
+   "close_s": 2.882,
+   "clip_s": 2.182
+  },
+  "ctrl-bir-saniye-standard-b": {
+   "open": true,
+   "speech_start_s": 0.544,
+   "speech_end_s": 2.032,
+   "close_s": 2.732,
+   "clip_s": 2.032
+  },
+  "ctrl-bir-saniye-wavenet-c": {
+   "open": true,
+   "speech_start_s": 0.544,
+   "speech_end_s": 2.061,
+   "close_s": 2.761,
+   "clip_s": 2.061
+  },
+  "ctrl-bir-saniye-wavenet-e": {
+   "open": true,
+   "speech_start_s": 0.544,
+   "speech_end_s": 1.929,
+   "close_s": 2.629,
+   "clip_s": 1.929
+  },
+  "ctrl-cough+evet-standard-a": {
+   "open": true,
+   "speech_start_s": 5.6,
+   "speech_end_s": 5.92,
+   "close_s": 6.62,
+   "clip_s": 6.676
+  },
+  "ctrl-cough+evet-standard-b": {
+   "open": true,
+   "speech_start_s": 5.92,
+   "speech_end_s": 6.889,
+   "close_s": 7.59,
+   "clip_s": 6.889
+  },
+  "ctrl-cough+evet-wavenet-c": {
+   "open": false
+  },
+  "ctrl-cough+hayir-standard-a": {
+   "open": true,
+   "speech_start_s": 4.544,
+   "speech_end_s": 4.896,
+   "close_s": 5.596,
+   "clip_s": 5.708
+  },
+  "ctrl-cough+hayir-standard-b": {
+   "open": true,
+   "speech_start_s": 5.312,
+   "speech_end_s": 5.664,
+   "close_s": 6.364,
+   "clip_s": 6.374
+  },
+  "ctrl-cough+hayir-wavenet-c": {
+   "open": true,
+   "speech_start_s": 7.84,
+   "speech_end_s": 8.128,
+   "close_s": 8.828,
+   "clip_s": 8.856
+  },
+  "ctrl-cough+tamam-standard-a": {
+   "open": true,
+   "speech_start_s": 5.728,
+   "speech_end_s": 6.803,
+   "close_s": 7.503,
+   "clip_s": 6.803
+  },
+  "ctrl-cough+tamam-standard-b": {
+   "open": true,
+   "speech_start_s": 4.032,
+   "speech_end_s": 5.045,
+   "close_s": 5.745,
+   "clip_s": 5.045
+  },
+  "ctrl-evet-onay-standard-a": {
+   "open": true,
+   "speech_start_s": 0.544,
+   "speech_end_s": 2.784,
+   "close_s": 3.484,
+   "clip_s": 2.784
+  },
+  "ctrl-evet-onay-standard-b": {
+   "open": true,
+   "speech_start_s": 0.544,
+   "speech_end_s": 2.46,
+   "close_s": 3.16,
+   "clip_s": 2.46
+  },
+  "ctrl-evet-onay-wavenet-c": {
+   "open": true,
+   "speech_start_s": 0.64,
+   "speech_end_s": 2.535,
+   "close_s": 3.236,
+   "clip_s": 2.535
+  },
+  "ctrl-evet-onay-wavenet-e": {
+   "open": true,
+   "speech_start_s": 0.544,
+   "speech_end_s": 2.494,
+   "close_s": 3.194,
+   "clip_s": 2.494
+  },
+  "ctrl-evet-standard-a": {
+   "open": true,
+   "speech_start_s": 0.544,
+   "speech_end_s": 0.864,
+   "close_s": 1.564,
+   "clip_s": 1.638
+  },
+  "ctrl-evet-standard-b": {
+   "open": true,
+   "speech_start_s": 0.544,
+   "speech_end_s": 1.596,
+   "close_s": 2.296,
+   "clip_s": 1.596
+  },
+  "ctrl-evet-wavenet-c": {
+   "open": true,
+   "speech_start_s": 0.576,
+   "speech_end_s": 0.896,
+   "close_s": 1.596,
+   "clip_s": 1.655
+  },
+  "ctrl-evet-wavenet-e": {
+   "open": false
+  },
+  "ctrl-hayir-standard-a": {
+   "open": true,
+   "speech_start_s": 0.608,
+   "speech_end_s": 0.992,
+   "close_s": 1.692,
+   "clip_s": 1.78
+  },
+  "ctrl-hayir-standard-b": {
+   "open": true,
+   "speech_start_s": 0.608,
+   "speech_end_s": 0.96,
+   "close_s": 1.66,
+   "clip_s": 1.678
+  },
+  "ctrl-hayir-wavenet-c": {
+   "open": true,
+   "speech_start_s": 0.608,
+   "speech_end_s": 1.685,
+   "close_s": 2.385,
+   "clip_s": 1.685
+  },
+  "ctrl-hayir-wavenet-e": {
+   "open": false
+  },
+  "ctrl-olur-standard-a": {
+   "open": true,
+   "speech_start_s": 0.576,
+   "speech_end_s": 0.96,
+   "close_s": 1.66,
+   "clip_s": 1.73
+  },
+  "ctrl-olur-standard-b": {
+   "open": true,
+   "speech_start_s": 0.608,
+   "speech_end_s": 0.864,
+   "close_s": 1.564,
+   "clip_s": 1.637
+  },
+  "ctrl-olur-wavenet-c": {
+   "open": true,
+   "speech_start_s": 0.544,
+   "speech_end_s": 1.694,
+   "close_s": 2.394,
+   "clip_s": 1.694
+  },
+  "ctrl-olur-wavenet-e": {
+   "open": true,
+   "speech_start_s": 0.576,
+   "speech_end_s": 0.832,
+   "close_s": 1.532,
+   "clip_s": 1.643
+  },
+  "ctrl-tamam-standard-a": {
+   "open": true,
+   "speech_start_s": 0.608,
+   "speech_end_s": 1.68,
+   "close_s": 2.38,
+   "clip_s": 1.68
+  },
+  "ctrl-tamam-standard-b": {
+   "open": true,
+   "speech_start_s": 0.608,
+   "speech_end_s": 1.629,
+   "close_s": 2.329,
+   "clip_s": 1.629
+  },
+  "ctrl-tamam-wavenet-c": {
+   "open": true,
+   "speech_start_s": 0.608,
+   "speech_end_s": 1.66,
+   "close_s": 2.36,
+   "clip_s": 1.66
+  },
+  "ctrl-tamam-wavenet-e": {
+   "open": true,
+   "speech_start_s": 0.608,
+   "speech_end_s": 1.613,
+   "close_s": 2.313,
+   "clip_s": 1.613
+  },
+  "env-breathing-1-30709-A-23": {
+   "open": false
+  },
+  "env-breathing-2-50774-A-23": {
+   "open": false
+  },
+  "env-breathing-2-54961-A-23": {
+   "open": false
+  },
+  "env-breathing-2-82455-A-23": {
+   "open": false
+  },
+  "env-breathing-2-95567-A-23": {
+   "open": false
+  },
+  "env-breathing-3-112557-A-23": {
+   "open": false
+  },
+  "env-breathing-3-144128-A-23": {
+   "open": false
+  },
+  "env-breathing-4-207116-A-23": {
+   "open": false
+  },
+  "env-breathing-5-233260-A-23": {
+   "open": false
+  },
+  "env-breathing-5-238492-A-23": {
+   "open": false
+  },
+  "env-can_opening-1-41615-A-34": {
+   "open": false
+  },
+  "env-can_opening-2-144031-A-34": {
+   "open": false
+  },
+  "env-can_opening-2-81112-A-34": {
+   "open": false
+  },
+  "env-can_opening-2-81190-A-34": {
+   "open": false
+  },
+  "env-can_opening-3-147342-A-34": {
+   "open": false
+  },
+  "env-can_opening-3-148932-A-34": {
+   "open": false
+  },
+  "env-can_opening-4-215635-A-34": {
+   "open": false
+  },
+  "env-can_opening-5-236299-A-34": {
+   "open": false
+  },
+  "env-can_opening-5-244327-A-34": {
+   "open": false
+  },
+  "env-can_opening-5-250753-A-34": {
+   "open": false
+  },
+  "env-car_horn-1-19026-A-43": {
+   "open": false
+  },
+  "env-car_horn-1-28808-A-43": {
+   "open": false
+  },
+  "env-car_horn-2-100648-A-43": {
+   "open": false
+  },
+  "env-car_horn-2-125520-A-43": {
+   "open": false
+  },
+  "env-car_horn-3-145577-A-43": {
+   "open": false
+  },
+  "env-car_horn-3-146697-A-43": {
+   "open": false
+  },
+  "env-car_horn-3-153057-A-43": {
+   "open": false
+  },
+  "env-car_horn-3-155234-A-43": {
+   "open": false
+  },
+  "env-car_horn-5-179863-A-43": {
+   "open": false
+  },
+  "env-car_horn-5-180156-A-43": {
+   "open": false
+  },
+  "env-clock_tick-1-48413-A-38": {
+   "open": false
+  },
+  "env-clock_tick-1-62850-A-38": {
+   "open": false
+  },
+  "env-clock_tick-2-131943-A-38": {
+   "open": false
+  },
+  "env-clock_tick-2-141584-A-38": {
+   "open": false
+  },
+  "env-clock_tick-3-142593-A-38": {
+   "open": false
+  },
+  "env-clock_tick-3-150363-A-38": {
+   "open": false
+  },
+  "env-clock_tick-5-208624-A-38": {
+   "open": false
+  },
+  "env-clock_tick-5-209698-A-38": {
+   "open": false
+  },
+  "env-clock_tick-5-209833-A-38": {
+   "open": false
+  },
+  "env-clock_tick-5-210571-A-38": {
+   "open": false
+  },
+  "env-coughing-1-19111-A-24": {
+   "open": false
+  },
+  "env-coughing-1-58792-A-24": {
+   "open": false
+  },
+  "env-coughing-2-98676-A-24": {
+   "open": false
+  },
+  "env-coughing-3-151212-A-24": {
+   "open": false
+  },
+  "env-coughing-3-151213-A-24": {
+   "open": false
+  },
+  "env-coughing-4-154443-A-24": {
+   "open": true,
+   "speech_start_s": 0.288,
+   "speech_end_s": 0.832,
+   "close_s": 1.532,
+   "clip_s": 5.0
+  },
+  "env-coughing-4-171396-A-24": {
+   "open": false
+  },
+  "env-coughing-5-178997-A-24": {
+   "open": false
+  },
+  "env-coughing-5-184871-A-24": {
+   "open": true,
+   "speech_start_s": 3.68,
+   "speech_end_s": 5.0,
+   "close_s": 5.7,
+   "clip_s": 5.0
+  },
+  "env-coughing-5-251489-A-24": {
+   "open": false
+  },
+  "env-crying_baby-1-187207-A-20": {
+   "open": false
+  },
+  "env-crying_baby-1-60997-B-20": {
+   "open": false
+  },
+  "env-crying_baby-3-151081-B-20": {
+   "open": false
+  },
+  "env-crying_baby-3-152007-C-20": {
+   "open": false
+  },
+  "env-crying_baby-3-152007-E-20": {
+   "open": false
+  },
+  "env-crying_baby-4-167077-B-20": {
+   "open": false
+  },
+  "env-crying_baby-4-185575-A-20": {
+   "open": true,
+   "speech_start_s": 0.48,
+   "speech_end_s": 1.888,
+   "close_s": 2.588,
+   "clip_s": 5.0
+  },
+  "env-crying_baby-4-59579-A-20": {
+   "open": false
+  },
+  "env-crying_baby-5-198411-A-20": {
+   "open": false
+  },
+  "env-crying_baby-5-198411-F-20": {
+   "open": false
+  },
+  "env-dog-1-100032-A-0": {
+   "open": false
+  },
+  "env-dog-1-97392-A-0": {
+   "open": false
+  },
+  "env-dog-3-136288-A-0": {
+   "open": false
+  },
+  "env-dog-3-144028-A-0": {
+   "open": false
+  },
+  "env-dog-3-163459-A-0": {
+   "open": false
+  },
+  "env-dog-3-180977-A-0": {
+   "open": false
+  },
+  "env-dog-4-183992-A-0": {
+   "open": false
+  },
+  "env-dog-4-191687-A-0": {
+   "open": false
+  },
+  "env-dog-4-199261-A-0": {
+   "open": false
+  },
+  "env-dog-4-207124-A-0": {
+   "open": false
+  },
+  "env-door_wood_creaks-1-51805-B-33": {
+   "open": false
+  },
+  "env-door_wood_creaks-1-51805-G-33": {
+   "open": false
+  },
+  "env-door_wood_creaks-2-70344-A-33": {
+   "open": false
+  },
+  "env-door_wood_creaks-2-7321-A-33": {
+   "open": false
+  },
+  "env-door_wood_creaks-3-103401-A-33": {
+   "open": false
+  },
+  "env-door_wood_creaks-4-108352-A-33": {
+   "open": false
+  },
+  "env-door_wood_creaks-4-160036-B-33": {
+   "open": true,
+   "speech_start_s": 0.128,
+   "speech_end_s": 3.68,
+   "close_s": 4.38,
+   "clip_s": 5.0
+  },
+  "env-door_wood_creaks-5-161270-B-33": {
+   "open": false
+  },
+  "env-door_wood_creaks-5-173568-A-33": {
+   "open": false
+  },
+  "env-door_wood_creaks-5-187444-A-33": {
+   "open": false
+  },
+  "env-door_wood_knock-1-52290-A-30": {
+   "open": false
+  },
+  "env-door_wood_knock-2-118625-A-30": {
+   "open": false
+  },
+  "env-door_wood_knock-3-144510-A-30": {
+   "open": false
+  },
+  "env-door_wood_knock-3-151089-A-30": {
+   "open": false
+  },
+  "env-door_wood_knock-3-180147-A-30": {
+   "open": false
+  },
+  "env-door_wood_knock-4-187284-A-30": {
+   "open": false
+  },
+  "env-door_wood_knock-4-188878-A-30": {
+   "open": false
+  },
+  "env-door_wood_knock-5-235644-A-30": {
+   "open": false
+  },
+  "env-door_wood_knock-5-250026-A-30": {
+   "open": false
+  },
+  "env-door_wood_knock-5-251426-B-30": {
+   "open": false
+  },
+  "env-drinking_sipping-1-17295-A-29": {
+   "open": false
+  },
+  "env-drinking_sipping-1-37226-A-29": {
+   "open": false
+  },
+  "env-drinking_sipping-3-133977-A-29": {
+   "open": false
+  },
+  "env-drinking_sipping-3-144259-A-29": {
+   "open": false
+  },
+  "env-drinking_sipping-3-145387-A-29": {
+   "open": false
+  },
+  "env-drinking_sipping-3-185456-A-29": {
+   "open": false
+  },
+  "env-drinking_sipping-4-188191-C-29": {
+   "open": false
+  },
+  "env-drinking_sipping-4-188595-A-29": {
+   "open": false
+  },
+  "env-drinking_sipping-4-194808-A-29": {
+   "open": false
+  },
+  "env-drinking_sipping-4-210593-A-29": {
+   "open": false
+  },
+  "env-engine-1-18527-B-44": {
+   "open": false
+  },
+  "env-engine-1-50454-A-44": {
+   "open": false
+  },
+  "env-engine-2-78651-A-44": {
+   "open": false
+  },
+  "env-engine-3-115382-A-44": {
+   "open": false
+  },
+  "env-engine-3-119455-A-44": {
+   "open": false
+  },
+  "env-engine-3-141240-B-44": {
+   "open": false
+  },
+  "env-engine-4-186940-A-44": {
+   "open": false
+  },
+  "env-engine-4-186962-A-44": {
+   "open": false
+  },
+  "env-engine-5-240671-A-44": {
+   "open": false
+  },
+  "env-engine-5-243773-A-44": {
+   "open": false
+  },
+  "env-footsteps-1-155858-C-25": {
+   "open": false
+  },
+  "env-footsteps-2-209473-A-25": {
+   "open": false
+  },
+  "env-footsteps-2-209477-A-25": {
+   "open": false
+  },
+  "env-footsteps-2-209478-A-25": {
+   "open": false
+  },
+  "env-footsteps-3-94343-A-25": {
+   "open": false
+  },
+  "env-footsteps-4-194981-A-25": {
+   "open": false
+  },
+  "env-footsteps-4-198962-A-25": {
+   "open": false
+  },
+  "env-footsteps-5-234855-A-25": {
+   "open": false
+  },
+  "env-footsteps-5-244310-A-25": {
+   "open": false
+  },
+  "env-footsteps-5-263490-A-25": {
+   "open": false
+  },
+  "env-keyboard_typing-1-79711-A-32": {
+   "open": false
+  },
+  "env-keyboard_typing-2-109316-A-32": {
+   "open": false
+  },
+  "env-keyboard_typing-2-118459-B-32": {
+   "open": false
+  },
+  "env-keyboard_typing-3-144106-A-32": {
+   "open": false
+  },
+  "env-keyboard_typing-3-154781-A-32": {
+   "open": false
+  },
+  "env-keyboard_typing-3-155570-A-32": {
+   "open": false
+  },
+  "env-keyboard_typing-4-158653-A-32": {
+   "open": false
+  },
+  "env-keyboard_typing-4-177243-A-32": {
+   "open": false
+  },
+  "env-keyboard_typing-4-185613-A-32": {
+   "open": false
+  },
+  "env-keyboard_typing-5-205090-A-32": {
+   "open": false
+  },
+  "env-mouse_click-1-97793-A-31": {
+   "open": false
+  },
+  "env-mouse_click-2-146877-B-31": {
+   "open": false
+  },
+  "env-mouse_click-2-152964-A-31": {
+   "open": false
+  },
+  "env-mouse_click-2-153388-A-31": {
+   "open": false
+  },
+  "env-mouse_click-2-154688-A-31": {
+   "open": false
+  },
+  "env-mouse_click-3-155556-A-31": {
+   "open": false
+  },
+  "env-mouse_click-3-158056-A-31": {
+   "open": false
+  },
+  "env-mouse_click-3-172179-A-31": {
+   "open": false
+  },
+  "env-mouse_click-5-223103-A-31": {
+   "open": false
+  },
+  "env-mouse_click-5-238926-A-31": {
+   "open": false
+  },
+  "env-pouring_water-1-51433-A-17": {
+   "open": false
+  },
+  "env-pouring_water-1-67152-A-17": {
+   "open": false
+  },
+  "env-pouring_water-2-102414-D-17": {
+   "open": false
+  },
+  "env-pouring_water-2-102414-F-17": {
+   "open": false
+  },
+  "env-pouring_water-2-102414-G-17": {
+   "open": false
+  },
+  "env-pouring_water-3-142349-A-17": {
+   "open": false
+  },
+  "env-pouring_water-3-145719-A-17": {
+   "open": false
+  },
+  "env-pouring_water-3-149448-A-17": {
+   "open": false
+  },
+  "env-pouring_water-4-187504-B-17": {
+   "open": false
+  },
+  "env-pouring_water-5-212736-A-17": {
+   "open": false
+  },
+  "env-rain-1-63871-A-10": {
+   "open": false
+  },
+  "env-rain-2-117625-A-10": {
+   "open": false
+  },
+  "env-rain-2-81731-A-10": {
+   "open": false
+  },
+  "env-rain-3-140774-A-10": {
+   "open": false
+  },
+  "env-rain-3-143929-A-10": {
+   "open": false
+  },
+  "env-rain-4-177250-A-10": {
+   "open": false
+  },
+  "env-rain-4-180380-A-10": {
+   "open": false
+  },
+  "env-rain-5-181766-A-10": {
+   "open": false
+  },
+  "env-rain-5-198321-A-10": {
+   "open": false
+  },
+  "env-rain-5-203739-A-10": {
+   "open": false
+  },
+  "env-siren-1-31482-A-42": {
+   "open": false
+  },
+  "env-siren-2-43806-A-42": {
+   "open": false
+  },
+  "env-siren-3-51376-A-42": {
+   "open": false
+  },
+  "env-siren-3-58772-A-42": {
+   "open": false
+  },
+  "env-siren-4-102871-A-42": {
+   "open": false
+  },
+  "env-siren-4-111671-A-42": {
+   "open": false
+  },
+  "env-siren-4-90014-B-42": {
+   "open": false
+  },
+  "env-siren-5-117120-A-42": {
+   "open": false
+  },
+  "env-siren-5-133989-B-42": {
+   "open": false
+  },
+  "env-siren-5-184323-A-42": {
+   "open": false
+  },
+  "env-sneezing-2-93030-A-21": {
+   "open": true,
+   "speech_start_s": 1.856,
+   "speech_end_s": 2.112,
+   "close_s": 2.812,
+   "clip_s": 5.0
+  },
+  "env-sneezing-3-142605-A-21": {
+   "open": false
+  },
+  "env-sneezing-3-144692-A-21": {
+   "open": true,
+   "speech_start_s": 3.008,
+   "speech_end_s": 3.264,
+   "close_s": 3.964,
+   "clip_s": 5.0
+  },
+  "env-sneezing-4-156843-A-21": {
+   "open": false
+  },
+  "env-sneezing-4-157297-A-21": {
+   "open": true,
+   "speech_start_s": 1.472,
+   "speech_end_s": 4.0,
+   "close_s": 4.7,
+   "clip_s": 5.0
+  },
+  "env-sneezing-5-187979-A-21": {
+   "open": false
+  },
+  "env-sneezing-5-220026-A-21": {
+   "open": false
+  },
+  "env-sneezing-5-220027-A-21": {
+   "open": false
+  },
+  "env-sneezing-5-221518-A-21": {
+   "open": false
+  },
+  "env-sneezing-5-221593-A-21": {
+   "open": false
+  },
+  "env-snoring-2-114609-B-28": {
+   "open": false
+  },
+  "env-snoring-2-117330-A-28": {
+   "open": true,
+   "speech_start_s": 2.944,
+   "speech_end_s": 3.264,
+   "close_s": 3.964,
+   "clip_s": 5.0
+  },
+  "env-snoring-2-52001-B-28": {
+   "open": false
+  },
+  "env-snoring-2-80313-A-28": {
+   "open": false
+  },
+  "env-snoring-3-130998-A-28": {
+   "open": false
+  },
+  "env-snoring-3-151557-B-28": {
+   "open": false
+  },
+  "env-snoring-4-180337-A-28": {
+   "open": false
+  },
+  "env-snoring-4-183882-B-28": {
+   "open": true,
+   "speech_start_s": 0.416,
+   "speech_end_s": 1.152,
+   "close_s": 1.852,
+   "clip_s": 5.0
+  },
+  "env-snoring-4-184237-A-28": {
+   "open": false
+  },
+  "env-snoring-5-233312-A-28": {
+   "open": false
+  },
+  "env-vacuum_cleaner-1-100210-A-36": {
+   "open": false
+  },
+  "env-vacuum_cleaner-1-79236-A-36": {
+   "open": false
+  },
+  "env-vacuum_cleaner-3-152020-A-36": {
+   "open": false
+  },
+  "env-vacuum_cleaner-4-172733-A-36": {
+   "open": false
+  },
+  "env-vacuum_cleaner-4-172736-B-36": {
+   "open": false
+  },
+  "env-vacuum_cleaner-4-181999-A-36": {
+   "open": false
+  },
+  "env-vacuum_cleaner-5-182007-A-36": {
+   "open": false
+  },
+  "env-vacuum_cleaner-5-182010-A-36": {
+   "open": false
+  },
+  "env-vacuum_cleaner-5-182012-A-36": {
+   "open": false
+  },
+  "env-vacuum_cleaner-5-188365-A-36": {
+   "open": false
+  },
+  "env-washing_machine-1-23996-A-35": {
+   "open": false
+  },
+  "env-washing_machine-2-102567-C-35": {
+   "open": false
+  },
+  "env-washing_machine-2-102567-D-35": {
+   "open": false
+  },
+  "env-washing_machine-2-121909-A-35": {
+   "open": false
+  },
+  "env-washing_machine-3-182710-A-35": {
+   "open": false
+  },
+  "env-washing_machine-4-218199-C-35": {
+   "open": false
+  },
+  "env-washing_machine-4-218199-G-35": {
+   "open": false
+  },
+  "env-washing_machine-5-141683-A-35": {
+   "open": false
+  },
+  "env-washing_machine-5-223810-A-35": {
+   "open": false
+  },
+  "env-washing_machine-5-238021-A-35": {
+   "open": false
+  },
+  "env-wind-1-51035-A-16": {
+   "open": false
+  },
+  "env-wind-1-51036-A-16": {
+   "open": false
+  },
+  "env-wind-1-51037-A-16": {
+   "open": false
+  },
+  "env-wind-2-104952-B-16": {
+   "open": false
+  },
+  "env-wind-2-109371-A-16": {
+   "open": false
+  },
+  "env-wind-3-117504-A-16": {
+   "open": false
+  },
+  "env-wind-3-134699-A-16": {
+   "open": false
+  },
+  "env-wind-3-134699-C-16": {
+   "open": false
+  },
+  "env-wind-4-163608-B-16": {
+   "open": false
+  },
+  "env-wind-4-163609-B-16": {
+   "open": false
+  },
+  "silence-floor-03s": {
+   "open": false
+  },
+  "silence-floor-05s": {
+   "open": false
+  },
+  "silence-floor-08s": {
+   "open": false
+  },
+  "silence-floor-10s": {
+   "open": false
+  },
+  "silence-floor-12s": {
+   "open": false
+  },
+  "silence-floor-15s": {
+   "open": false
+  },
+  "silence-zero-03s": {
+   "open": false
+  },
+  "silence-zero-05s": {
+   "open": false
+  },
+  "silence-zero-08s": {
+   "open": false
+  },
+  "silence-zero-10s": {
+   "open": false
+  },
+  "silence-zero-12s": {
+   "open": false
+  },
+  "silence-zero-15s": {
+   "open": false
+  },
+  "vocal-cough-f0229": {
+   "open": false
+  },
+  "vocal-cough-f0258": {
+   "open": false
+  },
+  "vocal-cough-f0859": {
+   "open": true,
+   "speech_start_s": 1.6,
+   "speech_end_s": 1.952,
+   "close_s": 2.652,
+   "clip_s": 4.737
+  },
+  "vocal-cough-f0872": {
+   "open": false
+  },
+  "vocal-cough-f0922": {
+   "open": false
+  },
+  "vocal-cough-f1089": {
+   "open": true,
+   "speech_start_s": 6.752,
+   "speech_end_s": 7.253,
+   "close_s": 7.953,
+   "clip_s": 7.253
+  },
+  "vocal-cough-f1292": {
+   "open": true,
+   "speech_start_s": 1.472,
+   "speech_end_s": 1.888,
+   "close_s": 2.588,
+   "clip_s": 2.645
+  },
+  "vocal-cough-f1388": {
+   "open": true,
+   "speech_start_s": 2.08,
+   "speech_end_s": 2.987,
+   "close_s": 3.687,
+   "clip_s": 2.987
+  },
+  "vocal-cough-f1525": {
+   "open": false
+  },
+  "vocal-cough-f1680": {
+   "open": false
+  },
+  "vocal-cough-f1945": {
+   "open": false
+  },
+  "vocal-cough-f2414": {
+   "open": false
+  },
+  "vocal-cough-f2443": {
+   "open": true,
+   "speech_start_s": 2.976,
+   "speech_end_s": 4.779,
+   "close_s": 5.479,
+   "clip_s": 4.779
+  },
+  "vocal-cough-f3055": {
+   "open": false
+  },
+  "vocal-cough-f3256": {
+   "open": false
+  },
+  "vocal-cough-m0428": {
+   "open": false
+  },
+  "vocal-cough-m0456": {
+   "open": false
+  },
+  "vocal-cough-m0832": {
+   "open": false
+  },
+  "vocal-cough-m0882": {
+   "open": false
+  },
+  "vocal-cough-m1025": {
+   "open": false
+  },
+  "vocal-cough-m1072": {
+   "open": false
+  },
+  "vocal-cough-m1439": {
+   "open": true,
+   "speech_start_s": 2.208,
+   "speech_end_s": 3.53,
+   "close_s": 4.229,
+   "clip_s": 3.53
+  },
+  "vocal-cough-m1524": {
+   "open": false
+  },
+  "vocal-cough-m1598": {
+   "open": false
+  },
+  "vocal-cough-m2021": {
+   "open": false
+  },
+  "vocal-cough-m2532": {
+   "open": false
+  },
+  "vocal-cough-m2581": {
+   "open": true,
+   "speech_start_s": 0.608,
+   "speech_end_s": 3.328,
+   "close_s": 4.028,
+   "clip_s": 5.387
+  },
+  "vocal-cough-m2721": {
+   "open": false
+  },
+  "vocal-cough-m3058": {
+   "open": false
+  },
+  "vocal-cough-m3129": {
+   "open": false
+  },
+  "vocal-laughter-f0298": {
+   "open": true,
+   "speech_start_s": 2.144,
+   "speech_end_s": 3.296,
+   "close_s": 3.996,
+   "clip_s": 5.888
+  },
+  "vocal-laughter-f0516": {
+   "open": false
+  },
+  "vocal-laughter-f0597": {
+   "open": false
+  },
+  "vocal-laughter-f1111": {
+   "open": true,
+   "speech_start_s": 0.704,
+   "speech_end_s": 5.803,
+   "close_s": 6.503,
+   "clip_s": 5.803
+  },
+  "vocal-laughter-f1184": {
+   "open": false
+  },
+  "vocal-laughter-f1300": {
+   "open": true,
+   "speech_start_s": 0.512,
+   "speech_end_s": 1.728,
+   "close_s": 2.428,
+   "clip_s": 2.731
+  },
+  "vocal-laughter-f1309": {
+   "open": true,
+   "speech_start_s": 0.352,
+   "speech_end_s": 0.96,
+   "close_s": 1.66,
+   "clip_s": 2.322
+  },
+  "vocal-laughter-f1799": {
+   "open": true,
+   "speech_start_s": 0.96,
+   "speech_end_s": 5.28,
+   "close_s": 5.98,
+   "clip_s": 7.083
+  },
+  "vocal-laughter-f1807": {
+   "open": false
+  },
+  "vocal-laughter-f2092": {
+   "open": true,
+   "speech_start_s": 1.632,
+   "speech_end_s": 2.656,
+   "close_s": 3.356,
+   "clip_s": 4.352
+  },
+  "vocal-laughter-f2609": {
+   "open": true,
+   "speech_start_s": 0.832,
+   "speech_end_s": 1.472,
+   "close_s": 2.172,
+   "clip_s": 2.56
+  },
+  "vocal-laughter-f2777": {
+   "open": true,
+   "speech_start_s": 0.896,
+   "speech_end_s": 4.011,
+   "close_s": 4.711,
+   "clip_s": 4.011
+  },
+  "vocal-laughter-f3081": {
+   "open": true,
+   "speech_start_s": 0.992,
+   "speech_end_s": 3.328,
+   "close_s": 4.028,
+   "clip_s": 3.328
+  },
+  "vocal-laughter-f3301": {
+   "open": true,
+   "speech_start_s": 1.152,
+   "speech_end_s": 3.424,
+   "close_s": 4.124,
+   "clip_s": 8.533
+  },
+  "vocal-laughter-f3308": {
+   "open": true,
+   "speech_start_s": 1.056,
+   "speech_end_s": 4.267,
+   "close_s": 4.967,
+   "clip_s": 4.267
+  },
+  "vocal-laughter-m0011": {
+   "open": true,
+   "speech_start_s": 1.056,
+   "speech_end_s": 2.987,
+   "close_s": 3.687,
+   "clip_s": 2.987
+  },
+  "vocal-laughter-m0563": {
+   "open": true,
+   "speech_start_s": 0.736,
+   "speech_end_s": 1.728,
+   "close_s": 2.428,
+   "clip_s": 2.972
+  },
+  "vocal-laughter-m0677": {
+   "open": true,
+   "speech_start_s": 0.832,
+   "speech_end_s": 1.6,
+   "close_s": 2.3,
+   "clip_s": 3.328
+  },
+  "vocal-laughter-m0940": {
+   "open": false
+  },
+  "vocal-laughter-m0967": {
+   "open": true,
+   "speech_start_s": 0.96,
+   "speech_end_s": 4.523,
+   "close_s": 5.223,
+   "clip_s": 4.523
+  },
+  "vocal-laughter-m1066": {
+   "open": true,
+   "speech_start_s": 0.704,
+   "speech_end_s": 2.816,
+   "close_s": 3.516,
+   "clip_s": 4.523
+  },
+  "vocal-laughter-m1109": {
+   "open": false
+  },
+  "vocal-laughter-m1946": {
+   "open": true,
+   "speech_start_s": 0.864,
+   "speech_end_s": 6.741,
+   "close_s": 7.441,
+   "clip_s": 6.741
+  },
+  "vocal-laughter-m2000": {
+   "open": true,
+   "speech_start_s": 1.216,
+   "speech_end_s": 2.144,
+   "close_s": 2.844,
+   "clip_s": 5.888
+  },
+  "vocal-laughter-m2193": {
+   "open": true,
+   "speech_start_s": 0.256,
+   "speech_end_s": 2.219,
+   "close_s": 2.919,
+   "clip_s": 2.219
+  },
+  "vocal-laughter-m2519": {
+   "open": true,
+   "speech_start_s": 0.704,
+   "speech_end_s": 5.547,
+   "close_s": 6.247,
+   "clip_s": 5.547
+  },
+  "vocal-laughter-m2875": {
+   "open": true,
+   "speech_start_s": 0.512,
+   "speech_end_s": 1.248,
+   "close_s": 1.948,
+   "clip_s": 2.048
+  },
+  "vocal-laughter-m3092": {
+   "open": true,
+   "speech_start_s": 0.544,
+   "speech_end_s": 2.219,
+   "close_s": 2.919,
+   "clip_s": 2.219
+  },
+  "vocal-laughter-m3120": {
+   "open": false
+  },
+  "vocal-laughter-m3226": {
+   "open": false
+  },
+  "vocal-sigh-f0128": {
+   "open": false
+  },
+  "vocal-sigh-f0253": {
+   "open": false
+  },
+  "vocal-sigh-f0320": {
+   "open": false
+  },
+  "vocal-sigh-f0327": {
+   "open": false
+  },
+  "vocal-sigh-f0381": {
+   "open": false
+  },
+  "vocal-sigh-f0448": {
+   "open": true,
+   "speech_start_s": 3.04,
+   "speech_end_s": 3.808,
+   "close_s": 4.508,
+   "clip_s": 5.547
+  },
+  "vocal-sigh-f0513": {
+   "open": true,
+   "speech_start_s": 2.176,
+   "speech_end_s": 6.56,
+   "close_s": 7.26,
+   "clip_s": 8.174
+  },
+  "vocal-sigh-f0671": {
+   "open": false
+  },
+  "vocal-sigh-f0752": {
+   "open": true,
+   "speech_start_s": 2.112,
+   "speech_end_s": 2.368,
+   "close_s": 3.068,
+   "clip_s": 4.096
+  },
+  "vocal-sigh-f1104": {
+   "open": false
+  },
+  "vocal-sigh-f1246": {
+   "open": true,
+   "speech_start_s": 1.76,
+   "speech_end_s": 2.336,
+   "close_s": 3.036,
+   "clip_s": 3.622
+  },
+  "vocal-sigh-f2054": {
+   "open": true,
+   "speech_start_s": 0.896,
+   "speech_end_s": 1.216,
+   "close_s": 1.916,
+   "clip_s": 3.53
+  },
+  "vocal-sigh-f2398": {
+   "open": false
+  },
+  "vocal-sigh-f3044": {
+   "open": false
+  },
+  "vocal-sigh-f3239": {
+   "open": true,
+   "speech_start_s": 1.088,
+   "speech_end_s": 6.112,
+   "close_s": 6.812,
+   "clip_s": 7.43
+  },
+  "vocal-sigh-m0046": {
+   "open": false
+  },
+  "vocal-sigh-m0466": {
+   "open": true,
+   "speech_start_s": 0.8,
+   "speech_end_s": 5.12,
+   "close_s": 5.82,
+   "clip_s": 5.12
+  },
+  "vocal-sigh-m0904": {
+   "open": true,
+   "speech_start_s": 2.656,
+   "speech_end_s": 3.872,
+   "close_s": 4.572,
+   "clip_s": 7.68
+  },
+  "vocal-sigh-m1151": {
+   "open": false
+  },
+  "vocal-sigh-m1729": {
+   "open": true,
+   "speech_start_s": 1.376,
+   "speech_end_s": 1.664,
+   "close_s": 2.364,
+   "clip_s": 2.879
+  },
+  "vocal-sigh-m1948": {
+   "open": false
+  },
+  "vocal-sigh-m2053": {
+   "open": true,
+   "speech_start_s": 1.088,
+   "speech_end_s": 1.344,
+   "close_s": 2.044,
+   "clip_s": 3.065
+  },
+  "vocal-sigh-m2256": {
+   "open": true,
+   "speech_start_s": 0.576,
+   "speech_end_s": 0.832,
+   "close_s": 1.532,
+   "clip_s": 2.136
+  },
+  "vocal-sigh-m2444": {
+   "open": true,
+   "speech_start_s": 1.216,
+   "speech_end_s": 2.508,
+   "close_s": 3.208,
+   "clip_s": 2.508
+  },
+  "vocal-sigh-m2477": {
+   "open": false
+  },
+  "vocal-sigh-m2479": {
+   "open": true,
+   "speech_start_s": 2.016,
+   "speech_end_s": 8.576,
+   "close_s": 9.276,
+   "clip_s": 9.472
+  },
+  "vocal-sigh-m2600": {
+   "open": false
+  },
+  "vocal-sigh-m2955": {
+   "open": false
+  },
+  "vocal-sigh-m3150": {
+   "open": false
+  },
+  "vocal-sigh-m3325": {
+   "open": true,
+   "speech_start_s": 0.544,
+   "speech_end_s": 1.504,
+   "close_s": 2.204,
+   "clip_s": 2.731
+  },
+  "vocal-sneeze-f0179": {
+   "open": true,
+   "speech_start_s": 0.928,
+   "speech_end_s": 1.728,
+   "close_s": 2.428,
+   "clip_s": 2.987
+  },
+  "vocal-sneeze-f0619": {
+   "open": false
+  },
+  "vocal-sneeze-f0651": {
+   "open": false
+  },
+  "vocal-sneeze-f0678": {
+   "open": false
+  },
+  "vocal-sneeze-f0969": {
+   "open": false
+  },
+  "vocal-sneeze-f1189": {
+   "open": true,
+   "speech_start_s": 1.728,
+   "speech_end_s": 2.176,
+   "close_s": 2.876,
+   "clip_s": 8.704
+  },
+  "vocal-sneeze-f1380": {
+   "open": true,
+   "speech_start_s": 1.92,
+   "speech_end_s": 2.731,
+   "close_s": 3.431,
+   "clip_s": 2.731
+  },
+  "vocal-sneeze-f1517": {
+   "open": false
+  },
+  "vocal-sneeze-f1685": {
+   "open": false
+  },
+  "vocal-sneeze-f1857": {
+   "open": false
+  },
+  "vocal-sneeze-f1947": {
+   "open": true,
+   "speech_start_s": 0.928,
+   "speech_end_s": 1.216,
+   "close_s": 1.916,
+   "clip_s": 2.389
+  },
+  "vocal-sneeze-f2259": {
+   "open": true,
+   "speech_start_s": 1.056,
+   "speech_end_s": 2.133,
+   "close_s": 2.833,
+   "clip_s": 2.133
+  },
+  "vocal-sneeze-f2322": {
+   "open": false
+  },
+  "vocal-sneeze-f2365": {
+   "open": false
+  },
+  "vocal-sneeze-f2380": {
+   "open": false
+  },
+  "vocal-sneeze-m0256": {
+   "open": false
+  },
+  "vocal-sneeze-m0260": {
+   "open": true,
+   "speech_start_s": 0.768,
+   "speech_end_s": 1.312,
+   "close_s": 2.012,
+   "clip_s": 2.048
+  },
+  "vocal-sneeze-m0297": {
+   "open": false
+  },
+  "vocal-sneeze-m0361": {
+   "open": false
+  },
+  "vocal-sneeze-m0490": {
+   "open": true,
+   "speech_start_s": 1.024,
+   "speech_end_s": 1.536,
+   "close_s": 2.236,
+   "clip_s": 4.181
+  },
+  "vocal-sneeze-m0987": {
+   "open": true,
+   "speech_start_s": 0.64,
+   "speech_end_s": 0.928,
+   "close_s": 1.628,
+   "clip_s": 2.879
+  },
+  "vocal-sneeze-m1206": {
+   "open": true,
+   "speech_start_s": 1.824,
+   "speech_end_s": 2.336,
+   "close_s": 3.036,
+   "clip_s": 4.096
+  },
+  "vocal-sneeze-m1296": {
+   "open": false
+  },
+  "vocal-sneeze-m1564": {
+   "open": false
+  },
+  "vocal-sneeze-m2555": {
+   "open": true,
+   "speech_start_s": 0.928,
+   "speech_end_s": 1.344,
+   "close_s": 2.044,
+   "clip_s": 3.344
+  },
+  "vocal-sneeze-m2571": {
+   "open": false
+  },
+  "vocal-sneeze-m2582": {
+   "open": true,
+   "speech_start_s": 1.184,
+   "speech_end_s": 2.304,
+   "close_s": 3.004,
+   "clip_s": 2.304
+  },
+  "vocal-sneeze-m2820": {
+   "open": false
+  },
+  "vocal-sneeze-m3267": {
+   "open": false
+  },
+  "vocal-sneeze-m3354": {
+   "open": true,
+   "speech_start_s": 1.312,
+   "speech_end_s": 4.16,
+   "close_s": 4.86,
+   "clip_s": 5.291
+  },
+  "vocal-sniff-f0125": {
+   "open": false
+  },
+  "vocal-sniff-f0134": {
+   "open": false
+  },
+  "vocal-sniff-f0513": {
+   "open": false
+  },
+  "vocal-sniff-f0581": {
+   "open": false
+  },
+  "vocal-sniff-f0692": {
+   "open": false
+  },
+  "vocal-sniff-f0974": {
+   "open": false
+  },
+  "vocal-sniff-f1020": {
+   "open": false
+  },
+  "vocal-sniff-f1070": {
+   "open": false
+  },
+  "vocal-sniff-f1236": {
+   "open": false
+  },
+  "vocal-sniff-f1414": {
+   "open": false
+  },
+  "vocal-sniff-f2168": {
+   "open": false
+  },
+  "vocal-sniff-f2169": {
+   "open": false
+  },
+  "vocal-sniff-f2400": {
+   "open": false
+  },
+  "vocal-sniff-f2714": {
+   "open": false
+  },
+  "vocal-sniff-f3054": {
+   "open": false
+  },
+  "vocal-sniff-m0049": {
+   "open": false
+  },
+  "vocal-sniff-m0129": {
+   "open": false
+  },
+  "vocal-sniff-m0372": {
+   "open": false
+  },
+  "vocal-sniff-m0376": {
+   "open": false
+  },
+  "vocal-sniff-m0542": {
+   "open": false
+  },
+  "vocal-sniff-m0898": {
+   "open": false
+  },
+  "vocal-sniff-m0904": {
+   "open": false
+  },
+  "vocal-sniff-m0935": {
+   "open": false
+  },
+  "vocal-sniff-m0943": {
+   "open": false
+  },
+  "vocal-sniff-m1065": {
+   "open": false
+  },
+  "vocal-sniff-m2053": {
+   "open": false
+  },
+  "vocal-sniff-m2158": {
+   "open": false
+  },
+  "vocal-sniff-m2212": {
+   "open": false
+  },
+  "vocal-sniff-m2361": {
+   "open": false
+  },
+  "vocal-sniff-m2457": {
+   "open": false
+  },
+  "vocal-throatclearing-f0028": {
+   "open": true,
+   "speech_start_s": 0.672,
+   "speech_end_s": 2.133,
+   "close_s": 2.833,
+   "clip_s": 2.133
+  },
+  "vocal-throatclearing-f0116": {
+   "open": false
+  },
+  "vocal-throatclearing-f0384": {
+   "open": false
+  },
+  "vocal-throatclearing-f0649": {
+   "open": false
+  },
+  "vocal-throatclearing-f0800": {
+   "open": true,
+   "speech_start_s": 0.928,
+   "speech_end_s": 1.696,
+   "close_s": 2.396,
+   "clip_s": 2.645
+  },
+  "vocal-throatclearing-f1048": {
+   "open": false
+  },
+  "vocal-throatclearing-f1361": {
+   "open": false
+  },
+  "vocal-throatclearing-f1680": {
+   "open": false
+  },
+  "vocal-throatclearing-f1771": {
+   "open": true,
+   "speech_start_s": 0.576,
+   "speech_end_s": 3.136,
+   "close_s": 3.836,
+   "clip_s": 4.523
+  },
+  "vocal-throatclearing-f2450": {
+   "open": true,
+   "speech_start_s": 1.632,
+   "speech_end_s": 2.048,
+   "close_s": 2.748,
+   "clip_s": 4.437
+  },
+  "vocal-throatclearing-f2686": {
+   "open": true,
+   "speech_start_s": 2.656,
+   "speech_end_s": 2.976,
+   "close_s": 3.676,
+   "clip_s": 4.523
+  },
+  "vocal-throatclearing-f2942": {
+   "open": false
+  },
+  "vocal-throatclearing-f3001": {
+   "open": false
+  },
+  "vocal-throatclearing-f3111": {
+   "open": true,
+   "speech_start_s": 1.152,
+   "speech_end_s": 1.728,
+   "close_s": 2.428,
+   "clip_s": 5.973
+  },
+  "vocal-throatclearing-f3156": {
+   "open": true,
+   "speech_start_s": 1.568,
+   "speech_end_s": 4.192,
+   "close_s": 4.892,
+   "clip_s": 5.035
+  },
+  "vocal-throatclearing-m0263": {
+   "open": false
+  },
+  "vocal-throatclearing-m0341": {
+   "open": false
+  },
+  "vocal-throatclearing-m0446": {
+   "open": true,
+   "speech_start_s": 3.904,
+   "speech_end_s": 5.6,
+   "close_s": 6.3,
+   "clip_s": 6.315
+  },
+  "vocal-throatclearing-m0452": {
+   "open": true,
+   "speech_start_s": 1.472,
+   "speech_end_s": 2.4,
+   "close_s": 3.1,
+   "clip_s": 4.011
+  },
+  "vocal-throatclearing-m0459": {
+   "open": false
+  },
+  "vocal-throatclearing-m0586": {
+   "open": false
+  },
+  "vocal-throatclearing-m0798": {
+   "open": false
+  },
+  "vocal-throatclearing-m0861": {
+   "open": false
+  },
+  "vocal-throatclearing-m1471": {
+   "open": false
+  },
+  "vocal-throatclearing-m1905": {
+   "open": false
+  },
+  "vocal-throatclearing-m1950": {
+   "open": false
+  },
+  "vocal-throatclearing-m2052": {
+   "open": false
+  },
+  "vocal-throatclearing-m2473": {
+   "open": false
+  },
+  "vocal-throatclearing-m2708": {
+   "open": false
+  },
+  "vocal-throatclearing-m2759": {
+   "open": true,
+   "speech_start_s": 1.312,
+   "speech_end_s": 1.6,
+   "close_s": 2.3,
+   "clip_s": 2.859
+  }
+ }
+}
