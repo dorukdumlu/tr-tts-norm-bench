@@ -190,11 +190,11 @@ stream was closed.
 | ASR | yes-words, batch | streamed, before close | streamed, including close | any text at close | controls right before close |
 |---|---|---|---|---|---|
 | Google `chirp_2` | 168 of 412 | **4 of 412** | 7 of 412 | 412 of 412 (310 digit strings) | 32/32 |
-| Google `chirp_3` | 7 of 412 | **0 of 412** | 5 of 412 | 101 of 412 (3 digit strings) | 32/32 |
+| Google `chirp_3` | 7 of 412 | **0 of 412** (1 with an 8 s window, below) | 5 of 412 | 101 of 412 (3 digit strings) | 32/32 |
 
 - **Google's speech detector is the gate.** It started a turn for all 32 controls and for 40 of the 412 clips, the
   same 40 for both models, all human sounds (14 sighs, 13 laughs, 9 sneezes, ...). No footstep, keyboard or door
-  knock started one. No clip produced a non-empty interim result. The first final for a real answer arrived a
+  knock started one. Neither model returned any interim result, for any clip, with `interim_results` on. The first final for a real answer arrived a
   median 1.45 s (`chirp_2`) and 1.28 s (`chirp_3`) after the audio ended, 2.34 s at most.
 - **The risk moves to closing the stream.** At close, `chirp_2` returns text for every clip: "1 2 3 4 5 6 7 8 9 10"
   85 times, "3 9 1 2 7 5 6 1 6 8" 68 times. On 50 of the clips (44 non-speech, 6 controls) I replaced the 3 s of
@@ -240,14 +240,29 @@ a real answer, Google had not yet finalized it before close: its endpoint needs 
 
 Google's endpoint is slow on short real answers. The first final arrived a median 3.54 s (`chirp_2`) and 3.39 s
 (`chirp_3`) after the end of speech, 4.70 s at most; within 2 s for 3 and 5 of the 21. The synthetic controls had
-taken a median 2.2 s. No interim result held a yes-word.
+finalized sooner. Neither model returned any interim result for a real answer either.
 
 Google has two settings for this (`results/endpointing/`). `endpointing_sensitivity` SUPERSHORT brought the median
 down to 3.01 s (`chirp_2`) and 2.84 s (`chirp_3`), SHORT to 3.10 s and 3.05 s; `speech_end_timeout` 0.8 s changed
-nothing. SUPERSHORT let no more non-speech through: on the 44 quiet-line clips the text before close was the same
-as with the default, and 6/6 controls came through. So waiting for Google's endpoint, the path that kept the
+nothing. SUPERSHORT let little more non-speech through: on the 44 quiet-line clips the text before close was the same
+as with the default, and 6/6 controls came through; on the 40 human sounds below it added one yes-word for
+`chirp_3`. So waiting for Google's endpoint, the path that kept the
 non-speech out, costs about 3 s per short answer even at its shortest setting; an agent that ends the turn sooner
 with its own VAD and forces a final takes the close-time text above.
+
+**The 3 s window was too short.** The "before close" column above closed the stream 3 s after each clip, but the
+endpoint takes a median 3.4-3.5 s on real speech, and 7 of the 40 clips that started a turn finalized only at close.
+I re-ran those 40 human sounds with 8 s of quiet line (`results/endpointing/vad40-*`); the other 372 never started a
+turn and returned no text before close.
+
+| 40 sounds that started a turn, 8 s quiet line | yes-words before close | any text before close |
+|---|---|---|
+| `chirp_2` default / SUPERSHORT | 4 / 4 | 40 / 40 |
+| `chirp_3` default / SUPERSHORT | 1 / 2 | 36 / 36 |
+
+So waiting for the endpoint, `chirp_3` writes a yes-word for 1 of 412 non-speech clips (0.04-1.4%), not 0:
+"Hı hı." for a throat clearing, plus "He." for a sigh with SUPERSHORT. `chirp_2` stays at 4 of 412, two of them
+now "evet" (a sneeze, a throat clearing).
 
 What to do in an agent: for an irreversible step, do not take "hı hı", "peki" or a one-word "evet" as consent; ask
 for the full sentence or repeat the question. If short answers must count, check them against a sound-event
