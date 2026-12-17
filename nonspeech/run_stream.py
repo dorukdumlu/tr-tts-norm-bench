@@ -52,7 +52,7 @@ def project_id():
     return out.stdout.strip()
 
 
-def streamer(spec, tail_s=TAIL_S, tail_kind="zero"):
+def streamer(spec, tail_s=TAIL_S, tail_kind="zero", sensitivity=None, end_timeout=None):
     from google.api_core.client_options import ClientOptions
     from google.cloud.speech_v2 import SpeechClient
     from google.cloud.speech_v2.types import cloud_speech as cs
@@ -69,6 +69,13 @@ def streamer(spec, tail_s=TAIL_S, tail_kind="zero"):
                 audio_channel_count=1),
             language_codes=["tr-TR"], model=model),
         streaming_features=cs.StreamingRecognitionFeatures(interim_results=True, enable_voice_activity_events=True))
+    if sensitivity:  # STANDARD, SHORT or SUPERSHORT
+        cfg.streaming_features.endpointing_sensitivity = getattr(
+            cs.StreamingRecognitionFeatures.EndpointingSensitivity, "ENDPOINTING_SENSITIVITY_" + sensitivity.upper())
+    if end_timeout is not None:
+        from google.protobuf.duration_pb2 import Duration
+        cfg.streaming_features.voice_activity_timeout = cs.StreamingRecognitionFeatures.VoiceActivityTimeout(
+            speech_end_timeout=Duration(seconds=int(end_timeout), nanos=int(end_timeout % 1 * 1e9)))
 
     def run(y, seed=0):
         pcm = (np.clip(y, -1, 1) * 32767).astype("<i2").tobytes()
@@ -125,6 +132,8 @@ def main():
     ap.add_argument("--tail-s", type=float, default=TAIL_S, help="seconds sent after the clip before closing")
     ap.add_argument("--tail", choices=["zero", "noise"], default="zero",
                     help="what follows the clip: digital silence, or a quiet line (about -60 dBFS)")
+    ap.add_argument("--sensitivity", choices=["standard", "short", "supershort"], help="endpointing_sensitivity")
+    ap.add_argument("--end-timeout", type=float, help="voice_activity_timeout.speech_end_timeout, seconds")
     args = ap.parse_args()
     detail_path = os.path.splitext(args.out)[0] + ".detail.json"
     detail = json.load(open(detail_path, encoding="utf-8")) if os.path.exists(detail_path) else {}
@@ -132,7 +141,7 @@ def main():
     ids = {os.path.splitext(os.path.basename(p))[0]: p for p in paths}
     want = args.only.split(",") if args.only else list(ids)
     todo = [k for k in want if k in ids and k not in detail]
-    run = streamer(args.model, args.tail_s, args.tail)
+    run = streamer(args.model, args.tail_s, args.tail, args.sensitivity, args.end_timeout)
     lock, done = threading.Lock(), [0]
 
     def one(k):

@@ -60,6 +60,23 @@ def main():
             lat = sorted(min(t for t, x, _ in s8[k]["finals"] if x) - s8[k]["audio_end_s"] + tail[k] for k in yes)
             print(f"- `{m}`: min {lat[0]:.2f} s, median {lat[len(lat) // 2]:.2f} s, max {lat[-1]:.2f} s; "
                   f"within 2 s: {sum(x <= 2 for x in lat)}/21, within 3 s: {sum(x <= 3 for x in lat)}/21")
+        ep = os.path.join(HERE, "results", "endpointing")
+        if os.path.isdir(ep):
+            print("\nEndpointing settings (8 s line after the answer; results/endpointing/):\n")
+            print("| ASR | setting | yes before close | first final, median | slowest | within 2 s | end-of-speech event, median |")
+            print("|---|---|---|---|---|---|---|")
+            for m in ["chirp_2", "chirp_3"]:
+                runs = [("default", os.path.join(O, f"stream8-{m}.detail.json"))] + [
+                    (s, os.path.join(ep, f"answers-{m}-{s}.detail.json")) for s in ["short", "supershort", "end0.8"]]
+                for s, p in runs:
+                    d = json.load(open(p, encoding="utf-8"))
+                    lat = sorted(min(t for t, x, _ in d[k]["finals"] if x) - d[k]["audio_end_s"] + tail[k] for k in yes)
+                    end = sorted(min(e[0] for e in d[k]["events"] if "END" in e[1]) - d[k]["audio_end_s"] + tail[k]
+                                 for k in yes if any("END" in e[1] for e in d[k]["events"]))
+                    hit = sum(bucket(d[k]["final_before_close"]) == "AFFIRM" for k in yes)
+                    name = {"end0.8": "speech_end_timeout 0.8 s"}.get(s, s if s == "default" else s.upper())
+                    print(f"| `{m}` | {name} | {hit}/21 | {lat[len(lat) // 2]:.2f} s | {lat[-1]:.2f} s | "
+                          f"{sum(x <= 2 for x in lat)}/21 | {end[len(end) // 2]:.2f} s |")
 
 
 if __name__ == "__main__":

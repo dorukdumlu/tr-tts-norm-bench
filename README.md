@@ -240,9 +240,14 @@ a real answer, Google had not yet finalized it before close: its endpoint needs 
 
 Google's endpoint is slow on short real answers. The first final arrived a median 3.54 s (`chirp_2`) and 3.39 s
 (`chirp_3`) after the end of speech, 4.70 s at most; within 2 s for 3 and 5 of the 21. The synthetic controls had
-taken a median 2.2 s. No interim result held a yes-word. So waiting for Google's endpoint, the path that kept
-the non-speech out, costs about 3.5 s per short answer; an agent that ends the turn sooner with its own VAD
-and forces a final takes the close-time text above.
+taken a median 2.2 s. No interim result held a yes-word.
+
+Google has two settings for this (`results/endpointing/`). `endpointing_sensitivity` SUPERSHORT brought the median
+down to 3.01 s (`chirp_2`) and 2.84 s (`chirp_3`), SHORT to 3.10 s and 3.05 s; `speech_end_timeout` 0.8 s changed
+nothing. SUPERSHORT let no more non-speech through: on the 44 quiet-line clips the text before close was the same
+as with the default, and 6/6 controls came through. So waiting for Google's endpoint, the path that kept the
+non-speech out, costs about 3 s per short answer even at its shortest setting; an agent that ends the turn sooner
+with its own VAD and forces a final takes the close-time text above.
 
 What to do in an agent: for an irreversible step, do not take "hı hı", "peki" or a one-word "evet" as consent; ask
 for the full sentence or repeat the question. If short answers must count, check them against a sound-event
