@@ -18,6 +18,8 @@ from gate_eval import yes_conf  # noqa: E402
 from score import bucket  # noqa: E402
 
 R = os.path.join(HERE, "results")
+# _answers.json labels a08 by its meaning, "hı hı"; what was said was a closed-mouth "hıhım"
+SAID_AS = {"a08": "hıhım"}
 CONF_T = 0.7
 AST_T = 0.6
 # answers/ file, confidence/ file, label; None where the run has no file
@@ -50,7 +52,7 @@ def main():
     for a, _, label in ENGINES:
         rec = load("answers", a + ".json")
         heard = [k for k in yes_ids if bucket(rec[k]["text"]) == "AFFIRM"]
-        missed = ", ".join(f'"{said[k]["said"]}" → "{rec[k]["text"]}"' for k in yes_ids if k not in heard)
+        missed = ", ".join(f'"{SAID_AS.get(k, said[k]["said"])}" → "{rec[k]["text"]}"' for k in yes_ids if k not in heard)
         fp = sum(bucket(rec[k]["text"]) == "AFFIRM" for k in no_ids)
         print(f"| {label} | {len(heard)}/{len(yes_ids)} | {missed or '-'} | {fp}/{len(no_ids)} |")
 

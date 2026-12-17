@@ -139,7 +139,7 @@ what came back.
 - **Not an artefact of loud clips.** The human sounds and controls 20 dB quieter: balbal 14% → 15% yes-words,
   ElevenLabs 0% → 0%, `chirp_3` 3% → 1%, `chirp_2` 26% → 42% (`results/quiet/`).
 - **Real answers.** The controls above are synthetic voices, so I recorded 21 short real yes-answers ("evet",
-  "hı hı", "tamam", "olur", "aynen", "he", "peki", "evet, onaylıyorum"; fast, quiet, tired, next to a cough) and 4
+  "hı hı", "hıhım", "tamam", "olur", "he", "peki", "evet, onaylıyorum"; fast, quiet, tired, next to a cough) and 4
   answers that are not a yes ("hayır, istemiyorum", "yok", "emin değilim"...), one speaker, laptop microphone, then
   8 kHz μ-law. One more "hayır" was left out: on listening back it was not clearly said.
 
@@ -147,7 +147,7 @@ what came back.
 |---|---|---|---|
 | Google `chirp_3` | 20/21 | "he" → "Hı." | 0/4 |
 | Google `chirp_2` | 20/21 | "he" → "ha" | 0/4 |
-| balbal-v2 | 20/21 | "hı hı" → "Nihal?" | 0/4 |
+| balbal-v2 | 20/21 | "hıhım" → "Nihal?" | 0/4 |
 | ElevenLabs Scribe v2 | 19/21 | "he" → "Ha?", "onaylıyorum" → "Maalesef" | 0/4 |
 | Whisper large-v3-turbo | 19/21 | "he" → "A", "peki" → "Thank you." | 0/4 |
 | Google `long` | **15/21** | all three "hı hı", a quiet "evet", "he", "evet onaylıyorum" → "en son hallediyorum" | 0/4 |
@@ -220,7 +220,11 @@ controls, and sent them again (`results/isolate/`):
 | streamed, closed after 3 s of silence | 1 of 44 | 44 of 44 | 6/6 |
 | streamed, finalized before close (any tail) | 0 of 44 | 0 or 1 of 44 | 6/6 with a 3 s tail, 0/6 with 0 or 1 s |
 
-The December WAV run gave the November text for 50 of 50. What does not move: `chirp_2` writes something for every
+The December WAV run gave the November text for 50 of 50. On all 412 clips, 3 s of digital silence after each
+clip takes batch `chirp_2` from 168 yes-words to 34 (8%), with 311 digit strings and text for 412 of 412
+(`results/isolate/full/`). The other models barely move: `chirp_3` gave the same 7 yes-words with and without the
+silence (on its 84 clips with text, 40 empty ones and 6 controls), and Whisper large-v3-turbo went from 8 to 4,
+still writing text for every clip ("Altyazı M.K." 301 times). balbal was not re-run. What does not move: `chirp_2` writes something for every
 non-speech clip whenever it is made to finalize. What moves is which words: 3 s of silence after the clip turns
 most of the "evet" into digit strings, in batch as in streaming. The yes-word rate is a property of the framing
 as much as of the model; the any-text rate and the endpoint are the stable results. With 0 or 1 s of silence after
@@ -248,6 +252,7 @@ python nonspeech/run_stream.py --model chirp_2@us-central1 --audio nonspeech/aud
 python nonspeech/run_stream.py --model chirp_3@us --audio nonspeech/audio --out nonspeech/results/stream/chirp_3.json
 python nonspeech/score_stream.py nonspeech/clips.json chirp_2:nonspeech/results/google-chirp_2.json:nonspeech/results/stream/chirp_2.detail.json chirp_3:nonspeech/results/google-chirp_3.json:nonspeech/results/stream/chirp_3.detail.json
 # noise tail: add --tail noise --tail-s 8 --only <ids>; the 50 ids are the keys of nonspeech/results/stream-noise8/chirp_2.detail.json
+# full framing run: run_api.py --tail-s 3 on all clips; local ASRs on a copy of the clips with 3 s of silence appended
 # framing: run_api.py --engine google:chirp_2@us-central1 [--explicit] [--tail-s 3] --only <ids>, run_stream.py --tail-s 0|1 --only <ids>; ids are the keys of results/isolate/chirp_2-wav.json
 ```
 
