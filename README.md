@@ -230,6 +230,20 @@ most of the "evet" into digit strings, in batch as in streaming. The yes-word ra
 as much as of the model; the any-text rate and the endpoint are the stable results. With 0 or 1 s of silence after
 a real answer, Google had not yet finalized it before close: its endpoint needs more than a second.
 
+**Real answers, streamed.** I recorded the 26 answers again (same list, same speaker, laptop microphone, same
+8 kHz μ-law band; `results/answers2/`, recordings not in the repo) and sent them batch and streamed:
+
+| ASR | batch | stream, before close (3 s) | stream, before close (8 s line) | stream, final | non-yes read as yes |
+|---|---|---|---|---|---|
+| `chirp_2` | 17/21 | 9/21 | 18/21 | 18/21 | 0/15 |
+| `chirp_3` | 19/21 | 10/21 | 17/21 | 17/21 | 0/15 |
+
+Google's endpoint is slow on short real answers. The first final arrived a median 3.54 s (`chirp_2`) and 3.39 s
+(`chirp_3`) after the end of speech, 4.70 s at most; within 2 s for 3 and 5 of the 21. The synthetic controls had
+taken a median 2.2 s. No interim result held a yes-word. So waiting for Google's endpoint, the path that kept
+the non-speech out, costs about 3.5 s per short answer; an agent that ends the turn sooner with its own VAD
+and forces a final takes the close-time text above.
+
 What to do in an agent: for an irreversible step, do not take "hı hı", "peki" or a one-word "evet" as consent; ask
 for the full sentence or repeat the question. If short answers must count, check them against a sound-event
 classifier rather than the ASR's own confidence. If the ASR is Whisper, check that an empty turn can actually happen.
@@ -252,6 +266,7 @@ python nonspeech/run_stream.py --model chirp_2@us-central1 --audio nonspeech/aud
 python nonspeech/run_stream.py --model chirp_3@us --audio nonspeech/audio --out nonspeech/results/stream/chirp_3.json
 python nonspeech/score_stream.py nonspeech/clips.json chirp_2:nonspeech/results/google-chirp_2.json:nonspeech/results/stream/chirp_2.detail.json chirp_3:nonspeech/results/google-chirp_3.json:nonspeech/results/stream/chirp_3.detail.json
 # noise tail: add --tail noise --tail-s 8 --only <ids>; the 50 ids are the keys of nonspeech/results/stream-noise8/chirp_2.detail.json
+python nonspeech/answers_stream_eval.py --audio <the 26 recordings, 8 kHz>   # real answers streamed
 # full framing run: run_api.py --tail-s 3 on all clips; local ASRs on a copy of the clips with 3 s of silence appended
 # framing: run_api.py --engine google:chirp_2@us-central1 [--explicit] [--tail-s 3] --only <ids>, run_stream.py --tail-s 0|1 --only <ids>; ids are the keys of results/isolate/chirp_2-wav.json
 ```

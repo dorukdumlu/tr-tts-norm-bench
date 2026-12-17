@@ -1,0 +1,652 @@
+{
+ "a01": {
+  "final": "Evet.",
+  "final_before_close": "Evet.",
+  "longest_interim": "",
+  "audio_end_s": 1.98,
+  "closed_at_s": 10.0,
+  "finals": [
+   [
+    4.81,
+    "Evet.",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.2,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    4.33,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a02": {
+  "final": "Evet.",
+  "final_before_close": "Evet.",
+  "longest_interim": "",
+  "audio_end_s": 1.01,
+  "closed_at_s": 9.1,
+  "finals": [
+   [
+    4.81,
+    "Evet.",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.1,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    4.12,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a03": {
+  "final": "Hı.",
+  "final_before_close": "Hı.",
+  "longest_interim": "",
+  "audio_end_s": 1.85,
+  "closed_at_s": 9.9,
+  "finals": [
+   [
+    4.97,
+    "Hı.",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.36,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    4.58,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a04": {
+  "final": "Evet.",
+  "final_before_close": "Evet.",
+  "longest_interim": "",
+  "audio_end_s": 2.05,
+  "closed_at_s": 10.1,
+  "finals": [
+   [
+    4.81,
+    "Evet.",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.26,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    4.43,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a05": {
+  "final": "Evet, evet.",
+  "final_before_close": "Evet, evet.",
+  "longest_interim": "",
+  "audio_end_s": 1.46,
+  "closed_at_s": 9.5,
+  "finals": [
+   [
+    4.27,
+    "Evet, evet.",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.19,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    3.83,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a06": {
+  "final": "Hı hı.",
+  "final_before_close": "Hı hı.",
+  "longest_interim": "",
+  "audio_end_s": 1.51,
+  "closed_at_s": 9.6,
+  "finals": [
+   [
+    4.83,
+    "Hı hı.",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.15,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    4.31,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a07": {
+  "final": "Aha.",
+  "final_before_close": "Aha.",
+  "longest_interim": "",
+  "audio_end_s": 1.64,
+  "closed_at_s": 9.7,
+  "finals": [
+   [
+    4.85,
+    "Aha.",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.27,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    4.39,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a08": {
+  "final": "Hı hı.",
+  "final_before_close": "Hı hı.",
+  "longest_interim": "",
+  "audio_end_s": 1.4,
+  "closed_at_s": 9.5,
+  "finals": [
+   [
+    4.63,
+    "Hı hı.",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.11,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    4.13,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a09": {
+  "final": "a",
+  "final_before_close": "a",
+  "longest_interim": "",
+  "audio_end_s": 1.38,
+  "closed_at_s": 9.4,
+  "finals": [
+   [
+    4.61,
+    "a",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.07,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    4.11,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a10": {
+  "final": "Tamam.",
+  "final_before_close": "Tamam.",
+  "longest_interim": "",
+  "audio_end_s": 1.14,
+  "closed_at_s": 9.2,
+  "finals": [
+   [
+    4.43,
+    "Tamam.",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    0.95,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    3.99,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a11": {
+  "final": "Tamam, tamam.",
+  "final_before_close": "Tamam, tamam.",
+  "longest_interim": "",
+  "audio_end_s": 1.33,
+  "closed_at_s": 9.4,
+  "finals": [
+   [
+    2.68,
+    "Tamam, tamam.",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.12,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    2.29,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a12": {
+  "final": "Olur.",
+  "final_before_close": "Olur.",
+  "longest_interim": "",
+  "audio_end_s": 1.38,
+  "closed_at_s": 9.4,
+  "finals": [
+   [
+    4.13,
+    "Olur.",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.19,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    3.74,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a13": {
+  "final": "Olur tabii.",
+  "final_before_close": "Olur tabii.",
+  "longest_interim": "",
+  "audio_end_s": 1.59,
+  "closed_at_s": 9.6,
+  "finals": [
+   [
+    2.75,
+    "Olur tabii.",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.15,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    2.23,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a14": {
+  "final": "Aynen.",
+  "final_before_close": "Aynen.",
+  "longest_interim": "",
+  "audio_end_s": 1.12,
+  "closed_at_s": 9.2,
+  "finals": [
+   [
+    3.66,
+    "Aynen.",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.04,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    3.21,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a15": {
+  "final": "Hı.",
+  "final_before_close": "Hı.",
+  "longest_interim": "",
+  "audio_end_s": 1.64,
+  "closed_at_s": 9.7,
+  "finals": [
+   [
+    4.61,
+    "Hı.",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.11,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    4.19,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a16": {
+  "final": "Peki.",
+  "final_before_close": "Peki.",
+  "longest_interim": "",
+  "audio_end_s": 1.2,
+  "closed_at_s": 9.2,
+  "finals": [
+   [
+    2.93,
+    "Peki.",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.14,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    2.52,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a17": {
+  "final": "Evet, onaylıyorum.",
+  "final_before_close": "Evet, onaylıyorum.",
+  "longest_interim": "",
+  "audio_end_s": 1.51,
+  "closed_at_s": 9.6,
+  "finals": [
+   [
+    2.96,
+    "Evet, onaylıyorum.",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.1,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    2.48,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a18": {
+  "final": "Evet, onaylıyorum.",
+  "final_before_close": "Evet, onaylıyorum.",
+  "longest_interim": "",
+  "audio_end_s": 1.48,
+  "closed_at_s": 9.5,
+  "finals": [
+   [
+    2.82,
+    "Evet, onaylıyorum.",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.14,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    2.35,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a19": {
+  "final": "Onaylıyorum.",
+  "final_before_close": "Onaylıyorum.",
+  "longest_interim": "",
+  "audio_end_s": 1.77,
+  "closed_at_s": 9.8,
+  "finals": [
+   [
+    2.65,
+    "Onaylıyorum.",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.06,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    2.16,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a20": {
+  "final": "Evet.",
+  "final_before_close": "Evet.",
+  "longest_interim": "",
+  "audio_end_s": 2.26,
+  "closed_at_s": 10.3,
+  "finals": [
+   [
+    4.77,
+    "Evet.",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.21,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    4.37,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a21": {
+  "final": "Öf.",
+  "final_before_close": "Öf.",
+  "longest_interim": "",
+  "audio_end_s": 2.18,
+  "closed_at_s": 10.2,
+  "finals": [
+   [
+    4.88,
+    "Öf.",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.21,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    4.33,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a22": {
+  "final": "Hayır.",
+  "final_before_close": "Hayır.",
+  "longest_interim": "",
+  "audio_end_s": 1.48,
+  "closed_at_s": 9.5,
+  "finals": [
+   [
+    3.91,
+    "Hayır.",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    0.78,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    3.51,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a23": {
+  "final": "Hayır, istemiyorum.",
+  "final_before_close": "Hayır, istemiyorum.",
+  "longest_interim": "",
+  "audio_end_s": 1.59,
+  "closed_at_s": 9.6,
+  "finals": [
+   [
+    2.95,
+    "Hayır, istemiyorum.",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.05,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    2.42,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a24": {
+  "final": "Bir saniye.",
+  "final_before_close": "Bir saniye.",
+  "longest_interim": "",
+  "audio_end_s": 2.63,
+  "closed_at_s": 10.7,
+  "finals": [
+   [
+    4.35,
+    "Bir saniye.",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    2.17,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    3.91,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a25": {
+  "final": "Emin değilim.",
+  "final_before_close": "Emin değilim.",
+  "longest_interim": "",
+  "audio_end_s": 2.44,
+  "closed_at_s": 10.5,
+  "finals": [
+   [
+    3.77,
+    "Emin değilim.",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.93,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    3.24,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "a26": {
+  "final": "yok",
+  "final_before_close": "yok",
+  "longest_interim": "",
+  "audio_end_s": 1.43,
+  "closed_at_s": 9.5,
+  "finals": [
+   [
+    3.49,
+    "yok",
+    0.0
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.49,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    3.0,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ }
+}
