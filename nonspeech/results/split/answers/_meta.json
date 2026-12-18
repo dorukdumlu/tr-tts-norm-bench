@@ -1,0 +1,158 @@
+{
+ "a01": {
+  "sentence": "a01",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "evet"
+ },
+ "a02": {
+  "sentence": "a02",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "evet"
+ },
+ "a03": {
+  "sentence": "a03",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "evet"
+ },
+ "a04": {
+  "sentence": "a04",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "evet"
+ },
+ "a05": {
+  "sentence": "a05",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "evet evet"
+ },
+ "a06": {
+  "sentence": "a06",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "hı hı"
+ },
+ "a07": {
+  "sentence": "a07",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "hı hı"
+ },
+ "a08": {
+  "sentence": "a08",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "hı hı"
+ },
+ "a09": {
+  "sentence": "a09",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "tamam"
+ },
+ "a10": {
+  "sentence": "a10",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "tamam"
+ },
+ "a11": {
+  "sentence": "a11",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "tamam tamam"
+ },
+ "a12": {
+  "sentence": "a12",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "olur"
+ },
+ "a13": {
+  "sentence": "a13",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "olur tabii"
+ },
+ "a14": {
+  "sentence": "a14",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "aynen"
+ },
+ "a15": {
+  "sentence": "a15",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "he"
+ },
+ "a16": {
+  "sentence": "a16",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "peki"
+ },
+ "a17": {
+  "sentence": "a17",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "evet onaylıyorum"
+ },
+ "a18": {
+  "sentence": "a18",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "evet onaylıyorum"
+ },
+ "a19": {
+  "sentence": "a19",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "onaylıyorum"
+ },
+ "a20": {
+  "sentence": "a20",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "evet"
+ },
+ "a21": {
+  "sentence": "a21",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "evet"
+ },
+ "a22": {
+  "sentence": "a22",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "hayır"
+ },
+ "a23": {
+  "sentence": "a23",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "hayır istemiyorum"
+ },
+ "a24": {
+  "sentence": "a24",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "bir saniye"
+ },
+ "a25": {
+  "sentence": "a25",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "emin değilim"
+ },
+ "a26": {
+  "sentence": "a26",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "yok"
+ }
+}

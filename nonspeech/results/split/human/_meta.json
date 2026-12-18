@@ -1,0 +1,170 @@
+{
+ "num01-human": {
+  "sentence": "num01",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Doğum yılım 1900 87."
+ },
+ "num02-human": {
+  "sentence": "num02",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Telefon numaram 0532 418 27 63."
+ },
+ "num03-human": {
+  "sentence": "num03",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Yaklaşık 2500 lira ödüyorum."
+ },
+ "num04-human": {
+  "sentence": "num04",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Ayda üç dört kez kullanıyorum."
+ },
+ "num05-human": {
+  "sentence": "num05",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Müşteri numaram 4 7 1 9 0 2."
+ },
+ "num06-human": {
+  "sentence": "num06",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Yaşım 40 5."
+ },
+ "op01-human": {
+  "sentence": "op01",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Fiyatlar biraz yüksek ama hizmetten genel olarak memnunum."
+ },
+ "op02-human": {
+  "sentence": "op02",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Çekim gücü iyi ama müşteri hizmetlerine ulaşmak çok zor."
+ },
+ "op03-human": {
+  "sentence": "op03",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Uygulamayı kullanıyorum ama son güncellemeden sonra sık sık donuyor."
+ },
+ "op04-human": {
+  "sentence": "op04",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "İnternet hızı yeterli yalnız akşamları biraz yavaşlıyor."
+ },
+ "op05-human": {
+  "sentence": "op05",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Daha önce başka bir şirketteydim fiyat yüzünden buraya geçtim."
+ },
+ "op06-human": {
+  "sentence": "op06",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Tavsiye ederim ama faturalar daha anlaşılır olmalı."
+ },
+ "op07-human": {
+  "sentence": "op07",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Paketi değiştirmek istiyorum daha fazla internet daha az dakika olsun."
+ },
+ "op08-human": {
+  "sentence": "op08",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Mağazadaki çalışan çok ilgiliydi sorunumu hemen çözdü."
+ },
+ "pl01-human": {
+  "sentence": "pl01",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Kadıköy'de Moda Caddesi'nde oturuyorum."
+ },
+ "pl02-human": {
+  "sentence": "pl02",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Adım Ayşe Yılmaz."
+ },
+ "pl03-human": {
+  "sentence": "pl03",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Ankara Çankaya ilçesinde yaşıyorum."
+ },
+ "pl04-human": {
+  "sentence": "pl04",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "İzmir'den Karşıyaka şubesinden aldım."
+ },
+ "pl05-human": {
+  "sentence": "pl05",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Soyadım Öztürk Ö ile."
+ },
+ "pl06-human": {
+  "sentence": "pl06",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Bursa'da Nilüfer'de çalışıyorum."
+ },
+ "yn01-human": {
+  "sentence": "yn01",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Evet ama sadece hafta sonları kullanıyorum."
+ },
+ "yn02-human": {
+  "sentence": "yn02",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Hayır geçen ay aboneliğimi iptal ettim."
+ },
+ "yn03-human": {
+  "sentence": "yn03",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Evet eşim de aynı hattı kullanıyor."
+ },
+ "yn04-human": {
+  "sentence": "yn04",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Tamam ama önce fiyatı öğrenmek istiyorum."
+ },
+ "yn05-human": {
+  "sentence": "yn05",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Hayır ben o kampanyayı hiç duymadım."
+ },
+ "yn06-human": {
+  "sentence": "yn06",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Evet onaylıyorum ama faturayı e-postayla gönderin."
+ },
+ "yn07-human": {
+  "sentence": "yn07",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Olabilir yalnız akşam saatlerinde arayın."
+ },
+ "yn08-human": {
+  "sentence": "yn08",
+  "voice": "doruk",
+  "pause_ms": null,
+  "text": "Hayır şu an konuşmak için uygun değilim."
+ }
+}

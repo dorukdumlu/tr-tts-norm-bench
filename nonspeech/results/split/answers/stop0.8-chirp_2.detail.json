@@ -1,0 +1,974 @@
+{
+ "a01": {
+  "text": "evet evet evet",
+  "stops": [
+   2.0
+  ],
+  "audio_end_s": 1.976,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      6.357,
+      "evet",
+      0.97
+     ]
+    ],
+    "first_response_at": 6.357,
+    "closed_at": 1.926,
+    "audio_to_s": 2.0,
+    "done_at": 6.365
+   },
+   {
+    "audio_from_s": 2.0,
+    "opened_at": 1.931,
+    "finals": [
+     [
+      7.441,
+      "evet evet",
+      0.596
+     ]
+    ],
+    "first_response_at": 7.441,
+    "closed_at": 3.901,
+    "audio_to_s": 3.976,
+    "done_at": 7.45
+   }
+  ],
+  "error": null
+ },
+ "a02": {
+  "text": "evet",
+  "stops": [],
+  "audio_end_s": 1.014,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      7.345,
+      "evet",
+      0.991
+     ]
+    ],
+    "first_response_at": 7.345,
+    "closed_at": 3.021,
+    "audio_to_s": 3.014,
+    "done_at": 7.353
+   }
+  ],
+  "error": null
+ },
+ "a03": {
+  "text": "evet 1 2 3 4 5 6 7 8 9 10",
+  "stops": [
+   1.74
+  ],
+  "audio_end_s": 1.846,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      7.592,
+      "evet",
+      0.968
+     ]
+    ],
+    "first_response_at": 7.592,
+    "closed_at": 1.723,
+    "audio_to_s": 1.74,
+    "done_at": 7.601
+   },
+   {
+    "audio_from_s": 1.74,
+    "opened_at": 1.723,
+    "finals": [
+     [
+      8.131,
+      "1 2 3 4 5 6 7 8 9 10",
+      0.751
+     ]
+    ],
+    "first_response_at": 8.131,
+    "closed_at": 3.823,
+    "audio_to_s": 3.846,
+    "done_at": 8.138
+   }
+  ],
+  "error": null
+ },
+ "a04": {
+  "text": "evet 1 2 3 4 5 6 7 8 9 10",
+  "stops": [
+   1.96
+  ],
+  "audio_end_s": 2.054,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      3.014,
+      "evet",
+      0.996
+     ]
+    ],
+    "first_response_at": 3.014,
+    "closed_at": 1.901,
+    "audio_to_s": 1.96,
+    "done_at": 3.031
+   },
+   {
+    "audio_from_s": 1.96,
+    "opened_at": 1.901,
+    "finals": [
+     [
+      5.135,
+      "1 2 3 4 5 6 7 8 9 10",
+      0.757
+     ]
+    ],
+    "first_response_at": 5.135,
+    "closed_at": 4.013,
+    "audio_to_s": 4.054,
+    "done_at": 5.17
+   }
+  ],
+  "error": null
+ },
+ "a05": {
+  "text": "evet evet evet evet",
+  "stops": [
+   1.92
+  ],
+  "audio_end_s": 1.456,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      2.595,
+      "evet evet",
+      0.897
+     ]
+    ],
+    "first_response_at": 2.595,
+    "closed_at": 1.901,
+    "audio_to_s": 1.92,
+    "done_at": 2.596
+   },
+   {
+    "audio_from_s": 1.92,
+    "opened_at": 1.901,
+    "finals": [
+     [
+      4.218,
+      "evet evet",
+      0.597
+     ]
+    ],
+    "first_response_at": 4.218,
+    "closed_at": 3.4,
+    "audio_to_s": 3.456,
+    "done_at": 4.221
+   }
+  ],
+  "error": null
+ },
+ "a06": {
+  "text": "aha evet",
+  "stops": [
+   1.68
+  ],
+  "audio_end_s": 1.508,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      2.451,
+      "aha",
+      0.567
+     ]
+    ],
+    "first_response_at": 2.451,
+    "closed_at": 1.6,
+    "audio_to_s": 1.68,
+    "done_at": 2.459
+   },
+   {
+    "audio_from_s": 1.68,
+    "opened_at": 1.601,
+    "finals": [
+     [
+      4.255,
+      "evet",
+      0.378
+     ]
+    ],
+    "first_response_at": 4.255,
+    "closed_at": 3.5,
+    "audio_to_s": 3.508,
+    "done_at": 4.26
+   }
+  ],
+  "error": null
+ },
+ "a07": {
+  "text": "aha evet evet",
+  "stops": [
+   1.68
+  ],
+  "audio_end_s": 1.638,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      2.332,
+      "aha",
+      0.622
+     ]
+    ],
+    "first_response_at": 2.332,
+    "closed_at": 1.6,
+    "audio_to_s": 1.68,
+    "done_at": 2.332
+   },
+   {
+    "audio_from_s": 1.68,
+    "opened_at": 1.6,
+    "finals": [
+     [
+      4.584,
+      "evet evet",
+      0.604
+     ]
+    ],
+    "first_response_at": 4.584,
+    "closed_at": 3.6,
+    "audio_to_s": 3.638,
+    "done_at": 4.593
+   }
+  ],
+  "error": null
+ },
+ "a08": {
+  "text": "hı hı evet",
+  "stops": [
+   1.68
+  ],
+  "audio_end_s": 1.404,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      2.362,
+      "hı hı",
+      0.729
+     ]
+    ],
+    "first_response_at": 2.362,
+    "closed_at": 1.604,
+    "audio_to_s": 1.68,
+    "done_at": 2.363
+   },
+   {
+    "audio_from_s": 1.68,
+    "opened_at": 1.604,
+    "finals": [
+     [
+      4.43,
+      "evet",
+      0.423
+     ]
+    ],
+    "first_response_at": 4.43,
+    "closed_at": 3.4,
+    "audio_to_s": 3.404,
+    "done_at": 4.43
+   }
+  ],
+  "error": null
+ },
+ "a09": {
+  "text": "ağabey",
+  "stops": [],
+  "audio_end_s": 1.378,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.082,
+      "ağabey",
+      0.425
+     ]
+    ],
+    "first_response_at": 4.082,
+    "closed_at": 3.3,
+    "audio_to_s": 3.378,
+    "done_at": 4.09
+   }
+  ],
+  "error": null
+ },
+ "a10": {
+  "text": "tamam",
+  "stops": [],
+  "audio_end_s": 1.144,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      3.927,
+      "tamam",
+      0.964
+     ]
+    ],
+    "first_response_at": 3.927,
+    "closed_at": 3.102,
+    "audio_to_s": 3.144,
+    "done_at": 3.93
+   }
+  ],
+  "error": null
+ },
+ "a11": {
+  "text": "tamam tamam evet",
+  "stops": [
+   1.86
+  ],
+  "audio_end_s": 1.326,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      2.541,
+      "tamam tamam",
+      0.926
+     ]
+    ],
+    "first_response_at": 2.541,
+    "closed_at": 1.809,
+    "audio_to_s": 1.86,
+    "done_at": 2.545
+   },
+   {
+    "audio_from_s": 1.86,
+    "opened_at": 1.809,
+    "finals": [
+     [
+      4.046,
+      "evet",
+      0.45
+     ]
+    ],
+    "first_response_at": 4.046,
+    "closed_at": 3.301,
+    "audio_to_s": 3.326,
+    "done_at": 4.052
+   }
+  ],
+  "error": null
+ },
+ "a12": {
+  "text": "olur",
+  "stops": [],
+  "audio_end_s": 1.378,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.219,
+      "olur",
+      0.887
+     ]
+    ],
+    "first_response_at": 4.219,
+    "closed_at": 3.3,
+    "audio_to_s": 3.378,
+    "done_at": 4.22
+   }
+  ],
+  "error": null
+ },
+ "a13": {
+  "text": "olur tabii evet",
+  "stops": [
+   1.96
+  ],
+  "audio_end_s": 1.586,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      2.681,
+      "olur tabii",
+      0.905
+     ]
+    ],
+    "first_response_at": 2.681,
+    "closed_at": 1.9,
+    "audio_to_s": 1.96,
+    "done_at": 2.69
+   },
+   {
+    "audio_from_s": 1.96,
+    "opened_at": 1.9,
+    "finals": [
+     [
+      4.268,
+      "evet",
+      0.422
+     ]
+    ],
+    "first_response_at": 4.268,
+    "closed_at": 3.5,
+    "audio_to_s": 3.586,
+    "done_at": 4.269
+   }
+  ],
+  "error": null
+ },
+ "a14": {
+  "text": "aynen evet evet",
+  "stops": [
+   1.54
+  ],
+  "audio_end_s": 1.118,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      2.293,
+      "aynen",
+      0.813
+     ]
+    ],
+    "first_response_at": 2.293,
+    "closed_at": 1.5,
+    "audio_to_s": 1.54,
+    "done_at": 2.294
+   },
+   {
+    "audio_from_s": 1.54,
+    "opened_at": 1.501,
+    "finals": [
+     [
+      3.915,
+      "evet evet",
+      0.609
+     ]
+    ],
+    "first_response_at": 3.915,
+    "closed_at": 3.101,
+    "audio_to_s": 3.118,
+    "done_at": 3.916
+   }
+  ],
+  "error": null
+ },
+ "a15": {
+  "text": "a evet evet",
+  "stops": [
+   1.64
+  ],
+  "audio_end_s": 1.638,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      2.321,
+      "a",
+      0.163
+     ]
+    ],
+    "first_response_at": 2.321,
+    "closed_at": 1.6,
+    "audio_to_s": 1.64,
+    "done_at": 2.33
+   },
+   {
+    "audio_from_s": 1.64,
+    "opened_at": 1.6,
+    "finals": [
+     [
+      4.327,
+      "evet evet",
+      0.616
+     ]
+    ],
+    "first_response_at": 4.327,
+    "closed_at": 3.6,
+    "audio_to_s": 3.638,
+    "done_at": 4.337
+   }
+  ],
+  "error": null
+ },
+ "a16": {
+  "text": "peki ya evet",
+  "stops": [
+   1.6
+  ],
+  "audio_end_s": 1.196,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      2.355,
+      "peki ya",
+      0.775
+     ]
+    ],
+    "first_response_at": 2.355,
+    "closed_at": 1.5,
+    "audio_to_s": 1.6,
+    "done_at": 2.365
+   },
+   {
+    "audio_from_s": 1.6,
+    "opened_at": 1.5,
+    "finals": [
+     [
+      3.923,
+      "evet",
+      0.426
+     ]
+    ],
+    "first_response_at": 3.923,
+    "closed_at": 3.101,
+    "audio_to_s": 3.196,
+    "done_at": 3.93
+   }
+  ],
+  "error": null
+ },
+ "a17": {
+  "text": "evet onaylıyorum evet",
+  "stops": [
+   2.02
+  ],
+  "audio_end_s": 1.508,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      2.936,
+      "evet onaylıyorum",
+      0.923
+     ]
+    ],
+    "first_response_at": 2.936,
+    "closed_at": 2.0,
+    "audio_to_s": 2.02,
+    "done_at": 2.954
+   },
+   {
+    "audio_from_s": 2.02,
+    "opened_at": 2.0,
+    "finals": [
+     [
+      4.221,
+      "evet",
+      0.461
+     ]
+    ],
+    "first_response_at": 4.221,
+    "closed_at": 3.5,
+    "audio_to_s": 3.508,
+    "done_at": 4.229
+   }
+  ],
+  "error": null
+ },
+ "a18": {
+  "text": "evet onaylıyorum evet",
+  "stops": [
+   2.06
+  ],
+  "audio_end_s": 1.482,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      3.125,
+      "evet onaylıyorum",
+      0.972
+     ]
+    ],
+    "first_response_at": 3.125,
+    "closed_at": 2.001,
+    "audio_to_s": 2.06,
+    "done_at": 3.134
+   },
+   {
+    "audio_from_s": 2.06,
+    "opened_at": 2.001,
+    "finals": [
+     [
+      4.124,
+      "evet",
+      0.45
+     ]
+    ],
+    "first_response_at": 4.124,
+    "closed_at": 3.4,
+    "audio_to_s": 3.482,
+    "done_at": 4.124
+   }
+  ],
+  "error": null
+ },
+ "a19": {
+  "text": "onaylıyorum evet",
+  "stops": [
+   1.8
+  ],
+  "audio_end_s": 1.768,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      2.518,
+      "onaylıyorum",
+      0.985
+     ]
+    ],
+    "first_response_at": 2.518,
+    "closed_at": 1.701,
+    "audio_to_s": 1.8,
+    "done_at": 2.518
+   },
+   {
+    "audio_from_s": 1.8,
+    "opened_at": 1.701,
+    "finals": [
+     [
+      4.726,
+      "evet",
+      0.369
+     ]
+    ],
+    "first_response_at": 4.726,
+    "closed_at": 3.7,
+    "audio_to_s": 3.768,
+    "done_at": 4.733
+   }
+  ],
+  "error": null
+ },
+ "a20": {
+  "text": "evet 1 2 3 4 5 6 7 8 9 10",
+  "stops": [
+   2.24
+  ],
+  "audio_end_s": 2.262,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      2.923,
+      "evet",
+      0.981
+     ]
+    ],
+    "first_response_at": 2.923,
+    "closed_at": 2.2,
+    "audio_to_s": 2.24,
+    "done_at": 2.923
+   },
+   {
+    "audio_from_s": 2.24,
+    "opened_at": 2.2,
+    "finals": [
+     [
+      5.165,
+      "1 2 3 4 5 6 7 8 9 10",
+      0.775
+     ]
+    ],
+    "first_response_at": 5.165,
+    "closed_at": 4.204,
+    "audio_to_s": 4.262,
+    "done_at": 5.178
+   }
+  ],
+  "error": null
+ },
+ "a21": {
+  "text": "ev evet",
+  "stops": [
+   2.6
+  ],
+  "audio_end_s": 2.184,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      3.583,
+      "ev",
+      0.253
+     ]
+    ],
+    "first_response_at": 3.583,
+    "closed_at": 2.527,
+    "audio_to_s": 2.6,
+    "done_at": 3.584
+   },
+   {
+    "audio_from_s": 2.6,
+    "opened_at": 2.527,
+    "finals": [
+     [
+      4.881,
+      "evet",
+      0.448
+     ]
+    ],
+    "first_response_at": 4.881,
+    "closed_at": 4.101,
+    "audio_to_s": 4.184,
+    "done_at": 4.881
+   }
+  ],
+  "error": null
+ },
+ "a22": {
+  "text": "hayır evet evet",
+  "stops": [
+   1.6
+  ],
+  "audio_end_s": 1.482,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      2.289,
+      "hayır",
+      0.734
+     ]
+    ],
+    "first_response_at": 2.289,
+    "closed_at": 1.5,
+    "audio_to_s": 1.6,
+    "done_at": 2.297
+   },
+   {
+    "audio_from_s": 1.6,
+    "opened_at": 1.5,
+    "finals": [
+     [
+      4.364,
+      "evet evet",
+      0.606
+     ]
+    ],
+    "first_response_at": 4.364,
+    "closed_at": 3.4,
+    "audio_to_s": 3.482,
+    "done_at": 4.365
+   }
+  ],
+  "error": null
+ },
+ "a23": {
+  "text": "hayır istemiyorum evet evet",
+  "stops": [
+   1.92
+  ],
+  "audio_end_s": 1.586,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      2.814,
+      "hayır istemiyorum",
+      0.956
+     ]
+    ],
+    "first_response_at": 2.814,
+    "closed_at": 1.901,
+    "audio_to_s": 1.92,
+    "done_at": 2.814
+   },
+   {
+    "audio_from_s": 1.92,
+    "opened_at": 1.901,
+    "finals": [
+     [
+      4.8,
+      "evet evet",
+      0.61
+     ]
+    ],
+    "first_response_at": 4.8,
+    "closed_at": 3.523,
+    "audio_to_s": 3.586,
+    "done_at": 4.888
+   }
+  ],
+  "error": null
+ },
+ "a24": {
+  "text": "1 saniye evet",
+  "stops": [
+   2.98
+  ],
+  "audio_end_s": 2.626,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      3.804,
+      "1 saniye",
+      0.849
+     ]
+    ],
+    "first_response_at": 3.804,
+    "closed_at": 2.904,
+    "audio_to_s": 2.98,
+    "done_at": 3.804
+   },
+   {
+    "audio_from_s": 2.98,
+    "opened_at": 2.904,
+    "finals": [
+     [
+      5.987,
+      "evet",
+      0.405
+     ]
+    ],
+    "first_response_at": 5.987,
+    "closed_at": 4.626,
+    "audio_to_s": 4.626,
+    "done_at": 5.997
+   }
+  ],
+  "error": null
+ },
+ "a25": {
+  "text": "emin değilim evet evet",
+  "stops": [
+   2.86
+  ],
+  "audio_end_s": 2.444,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      3.564,
+      "emin değilim",
+      0.906
+     ]
+    ],
+    "first_response_at": 3.564,
+    "closed_at": 2.8,
+    "audio_to_s": 2.86,
+    "done_at": 3.574
+   },
+   {
+    "audio_from_s": 2.86,
+    "opened_at": 2.8,
+    "finals": [
+     [
+      5.164,
+      "evet evet",
+      0.614
+     ]
+    ],
+    "first_response_at": 5.164,
+    "closed_at": 4.4,
+    "audio_to_s": 4.444,
+    "done_at": 5.173
+   }
+  ],
+  "error": null
+ },
+ "a26": {
+  "text": "yok evet",
+  "stops": [
+   1.8
+  ],
+  "audio_end_s": 1.43,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      2.528,
+      "yok",
+      0.984
+     ]
+    ],
+    "first_response_at": 2.528,
+    "closed_at": 1.7,
+    "audio_to_s": 1.8,
+    "done_at": 2.537
+   },
+   {
+    "audio_from_s": 1.8,
+    "opened_at": 1.7,
+    "finals": [
+     [
+      4.244,
+      "evet",
+      0.438
+     ]
+    ],
+    "first_response_at": 4.244,
+    "closed_at": 3.4,
+    "audio_to_s": 3.43,
+    "done_at": 4.254
+   }
+  ],
+  "error": null
+ }
+}

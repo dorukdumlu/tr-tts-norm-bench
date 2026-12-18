@@ -1,0 +1,728 @@
+{
+ "num01-human": {
+  "final": "doğum yılım 1987",
+  "final_before_close": "doğum yılım 1987",
+  "longest_interim": "",
+  "audio_end_s": 4.07,
+  "closed_at_s": 12.1,
+  "finals": [
+   [
+    4.94,
+    "doğum yılım 1987",
+    0.986
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.51,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    4.38,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "num02-human": {
+  "final": "telefon numaram 0532 418 27 63",
+  "final_before_close": "telefon numaram 0532 418 27 63",
+  "longest_interim": "",
+  "audio_end_s": 7.16,
+  "closed_at_s": 15.2,
+  "finals": [
+   [
+    4.71,
+    "telefon numaram 0532",
+    0.942
+   ],
+   [
+    8.49,
+    "418 27 63",
+    0.982
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.53,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    4.17,
+    "SPEECH_ACTIVITY_END"
+   ],
+   [
+    4.71,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    7.43,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "num03-human": {
+  "final": "500 yaklaşık ₺1.500 ödüyorum",
+  "final_before_close": "500 yaklaşık ₺1.500 ödüyorum",
+  "longest_interim": "",
+  "audio_end_s": 4.87,
+  "closed_at_s": 12.9,
+  "finals": [
+   [
+    5.57,
+    "500 yaklaşık ₺1.500 ödüyorum",
+    0.856
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.48,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    5.0,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "num04-human": {
+  "final": "ayda üç dört kez kullanıyorum",
+  "final_before_close": "ayda üç dört kez kullanıyorum",
+  "longest_interim": "",
+  "audio_end_s": 4.02,
+  "closed_at_s": 12.1,
+  "finals": [
+   [
+    4.58,
+    "ayda üç dört kez kullanıyorum",
+    0.841
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.75,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    4.02,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "num05-human": {
+  "final": "numaram 4 7 1 9 0 2",
+  "final_before_close": "numaram 4 7 1 9 0 2",
+  "longest_interim": "",
+  "audio_end_s": 5.0,
+  "closed_at_s": 13.1,
+  "finals": [
+   [
+    5.74,
+    "numaram 4 7 1 9 0 2",
+    0.936
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.37,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    5.15,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "num06-human": {
+  "final": "45",
+  "final_before_close": "45",
+  "longest_interim": "",
+  "audio_end_s": 2.66,
+  "closed_at_s": 10.7,
+  "finals": [
+   [
+    3.9,
+    "45",
+    0.933
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.36,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    3.39,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "op01-human": {
+  "final": "biraz yüksek ama hizmetten genel olarak memnunum",
+  "final_before_close": "biraz yüksek ama hizmetten genel olarak memnunum",
+  "longest_interim": "",
+  "audio_end_s": 6.1,
+  "closed_at_s": 14.1,
+  "finals": [
+   [
+    5.96,
+    "biraz yüksek ama hizmetten genel olarak memnunum",
+    0.933
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.76,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    5.41,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "op02-human": {
+  "final": "ama müşteri hizmetlerine ulaşmak çok zor",
+  "final_before_close": "ama müşteri hizmetlerine ulaşmak çok zor",
+  "longest_interim": "",
+  "audio_end_s": 5.34,
+  "closed_at_s": 13.4,
+  "finals": [
+   [
+    6.74,
+    "ama müşteri hizmetlerine ulaşmak çok zor",
+    0.913
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.4,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    5.79,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "op03-human": {
+  "final": "dnm'yi kullanıyorum ama son güncellemeden sonra sık sık donuyor",
+  "final_before_close": "dnm'yi kullanıyorum ama son güncellemeden sonra sık sık donuyor",
+  "longest_interim": "",
+  "audio_end_s": 5.81,
+  "closed_at_s": 13.9,
+  "finals": [
+   [
+    6.54,
+    "dnm'yi kullanıyorum ama son güncellemeden sonra sık sık donuyor",
+    0.82
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.41,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    5.96,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "op04-human": {
+  "final": "İnternet ozu yeterli akşamları biraz yavaşlıyor",
+  "final_before_close": "İnternet ozu yeterli akşamları biraz yavaşlıyor",
+  "longest_interim": "",
+  "audio_end_s": 5.71,
+  "closed_at_s": 13.8,
+  "finals": [
+   [
+    3.97,
+    "İnternet ozu yeterli",
+    0.726
+   ],
+   [
+    6.54,
+    "akşamları biraz yavaşlıyor",
+    0.913
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.64,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    3.25,
+    "SPEECH_ACTIVITY_END"
+   ],
+   [
+    3.97,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    6.01,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "op05-human": {
+  "final": "hani bir şirketteydim fiyat yüzünden buraya geçtim",
+  "final_before_close": "hani bir şirketteydim fiyat yüzünden buraya geçtim",
+  "longest_interim": "",
+  "audio_end_s": 5.13,
+  "closed_at_s": 13.2,
+  "finals": [
+   [
+    5.56,
+    "hani bir şirketteydim fiyat yüzünden buraya geçtim",
+    0.929
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.28,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    4.95,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "op06-human": {
+  "final": "ama faturalar daha anlaşılır olmalı",
+  "final_before_close": "ama faturalar daha anlaşılır olmalı",
+  "longest_interim": "",
+  "audio_end_s": 4.85,
+  "closed_at_s": 12.9,
+  "finals": [
+   [
+    5.76,
+    "ama faturalar daha anlaşılır olmalı",
+    0.938
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.38,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    4.97,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "op07-human": {
+  "final": "değiştirmek istiyorum daha fazla internet daha az dakika olsun",
+  "final_before_close": "değiştirmek istiyorum daha fazla internet daha az dakika olsun",
+  "longest_interim": "",
+  "audio_end_s": 5.91,
+  "closed_at_s": 14.0,
+  "finals": [
+   [
+    6.41,
+    "değiştirmek istiyorum daha fazla internet daha az dakika olsun",
+    0.934
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.58,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    5.83,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "op08-human": {
+  "final": "mağazadaki çalışan çok ilgiliydi sorunumu hemen çözdü",
+  "final_before_close": "mağazadaki çalışan çok ilgiliydi sorunumu hemen çözdü",
+  "longest_interim": "",
+  "audio_end_s": 5.21,
+  "closed_at_s": 13.3,
+  "finals": [
+   [
+    6.34,
+    "mağazadaki çalışan çok ilgiliydi sorunumu hemen çözdü",
+    0.937
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.52,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    5.72,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "pl01-human": {
+  "final": "sadıklar'da moda caddesi'nde oturuyorum",
+  "final_before_close": "sadıklar'da moda caddesi'nde oturuyorum",
+  "longest_interim": "",
+  "audio_end_s": 3.83,
+  "closed_at_s": 11.9,
+  "finals": [
+   [
+    4.93,
+    "sadıklar'da moda caddesi'nde oturuyorum",
+    0.894
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.43,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    4.37,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "pl02-human": {
+  "final": "adım ayşe yılmaz",
+  "final_before_close": "adım ayşe yılmaz",
+  "longest_interim": "",
+  "audio_end_s": 3.63,
+  "closed_at_s": 11.7,
+  "finals": [
+   [
+    4.27,
+    "adım ayşe yılmaz",
+    0.962
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.58,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    3.72,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "pl03-human": {
+  "final": "ankara Çankaya ilçesinde yaşıyorum",
+  "final_before_close": "ankara Çankaya ilçesinde yaşıyorum",
+  "longest_interim": "",
+  "audio_end_s": 3.73,
+  "closed_at_s": 11.8,
+  "finals": [
+   [
+    4.93,
+    "ankara Çankaya ilçesinde yaşıyorum",
+    0.939
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.66,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    4.19,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "pl04-human": {
+  "final": "İzmir'den karşıyaka şubesinden aldım",
+  "final_before_close": "İzmir'den karşıyaka şubesinden aldım",
+  "longest_interim": "",
+  "audio_end_s": 3.57,
+  "closed_at_s": 11.6,
+  "finals": [
+   [
+    4.59,
+    "İzmir'den karşıyaka şubesinden aldım",
+    0.844
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.36,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    3.99,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "pl05-human": {
+  "final": "aşçılık öyle",
+  "final_before_close": "aşçılık öyle",
+  "longest_interim": "",
+  "audio_end_s": 2.92,
+  "closed_at_s": 11.0,
+  "finals": [
+   [
+    3.98,
+    "aşçılık öyle",
+    0.476
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.35,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    3.47,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "pl06-human": {
+  "final": "saba müdür yardımcısı",
+  "final_before_close": "saba müdür yardımcısı",
+  "longest_interim": "",
+  "audio_end_s": 3.31,
+  "closed_at_s": 11.4,
+  "finals": [
+   [
+    4.32,
+    "saba müdür yardımcısı",
+    0.538
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.4,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    3.71,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "yn01-human": {
+  "final": "evet ama sadece alt sonları kullanıyorum",
+  "final_before_close": "evet ama sadece alt sonları kullanıyorum",
+  "longest_interim": "",
+  "audio_end_s": 4.07,
+  "closed_at_s": 12.1,
+  "finals": [
+   [
+    4.19,
+    "evet ama sadece alt sonları kullanıyorum",
+    0.808
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.38,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    3.65,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "yn02-human": {
+  "final": "ay geçen ay baniliğimi iptal ettim",
+  "final_before_close": "ay geçen ay baniliğimi iptal ettim",
+  "longest_interim": "",
+  "audio_end_s": 3.81,
+  "closed_at_s": 11.9,
+  "finals": [
+   [
+    4.47,
+    "ay geçen ay baniliğimi iptal ettim",
+    0.796
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.8,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    3.94,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "yn03-human": {
+  "final": "eşim de aynı hattı kullanıyor",
+  "final_before_close": "eşim de aynı hattı kullanıyor",
+  "longest_interim": "",
+  "audio_end_s": 3.81,
+  "closed_at_s": 11.9,
+  "finals": [
+   [
+    3.79,
+    "eşim de aynı hattı kullanıyor",
+    0.87
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.46,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    3.25,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "yn04-human": {
+  "final": "tamam ama önce fiyatı öğrenmek istiyorum",
+  "final_before_close": "tamam ama önce fiyatı öğrenmek istiyorum",
+  "longest_interim": "",
+  "audio_end_s": 4.04,
+  "closed_at_s": 12.1,
+  "finals": [
+   [
+    5.13,
+    "tamam ama önce fiyatı öğrenmek istiyorum",
+    0.879
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.58,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    4.34,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "yn05-human": {
+  "final": "hayır ben o kampanyayı hiç duymadım",
+  "final_before_close": "hayır ben o kampanyayı hiç duymadım",
+  "longest_interim": "",
+  "audio_end_s": 3.73,
+  "closed_at_s": 11.8,
+  "finals": [
+   [
+    4.78,
+    "hayır ben o kampanyayı hiç duymadım",
+    0.976
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.42,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    4.22,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "yn06-human": {
+  "final": "evet onaylıyorum ama faturayı e-postayla gönderin",
+  "final_before_close": "evet onaylıyorum ama faturayı e-postayla gönderin",
+  "longest_interim": "",
+  "audio_end_s": 4.8,
+  "closed_at_s": 12.8,
+  "finals": [
+   [
+    5.83,
+    "evet onaylıyorum ama faturayı e-postayla gönderin",
+    0.902
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.82,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    5.22,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "yn07-human": {
+  "final": "olabilir yalnız akşam saatlerinde arayın",
+  "final_before_close": "olabilir yalnız akşam saatlerinde arayın",
+  "longest_interim": "",
+  "audio_end_s": 3.86,
+  "closed_at_s": 11.9,
+  "finals": [
+   [
+    5.18,
+    "olabilir yalnız akşam saatlerinde arayın",
+    0.927
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.34,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    4.35,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ },
+ "yn08-human": {
+  "final": "hayır şu an konuşmak için uygun değilim",
+  "final_before_close": "hayır şu an konuşmak için uygun değilim",
+  "longest_interim": "",
+  "audio_end_s": 3.03,
+  "closed_at_s": 11.1,
+  "finals": [
+   [
+    3.95,
+    "hayır şu an konuşmak için uygun değilim",
+    0.965
+   ]
+  ],
+  "interims": [],
+  "events": [
+   [
+    1.25,
+    "SPEECH_ACTIVITY_BEGIN"
+   ],
+   [
+    3.38,
+    "SPEECH_ACTIVITY_END"
+   ]
+  ]
+ }
+}

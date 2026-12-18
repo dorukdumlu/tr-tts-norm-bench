@@ -1,0 +1,674 @@
+{
+ "yn01-p300-wavenet-a": {
+  "sentence": "yn01",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Evet ama sadece hafta sonları kullanıyorum."
+ },
+ "yn02-p300-wavenet-a": {
+  "sentence": "yn02",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Hayır geçen ay aboneliğimi iptal ettim."
+ },
+ "yn03-p300-wavenet-a": {
+  "sentence": "yn03",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Evet eşim de aynı hattı kullanıyor."
+ },
+ "yn04-p300-wavenet-a": {
+  "sentence": "yn04",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Tamam ama önce fiyatı öğrenmek istiyorum."
+ },
+ "yn05-p300-wavenet-a": {
+  "sentence": "yn05",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Hayır ben o kampanyayı hiç duymadım."
+ },
+ "yn06-p300-wavenet-a": {
+  "sentence": "yn06",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Evet onaylıyorum ama faturayı e-postayla gönderin."
+ },
+ "yn07-p300-wavenet-a": {
+  "sentence": "yn07",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Olabilir yalnız akşam saatlerinde arayın."
+ },
+ "yn08-p300-wavenet-a": {
+  "sentence": "yn08",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Hayır şu an konuşmak için uygun değilim."
+ },
+ "num01-p300-wavenet-a": {
+  "sentence": "num01",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Doğum yılım 1900 87."
+ },
+ "num02-p300-wavenet-a": {
+  "sentence": "num02",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Telefon numaram 0532 418 27 63."
+ },
+ "num03-p300-wavenet-a": {
+  "sentence": "num03",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Yaklaşık 2500 lira ödüyorum."
+ },
+ "num04-p300-wavenet-a": {
+  "sentence": "num04",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Ayda üç dört kez kullanıyorum."
+ },
+ "num05-p300-wavenet-a": {
+  "sentence": "num05",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Müşteri numaram 4 7 1 9 0 2."
+ },
+ "num06-p300-wavenet-a": {
+  "sentence": "num06",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Yaşım 40 5."
+ },
+ "pl01-p300-wavenet-a": {
+  "sentence": "pl01",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Kadıköy'de Moda Caddesi'nde oturuyorum."
+ },
+ "pl02-p300-wavenet-a": {
+  "sentence": "pl02",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Adım Ayşe Yılmaz."
+ },
+ "pl03-p300-wavenet-a": {
+  "sentence": "pl03",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Ankara Çankaya ilçesinde yaşıyorum."
+ },
+ "pl04-p300-wavenet-a": {
+  "sentence": "pl04",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "İzmir'den Karşıyaka şubesinden aldım."
+ },
+ "pl05-p300-wavenet-a": {
+  "sentence": "pl05",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Soyadım Öztürk Ö ile."
+ },
+ "pl06-p300-wavenet-a": {
+  "sentence": "pl06",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Bursa'da Nilüfer'de çalışıyorum."
+ },
+ "op01-p300-wavenet-a": {
+  "sentence": "op01",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Fiyatlar biraz yüksek ama hizmetten genel olarak memnunum."
+ },
+ "op02-p300-wavenet-a": {
+  "sentence": "op02",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Çekim gücü iyi ama müşteri hizmetlerine ulaşmak çok zor."
+ },
+ "op03-p300-wavenet-a": {
+  "sentence": "op03",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Uygulamayı kullanıyorum ama son güncellemeden sonra sık sık donuyor."
+ },
+ "op04-p300-wavenet-a": {
+  "sentence": "op04",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "İnternet hızı yeterli yalnız akşamları biraz yavaşlıyor."
+ },
+ "op05-p300-wavenet-a": {
+  "sentence": "op05",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Daha önce başka bir şirketteydim fiyat yüzünden buraya geçtim."
+ },
+ "op06-p300-wavenet-a": {
+  "sentence": "op06",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Tavsiye ederim ama faturalar daha anlaşılır olmalı."
+ },
+ "op07-p300-wavenet-a": {
+  "sentence": "op07",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Paketi değiştirmek istiyorum daha fazla internet daha az dakika olsun."
+ },
+ "op08-p300-wavenet-a": {
+  "sentence": "op08",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 300,
+  "text": "Mağazadaki çalışan çok ilgiliydi sorunumu hemen çözdü."
+ },
+ "yn01-p700-wavenet-a": {
+  "sentence": "yn01",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Evet ama sadece hafta sonları kullanıyorum."
+ },
+ "yn02-p700-wavenet-a": {
+  "sentence": "yn02",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Hayır geçen ay aboneliğimi iptal ettim."
+ },
+ "yn03-p700-wavenet-a": {
+  "sentence": "yn03",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Evet eşim de aynı hattı kullanıyor."
+ },
+ "yn04-p700-wavenet-a": {
+  "sentence": "yn04",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Tamam ama önce fiyatı öğrenmek istiyorum."
+ },
+ "yn05-p700-wavenet-a": {
+  "sentence": "yn05",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Hayır ben o kampanyayı hiç duymadım."
+ },
+ "yn06-p700-wavenet-a": {
+  "sentence": "yn06",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Evet onaylıyorum ama faturayı e-postayla gönderin."
+ },
+ "yn07-p700-wavenet-a": {
+  "sentence": "yn07",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Olabilir yalnız akşam saatlerinde arayın."
+ },
+ "yn08-p700-wavenet-a": {
+  "sentence": "yn08",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Hayır şu an konuşmak için uygun değilim."
+ },
+ "num01-p700-wavenet-a": {
+  "sentence": "num01",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Doğum yılım 1900 87."
+ },
+ "num02-p700-wavenet-a": {
+  "sentence": "num02",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Telefon numaram 0532 418 27 63."
+ },
+ "num03-p700-wavenet-a": {
+  "sentence": "num03",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Yaklaşık 2500 lira ödüyorum."
+ },
+ "num04-p700-wavenet-a": {
+  "sentence": "num04",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Ayda üç dört kez kullanıyorum."
+ },
+ "num05-p700-wavenet-a": {
+  "sentence": "num05",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Müşteri numaram 4 7 1 9 0 2."
+ },
+ "num06-p700-wavenet-a": {
+  "sentence": "num06",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Yaşım 40 5."
+ },
+ "pl01-p700-wavenet-a": {
+  "sentence": "pl01",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Kadıköy'de Moda Caddesi'nde oturuyorum."
+ },
+ "pl02-p700-wavenet-a": {
+  "sentence": "pl02",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Adım Ayşe Yılmaz."
+ },
+ "pl03-p700-wavenet-a": {
+  "sentence": "pl03",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Ankara Çankaya ilçesinde yaşıyorum."
+ },
+ "pl04-p700-wavenet-a": {
+  "sentence": "pl04",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "İzmir'den Karşıyaka şubesinden aldım."
+ },
+ "pl05-p700-wavenet-a": {
+  "sentence": "pl05",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Soyadım Öztürk Ö ile."
+ },
+ "pl06-p700-wavenet-a": {
+  "sentence": "pl06",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Bursa'da Nilüfer'de çalışıyorum."
+ },
+ "op01-p700-wavenet-a": {
+  "sentence": "op01",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Fiyatlar biraz yüksek ama hizmetten genel olarak memnunum."
+ },
+ "op02-p700-wavenet-a": {
+  "sentence": "op02",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Çekim gücü iyi ama müşteri hizmetlerine ulaşmak çok zor."
+ },
+ "op03-p700-wavenet-a": {
+  "sentence": "op03",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Uygulamayı kullanıyorum ama son güncellemeden sonra sık sık donuyor."
+ },
+ "op04-p700-wavenet-a": {
+  "sentence": "op04",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "İnternet hızı yeterli yalnız akşamları biraz yavaşlıyor."
+ },
+ "op05-p700-wavenet-a": {
+  "sentence": "op05",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Daha önce başka bir şirketteydim fiyat yüzünden buraya geçtim."
+ },
+ "op06-p700-wavenet-a": {
+  "sentence": "op06",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Tavsiye ederim ama faturalar daha anlaşılır olmalı."
+ },
+ "op07-p700-wavenet-a": {
+  "sentence": "op07",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Paketi değiştirmek istiyorum daha fazla internet daha az dakika olsun."
+ },
+ "op08-p700-wavenet-a": {
+  "sentence": "op08",
+  "voice": "tr-TR-Wavenet-A",
+  "pause_ms": 700,
+  "text": "Mağazadaki çalışan çok ilgiliydi sorunumu hemen çözdü."
+ },
+ "yn01-p300-wavenet-b": {
+  "sentence": "yn01",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Evet ama sadece hafta sonları kullanıyorum."
+ },
+ "yn02-p300-wavenet-b": {
+  "sentence": "yn02",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Hayır geçen ay aboneliğimi iptal ettim."
+ },
+ "yn03-p300-wavenet-b": {
+  "sentence": "yn03",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Evet eşim de aynı hattı kullanıyor."
+ },
+ "yn04-p300-wavenet-b": {
+  "sentence": "yn04",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Tamam ama önce fiyatı öğrenmek istiyorum."
+ },
+ "yn05-p300-wavenet-b": {
+  "sentence": "yn05",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Hayır ben o kampanyayı hiç duymadım."
+ },
+ "yn06-p300-wavenet-b": {
+  "sentence": "yn06",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Evet onaylıyorum ama faturayı e-postayla gönderin."
+ },
+ "yn07-p300-wavenet-b": {
+  "sentence": "yn07",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Olabilir yalnız akşam saatlerinde arayın."
+ },
+ "yn08-p300-wavenet-b": {
+  "sentence": "yn08",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Hayır şu an konuşmak için uygun değilim."
+ },
+ "num01-p300-wavenet-b": {
+  "sentence": "num01",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Doğum yılım 1900 87."
+ },
+ "num02-p300-wavenet-b": {
+  "sentence": "num02",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Telefon numaram 0532 418 27 63."
+ },
+ "num03-p300-wavenet-b": {
+  "sentence": "num03",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Yaklaşık 2500 lira ödüyorum."
+ },
+ "num04-p300-wavenet-b": {
+  "sentence": "num04",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Ayda üç dört kez kullanıyorum."
+ },
+ "num05-p300-wavenet-b": {
+  "sentence": "num05",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Müşteri numaram 4 7 1 9 0 2."
+ },
+ "num06-p300-wavenet-b": {
+  "sentence": "num06",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Yaşım 40 5."
+ },
+ "pl01-p300-wavenet-b": {
+  "sentence": "pl01",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Kadıköy'de Moda Caddesi'nde oturuyorum."
+ },
+ "pl02-p300-wavenet-b": {
+  "sentence": "pl02",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Adım Ayşe Yılmaz."
+ },
+ "pl03-p300-wavenet-b": {
+  "sentence": "pl03",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Ankara Çankaya ilçesinde yaşıyorum."
+ },
+ "pl04-p300-wavenet-b": {
+  "sentence": "pl04",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "İzmir'den Karşıyaka şubesinden aldım."
+ },
+ "pl05-p300-wavenet-b": {
+  "sentence": "pl05",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Soyadım Öztürk Ö ile."
+ },
+ "pl06-p300-wavenet-b": {
+  "sentence": "pl06",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Bursa'da Nilüfer'de çalışıyorum."
+ },
+ "op01-p300-wavenet-b": {
+  "sentence": "op01",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Fiyatlar biraz yüksek ama hizmetten genel olarak memnunum."
+ },
+ "op02-p300-wavenet-b": {
+  "sentence": "op02",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Çekim gücü iyi ama müşteri hizmetlerine ulaşmak çok zor."
+ },
+ "op03-p300-wavenet-b": {
+  "sentence": "op03",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Uygulamayı kullanıyorum ama son güncellemeden sonra sık sık donuyor."
+ },
+ "op04-p300-wavenet-b": {
+  "sentence": "op04",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "İnternet hızı yeterli yalnız akşamları biraz yavaşlıyor."
+ },
+ "op05-p300-wavenet-b": {
+  "sentence": "op05",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Daha önce başka bir şirketteydim fiyat yüzünden buraya geçtim."
+ },
+ "op06-p300-wavenet-b": {
+  "sentence": "op06",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Tavsiye ederim ama faturalar daha anlaşılır olmalı."
+ },
+ "op07-p300-wavenet-b": {
+  "sentence": "op07",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Paketi değiştirmek istiyorum daha fazla internet daha az dakika olsun."
+ },
+ "op08-p300-wavenet-b": {
+  "sentence": "op08",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 300,
+  "text": "Mağazadaki çalışan çok ilgiliydi sorunumu hemen çözdü."
+ },
+ "yn01-p700-wavenet-b": {
+  "sentence": "yn01",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Evet ama sadece hafta sonları kullanıyorum."
+ },
+ "yn02-p700-wavenet-b": {
+  "sentence": "yn02",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Hayır geçen ay aboneliğimi iptal ettim."
+ },
+ "yn03-p700-wavenet-b": {
+  "sentence": "yn03",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Evet eşim de aynı hattı kullanıyor."
+ },
+ "yn04-p700-wavenet-b": {
+  "sentence": "yn04",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Tamam ama önce fiyatı öğrenmek istiyorum."
+ },
+ "yn05-p700-wavenet-b": {
+  "sentence": "yn05",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Hayır ben o kampanyayı hiç duymadım."
+ },
+ "yn06-p700-wavenet-b": {
+  "sentence": "yn06",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Evet onaylıyorum ama faturayı e-postayla gönderin."
+ },
+ "yn07-p700-wavenet-b": {
+  "sentence": "yn07",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Olabilir yalnız akşam saatlerinde arayın."
+ },
+ "yn08-p700-wavenet-b": {
+  "sentence": "yn08",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Hayır şu an konuşmak için uygun değilim."
+ },
+ "num01-p700-wavenet-b": {
+  "sentence": "num01",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Doğum yılım 1900 87."
+ },
+ "num02-p700-wavenet-b": {
+  "sentence": "num02",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Telefon numaram 0532 418 27 63."
+ },
+ "num03-p700-wavenet-b": {
+  "sentence": "num03",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Yaklaşık 2500 lira ödüyorum."
+ },
+ "num04-p700-wavenet-b": {
+  "sentence": "num04",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Ayda üç dört kez kullanıyorum."
+ },
+ "num05-p700-wavenet-b": {
+  "sentence": "num05",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Müşteri numaram 4 7 1 9 0 2."
+ },
+ "num06-p700-wavenet-b": {
+  "sentence": "num06",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Yaşım 40 5."
+ },
+ "pl01-p700-wavenet-b": {
+  "sentence": "pl01",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Kadıköy'de Moda Caddesi'nde oturuyorum."
+ },
+ "pl02-p700-wavenet-b": {
+  "sentence": "pl02",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Adım Ayşe Yılmaz."
+ },
+ "pl03-p700-wavenet-b": {
+  "sentence": "pl03",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Ankara Çankaya ilçesinde yaşıyorum."
+ },
+ "pl04-p700-wavenet-b": {
+  "sentence": "pl04",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "İzmir'den Karşıyaka şubesinden aldım."
+ },
+ "pl05-p700-wavenet-b": {
+  "sentence": "pl05",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Soyadım Öztürk Ö ile."
+ },
+ "pl06-p700-wavenet-b": {
+  "sentence": "pl06",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Bursa'da Nilüfer'de çalışıyorum."
+ },
+ "op01-p700-wavenet-b": {
+  "sentence": "op01",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Fiyatlar biraz yüksek ama hizmetten genel olarak memnunum."
+ },
+ "op02-p700-wavenet-b": {
+  "sentence": "op02",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Çekim gücü iyi ama müşteri hizmetlerine ulaşmak çok zor."
+ },
+ "op03-p700-wavenet-b": {
+  "sentence": "op03",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Uygulamayı kullanıyorum ama son güncellemeden sonra sık sık donuyor."
+ },
+ "op04-p700-wavenet-b": {
+  "sentence": "op04",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "İnternet hızı yeterli yalnız akşamları biraz yavaşlıyor."
+ },
+ "op05-p700-wavenet-b": {
+  "sentence": "op05",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Daha önce başka bir şirketteydim fiyat yüzünden buraya geçtim."
+ },
+ "op06-p700-wavenet-b": {
+  "sentence": "op06",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Tavsiye ederim ama faturalar daha anlaşılır olmalı."
+ },
+ "op07-p700-wavenet-b": {
+  "sentence": "op07",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Paketi değiştirmek istiyorum daha fazla internet daha az dakika olsun."
+ },
+ "op08-p700-wavenet-b": {
+  "sentence": "op08",
+  "voice": "tr-TR-Wavenet-B",
+  "pause_ms": 700,
+  "text": "Mağazadaki çalışan çok ilgiliydi sorunumu hemen çözdü."
+ }
+}

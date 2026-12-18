@@ -1,0 +1,4600 @@
+{
+ "num01-p300-wavenet-a": {
+  "text": "Doğum yılım 1987.",
+  "stops": [
+   4.4
+  ],
+  "audio_end_s": 4.381,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      6.267,
+      "Doğum yılım 1987.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.267,
+    "closed_at": 4.3,
+    "audio_to_s": 4.4,
+    "done_at": 6.268
+   },
+   {
+    "audio_from_s": 4.4,
+    "opened_at": 4.3,
+    "finals": [
+     [
+      7.024,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.024,
+    "closed_at": 6.3,
+    "audio_to_s": 6.381,
+    "done_at": 7.024
+   }
+  ],
+  "error": null
+ },
+ "num01-p300-wavenet-b": {
+  "text": "Doğum yılım 1987.",
+  "stops": [
+   4.2
+  ],
+  "audio_end_s": 4.153,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      6.377,
+      "Doğum yılım 1987.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.377,
+    "closed_at": 4.101,
+    "audio_to_s": 4.2,
+    "done_at": 6.38
+   },
+   {
+    "audio_from_s": 4.2,
+    "opened_at": 4.101,
+    "finals": [
+     [
+      6.842,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.842,
+    "closed_at": 6.1,
+    "audio_to_s": 6.153,
+    "done_at": 6.851
+   }
+  ],
+  "error": null
+ },
+ "num01-p700-wavenet-a": {
+  "text": "Doğum yılım 1900. 87.",
+  "stops": [
+   4.8
+  ],
+  "audio_end_s": 4.803,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.871,
+      "Doğum yılım 1900.",
+      0.0
+     ],
+     [
+      6.78,
+      "87.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.871,
+    "closed_at": 4.7,
+    "audio_to_s": 4.8,
+    "done_at": 6.787
+   },
+   {
+    "audio_from_s": 4.8,
+    "opened_at": 4.7,
+    "finals": [
+     [
+      7.431,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.431,
+    "closed_at": 6.8,
+    "audio_to_s": 6.803,
+    "done_at": 7.434
+   }
+  ],
+  "error": null
+ },
+ "num01-p700-wavenet-b": {
+  "text": "Doğum yılım 1987.",
+  "stops": [
+   4.58
+  ],
+  "audio_end_s": 4.546,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.26,
+      "Doğum yılım 1987.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.26,
+    "closed_at": 4.501,
+    "audio_to_s": 4.58,
+    "done_at": 5.273
+   },
+   {
+    "audio_from_s": 4.58,
+    "opened_at": 4.501,
+    "finals": [
+     [
+      7.271,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.271,
+    "closed_at": 6.5,
+    "audio_to_s": 6.546,
+    "done_at": 7.288
+   }
+  ],
+  "error": null
+ },
+ "num02-p300-wavenet-a": {
+  "text": "Telefon numaram 0532 418 2763.",
+  "stops": [
+   7.04
+  ],
+  "audio_end_s": 7.379,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      7.798,
+      "Telefon numaram 0532 418 2763.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.161,
+    "closed_at": 7.001,
+    "audio_to_s": 7.04,
+    "done_at": 7.799
+   },
+   {
+    "audio_from_s": 7.04,
+    "opened_at": 7.001,
+    "finals": [
+     [
+      10.082,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 10.082,
+    "closed_at": 9.3,
+    "audio_to_s": 9.379,
+    "done_at": 10.085
+   }
+  ],
+  "error": null
+ },
+ "num02-p300-wavenet-b": {
+  "text": "Telefon numaram 0532 418 2763.",
+  "stops": [
+   6.98
+  ],
+  "audio_end_s": 7.254,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      7.738,
+      "Telefon numaram 0532 418 2763.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.167,
+    "closed_at": 6.901,
+    "audio_to_s": 6.98,
+    "done_at": 7.743
+   },
+   {
+    "audio_from_s": 6.98,
+    "opened_at": 6.901,
+    "finals": [
+     [
+      9.857,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 9.857,
+    "closed_at": 9.201,
+    "audio_to_s": 9.254,
+    "done_at": 9.862
+   }
+  ],
+  "error": null
+ },
+ "num02-p700-wavenet-a": {
+  "text": "Telefon numaram 0532 418 2763'üncü.",
+  "stops": [
+   7.84
+  ],
+  "audio_end_s": 8.174,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      8.614,
+      "Telefon numaram 0532 418 2763'üncü.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.115,
+    "closed_at": 7.8,
+    "audio_to_s": 7.84,
+    "done_at": 8.624
+   },
+   {
+    "audio_from_s": 7.84,
+    "opened_at": 7.8,
+    "finals": [
+     [
+      10.858,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 10.858,
+    "closed_at": 10.101,
+    "audio_to_s": 10.174,
+    "done_at": 10.859
+   }
+  ],
+  "error": null
+ },
+ "num02-p700-wavenet-b": {
+  "text": "Telefon numaram 0532 418 2763.",
+  "stops": [
+   7.76
+  ],
+  "audio_end_s": 8.053,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      8.605,
+      "Telefon numaram 0532 418 2763.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.158,
+    "closed_at": 7.701,
+    "audio_to_s": 7.76,
+    "done_at": 8.606
+   },
+   {
+    "audio_from_s": 7.76,
+    "opened_at": 7.701,
+    "finals": [
+     [
+      10.715,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 10.715,
+    "closed_at": 10.0,
+    "audio_to_s": 10.053,
+    "done_at": 10.716
+   }
+  ],
+  "error": null
+ },
+ "num03-p300-wavenet-a": {
+  "text": "Yaklaşık 2.500 lira ödüyorum.",
+  "stops": [
+   4.24
+  ],
+  "audio_end_s": 4.226,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.921,
+      "Yaklaşık 2.500 lira ödüyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.921,
+    "closed_at": 4.2,
+    "audio_to_s": 4.24,
+    "done_at": 4.933
+   },
+   {
+    "audio_from_s": 4.24,
+    "opened_at": 4.2,
+    "finals": [
+     [
+      6.831,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.831,
+    "closed_at": 6.2,
+    "audio_to_s": 6.226,
+    "done_at": 6.838
+   }
+  ],
+  "error": null
+ },
+ "num03-p300-wavenet-b": {
+  "text": "Yaklaşık 2.500 lira ödüyorum.",
+  "stops": [
+   4.04
+  ],
+  "audio_end_s": 4.014,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.739,
+      "Yaklaşık 2.500 lira ödüyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.739,
+    "closed_at": 4.0,
+    "audio_to_s": 4.04,
+    "done_at": 4.745
+   },
+   {
+    "audio_from_s": 4.04,
+    "opened_at": 4.0,
+    "finals": [
+     [
+      6.987,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.987,
+    "closed_at": 6.003,
+    "audio_to_s": 6.014,
+    "done_at": 6.994
+   }
+  ],
+  "error": null
+ },
+ "num03-p700-wavenet-a": {
+  "text": "Yaklaşık 2.500 lira ödüyorum.",
+  "stops": [
+   4.62
+  ],
+  "audio_end_s": 4.622,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.358,
+      "Yaklaşık 2.500 lira ödüyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.358,
+    "closed_at": 4.6,
+    "audio_to_s": 4.62,
+    "done_at": 5.366
+   },
+   {
+    "audio_from_s": 4.62,
+    "opened_at": 4.6,
+    "finals": [
+     [
+      7.474,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.474,
+    "closed_at": 6.601,
+    "audio_to_s": 6.622,
+    "done_at": 7.474
+   }
+  ],
+  "error": null
+ },
+ "num03-p700-wavenet-b": {
+  "text": "Yaklaşık 2.500 lira ödüyorum.",
+  "stops": [
+   4.42
+  ],
+  "audio_end_s": 4.404,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.174,
+      "Yaklaşık 2.500 lira ödüyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.174,
+    "closed_at": 4.4,
+    "audio_to_s": 4.42,
+    "done_at": 5.174
+   },
+   {
+    "audio_from_s": 4.42,
+    "opened_at": 4.401,
+    "finals": [
+     [
+      7.142,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.142,
+    "closed_at": 6.401,
+    "audio_to_s": 6.404,
+    "done_at": 7.148
+   }
+  ],
+  "error": null
+ },
+ "num04-p300-wavenet-a": {
+  "text": "Ayda 3-4 kez kullanıyorum.",
+  "stops": [
+   3.72
+  ],
+  "audio_end_s": 3.71,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.388,
+      "Ayda 3-4 kez kullanıyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.388,
+    "closed_at": 3.7,
+    "audio_to_s": 3.72,
+    "done_at": 4.388
+   },
+   {
+    "audio_from_s": 3.72,
+    "opened_at": 3.7,
+    "finals": [
+     [
+      6.361,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.361,
+    "closed_at": 5.7,
+    "audio_to_s": 5.71,
+    "done_at": 6.364
+   }
+  ],
+  "error": null
+ },
+ "num04-p300-wavenet-b": {
+  "text": "Ayda 3-4 kez kullanıyorum.",
+  "stops": [
+   3.5
+  ],
+  "audio_end_s": 3.476,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.105,
+      "Ayda 3-4 kez kullanıyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.105,
+    "closed_at": 3.401,
+    "audio_to_s": 3.5,
+    "done_at": 4.112
+   },
+   {
+    "audio_from_s": 3.5,
+    "opened_at": 3.401,
+    "finals": [
+     [
+      6.185,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.185,
+    "closed_at": 5.401,
+    "audio_to_s": 5.476,
+    "done_at": 6.189
+   }
+  ],
+  "error": null
+ },
+ "num04-p700-wavenet-a": {
+  "text": "Ayda 3-4 kez kullanıyorum.",
+  "stops": [
+   4.14
+  ],
+  "audio_end_s": 4.121,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.851,
+      "Ayda 3-4 kez kullanıyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.851,
+    "closed_at": 4.1,
+    "audio_to_s": 4.14,
+    "done_at": 4.854
+   },
+   {
+    "audio_from_s": 4.14,
+    "opened_at": 4.1,
+    "finals": [
+     [
+      6.683,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.683,
+    "closed_at": 6.1,
+    "audio_to_s": 6.121,
+    "done_at": 6.686
+   }
+  ],
+  "error": null
+ },
+ "num04-p700-wavenet-b": {
+  "text": "Ayda 3-4 kez kullanıyorum.",
+  "stops": [
+   3.88
+  ],
+  "audio_end_s": 3.874,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.558,
+      "Ayda 3-4 kez kullanıyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.558,
+    "closed_at": 3.8,
+    "audio_to_s": 3.88,
+    "done_at": 4.561
+   },
+   {
+    "audio_from_s": 3.88,
+    "opened_at": 3.8,
+    "finals": [
+     [
+      6.575,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.575,
+    "closed_at": 5.801,
+    "audio_to_s": 5.874,
+    "done_at": 6.582
+   }
+  ],
+  "error": null
+ },
+ "num05-p300-wavenet-a": {
+  "text": "Müşteri numaram 4 7 1 9 0 2.",
+  "stops": [
+   5.54
+  ],
+  "audio_end_s": 5.532,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      6.338,
+      "Müşteri numaram 4 7 1 9 0 2.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.338,
+    "closed_at": 5.5,
+    "audio_to_s": 5.54,
+    "done_at": 6.343
+   },
+   {
+    "audio_from_s": 5.54,
+    "opened_at": 5.501,
+    "finals": [
+     [
+      8.191,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 8.191,
+    "closed_at": 7.5,
+    "audio_to_s": 7.532,
+    "done_at": 8.196
+   }
+  ],
+  "error": null
+ },
+ "num05-p300-wavenet-b": {
+  "text": "Müşteri numaram 471902.",
+  "stops": [
+   5.42
+  ],
+  "audio_end_s": 5.387,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      6.071,
+      "Müşteri numaram 471902.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.071,
+    "closed_at": 5.4,
+    "audio_to_s": 5.42,
+    "done_at": 6.073
+   },
+   {
+    "audio_from_s": 5.42,
+    "opened_at": 5.4,
+    "finals": [
+     [
+      8.105,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 8.105,
+    "closed_at": 7.3,
+    "audio_to_s": 7.387,
+    "done_at": 8.106
+   }
+  ],
+  "error": null
+ },
+ "num05-p700-wavenet-a": {
+  "text": "Müşteri numaram 4 7 1 9 0 2.",
+  "stops": [
+   4.62,
+   6.34
+  ],
+  "audio_end_s": 6.336,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.417,
+      "Müşteri numaram 4 7 1 9",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.417,
+    "closed_at": 4.601,
+    "audio_to_s": 4.62,
+    "done_at": 5.417
+   },
+   {
+    "audio_from_s": 4.62,
+    "opened_at": 4.601,
+    "finals": [
+     [
+      7.024,
+      "0 2.",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.024,
+    "closed_at": 6.3,
+    "audio_to_s": 6.34,
+    "done_at": 7.029
+   },
+   {
+    "audio_from_s": 6.34,
+    "opened_at": 6.3,
+    "finals": [
+     [
+      8.942,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 8.942,
+    "closed_at": 8.301,
+    "audio_to_s": 8.336,
+    "done_at": 8.942
+   }
+  ],
+  "error": null
+ },
+ "num05-p700-wavenet-b": {
+  "text": "Müşteri numaram 4 7 1 9 0 2.",
+  "stops": [
+   4.58,
+   6.24
+  ],
+  "audio_end_s": 6.196,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.341,
+      "Müşteri numaram 4 7 1 9",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.341,
+    "closed_at": 4.5,
+    "audio_to_s": 4.58,
+    "done_at": 5.343
+   },
+   {
+    "audio_from_s": 4.58,
+    "opened_at": 4.5,
+    "finals": [
+     [
+      6.865,
+      "0 2.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.865,
+    "closed_at": 6.2,
+    "audio_to_s": 6.24,
+    "done_at": 6.87
+   },
+   {
+    "audio_from_s": 6.24,
+    "opened_at": 6.201,
+    "finals": [
+     [
+      8.906,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 8.906,
+    "closed_at": 8.101,
+    "audio_to_s": 8.196,
+    "done_at": 8.913
+   }
+  ],
+  "error": null
+ },
+ "num06-p300-wavenet-a": {
+  "text": "Yaşım 45.",
+  "stops": [
+   3.18
+  ],
+  "audio_end_s": 3.002,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      3.966,
+      "Yaşım 45.",
+      0.0
+     ]
+    ],
+    "first_response_at": 3.966,
+    "closed_at": 3.1,
+    "audio_to_s": 3.18,
+    "done_at": 3.971
+   },
+   {
+    "audio_from_s": 3.18,
+    "opened_at": 3.1,
+    "finals": [
+     [
+      5.719,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.719,
+    "closed_at": 5.0,
+    "audio_to_s": 5.002,
+    "done_at": 5.72
+   }
+  ],
+  "error": null
+ },
+ "num06-p300-wavenet-b": {
+  "text": "Yaşım 40 5.",
+  "stops": [
+   2.98
+  ],
+  "audio_end_s": 2.789,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      3.646,
+      "Yaşım 40 5.",
+      0.0
+     ]
+    ],
+    "first_response_at": 3.646,
+    "closed_at": 2.901,
+    "audio_to_s": 2.98,
+    "done_at": 3.652
+   },
+   {
+    "audio_from_s": 2.98,
+    "opened_at": 2.901,
+    "finals": [
+     [
+      5.468,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.468,
+    "closed_at": 4.7,
+    "audio_to_s": 4.789,
+    "done_at": 5.472
+   }
+  ],
+  "error": null
+ },
+ "num06-p700-wavenet-a": {
+  "text": "Yeşim 45.",
+  "stops": [
+   3.56
+  ],
+  "audio_end_s": 3.398,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.172,
+      "Yeşim 45.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.172,
+    "closed_at": 3.5,
+    "audio_to_s": 3.56,
+    "done_at": 4.174
+   },
+   {
+    "audio_from_s": 3.56,
+    "opened_at": 3.5,
+    "finals": [
+     [
+      5.911,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.911,
+    "closed_at": 5.301,
+    "audio_to_s": 5.398,
+    "done_at": 5.921
+   }
+  ],
+  "error": null
+ },
+ "num06-p700-wavenet-b": {
+  "text": "Yaşım 40. 5.",
+  "stops": [
+   3.36
+  ],
+  "audio_end_s": 3.184,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.199,
+      "Yaşım 40. 5.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.199,
+    "closed_at": 3.3,
+    "audio_to_s": 3.36,
+    "done_at": 4.21
+   },
+   {
+    "audio_from_s": 3.36,
+    "opened_at": 3.3,
+    "finals": [
+     [
+      5.892,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.892,
+    "closed_at": 5.104,
+    "audio_to_s": 5.184,
+    "done_at": 5.899
+   }
+  ],
+  "error": null
+ },
+ "op01-p300-wavenet-a": {
+  "text": "Fiyatlar biraz yüksek ama hizmetten genel olarak memnunum.",
+  "stops": [
+   6.12
+  ],
+  "audio_end_s": 6.12,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      6.834,
+      "Fiyatlar biraz yüksek ama hizmetten genel olarak memnunum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.237,
+    "closed_at": 6.101,
+    "audio_to_s": 6.12,
+    "done_at": 6.836
+   },
+   {
+    "audio_from_s": 6.12,
+    "opened_at": 6.101,
+    "finals": [
+     [
+      8.747,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 8.747,
+    "closed_at": 8.1,
+    "audio_to_s": 8.12,
+    "done_at": 8.753
+   }
+  ],
+  "error": null
+ },
+ "op01-p300-wavenet-b": {
+  "text": "Fiyatlar biraz yüksek ama hizmetten genel olarak memnunum.",
+  "stops": [
+   5.52
+  ],
+  "audio_end_s": 5.517,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      6.267,
+      "Fiyatlar biraz yüksek ama hizmetten genel olarak memnunum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.267,
+    "closed_at": 5.5,
+    "audio_to_s": 5.52,
+    "done_at": 6.272
+   },
+   {
+    "audio_from_s": 5.52,
+    "opened_at": 5.5,
+    "finals": [
+     [
+      8.153,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 8.153,
+    "closed_at": 7.5,
+    "audio_to_s": 7.517,
+    "done_at": 8.153
+   }
+  ],
+  "error": null
+ },
+ "op01-p700-wavenet-a": {
+  "text": "Fiyatlar biraz yüksek ama hizmetten genel olarak memnunum.",
+  "stops": [
+   6.88
+  ],
+  "audio_end_s": 6.904,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      7.562,
+      "Fiyatlar biraz yüksek ama hizmetten genel olarak memnunum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.19,
+    "closed_at": 6.802,
+    "audio_to_s": 6.88,
+    "done_at": 7.565
+   },
+   {
+    "audio_from_s": 6.88,
+    "opened_at": 6.802,
+    "finals": [
+     [
+      9.613,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 9.613,
+    "closed_at": 8.901,
+    "audio_to_s": 8.904,
+    "done_at": 9.619
+   }
+  ],
+  "error": null
+ },
+ "op01-p700-wavenet-b": {
+  "text": "Fiyatlar biraz yüksek ama hizmetten genel olarak memnunum.",
+  "stops": [
+   6.32
+  ],
+  "audio_end_s": 6.3,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      7.064,
+      "Fiyatlar biraz yüksek ama hizmetten genel olarak memnunum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.258,
+    "closed_at": 6.301,
+    "audio_to_s": 6.32,
+    "done_at": 7.077
+   },
+   {
+    "audio_from_s": 6.32,
+    "opened_at": 6.301,
+    "finals": [
+     [
+      8.969,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 8.969,
+    "closed_at": 8.2,
+    "audio_to_s": 8.3,
+    "done_at": 8.975
+   }
+  ],
+  "error": null
+ },
+ "op02-p300-wavenet-a": {
+  "text": "Hekim gücü iyi ama müşteri hizmetlerine ulaşmak çok zor.",
+  "stops": [
+   6.16
+  ],
+  "audio_end_s": 6.131,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      6.972,
+      "Hekim gücü iyi ama müşteri hizmetlerine ulaşmak çok zor.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.351,
+    "closed_at": 6.1,
+    "audio_to_s": 6.16,
+    "done_at": 6.977
+   },
+   {
+    "audio_from_s": 6.16,
+    "opened_at": 6.101,
+    "finals": [
+     [
+      8.811,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 8.811,
+    "closed_at": 8.101,
+    "audio_to_s": 8.131,
+    "done_at": 8.812
+   }
+  ],
+  "error": null
+ },
+ "op02-p300-wavenet-b": {
+  "text": "Çekim gücü iyi ama müşteri hizmetlerine ulaşmak çok zor.",
+  "stops": [
+   5.54
+  ],
+  "audio_end_s": 5.553,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      6.33,
+      "Çekim gücü iyi ama müşteri hizmetlerine ulaşmak çok zor.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.33,
+    "closed_at": 5.501,
+    "audio_to_s": 5.54,
+    "done_at": 6.335
+   },
+   {
+    "audio_from_s": 5.54,
+    "opened_at": 5.501,
+    "finals": [
+     [
+      8.236,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 8.236,
+    "closed_at": 7.5,
+    "audio_to_s": 7.553,
+    "done_at": 8.236
+   }
+  ],
+  "error": null
+ },
+ "op02-p700-wavenet-a": {
+  "text": "Çekim gücü iyi ama müşteri hizmetlerine ulaşmak çok zor.",
+  "stops": [
+   6.92
+  ],
+  "audio_end_s": 6.914,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      7.675,
+      "Çekim gücü iyi ama müşteri hizmetlerine ulaşmak çok zor.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.24,
+    "closed_at": 6.901,
+    "audio_to_s": 6.92,
+    "done_at": 7.679
+   },
+   {
+    "audio_from_s": 6.92,
+    "opened_at": 6.901,
+    "finals": [
+     [
+      9.571,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 9.571,
+    "closed_at": 8.903,
+    "audio_to_s": 8.914,
+    "done_at": 9.572
+   }
+  ],
+  "error": null
+ },
+ "op02-p700-wavenet-b": {
+  "text": "Çekim gücü iyi ama müşteri hizmetlerine Ulaşmak çok zor.",
+  "stops": [
+   6.34
+  ],
+  "audio_end_s": 6.336,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.089,
+      "Çekim gücü iyi ama müşteri hizmetlerine",
+      0.0
+     ],
+     [
+      7.054,
+      "Ulaşmak çok zor.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.089,
+    "closed_at": 6.3,
+    "audio_to_s": 6.34,
+    "done_at": 7.061
+   },
+   {
+    "audio_from_s": 6.34,
+    "opened_at": 6.3,
+    "finals": [
+     [
+      9.01,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 9.01,
+    "closed_at": 8.3,
+    "audio_to_s": 8.336,
+    "done_at": 9.013
+   }
+  ],
+  "error": null
+ },
+ "op03-p300-wavenet-a": {
+  "text": "Uygulamayı kullanıyorum. son güncellemeden sonra sık sık donuyor.",
+  "stops": [
+   6.76
+  ],
+  "audio_end_s": 6.758,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      3.262,
+      "Uygulamayı kullanıyorum.",
+      0.0
+     ],
+     [
+      7.423,
+      "son güncellemeden sonra sık sık donuyor.",
+      0.0
+     ]
+    ],
+    "first_response_at": 3.262,
+    "closed_at": 6.701,
+    "audio_to_s": 6.76,
+    "done_at": 7.428
+   },
+   {
+    "audio_from_s": 6.76,
+    "opened_at": 6.701,
+    "finals": [
+     [
+      9.367,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 9.367,
+    "closed_at": 8.701,
+    "audio_to_s": 8.758,
+    "done_at": 9.372
+   }
+  ],
+  "error": null
+ },
+ "op03-p300-wavenet-b": {
+  "text": "Uygulamayı kullanıyorum ama son güncellemeden sonra sık sık donuyor.",
+  "stops": [
+   6.16
+  ],
+  "audio_end_s": 6.166,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      6.902,
+      "Uygulamayı kullanıyorum ama son güncellemeden sonra sık sık donuyor.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.158,
+    "closed_at": 6.1,
+    "audio_to_s": 6.16,
+    "done_at": 6.906
+   },
+   {
+    "audio_from_s": 6.16,
+    "opened_at": 6.1,
+    "finals": [
+     [
+      8.75,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 8.75,
+    "closed_at": 8.101,
+    "audio_to_s": 8.166,
+    "done_at": 8.753
+   }
+  ],
+  "error": null
+ },
+ "op03-p700-wavenet-a": {
+  "text": "Uygulamayı kullanıyorum. son güncellemeden sonra sık dönüyor.",
+  "stops": [
+   7.56
+  ],
+  "audio_end_s": 7.552,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      3.643,
+      "Uygulamayı kullanıyorum.",
+      0.0
+     ],
+     [
+      6.346,
+      "son güncellemeden sonra",
+      0.0
+     ],
+     [
+      8.433,
+      "sık dönüyor.",
+      0.0
+     ]
+    ],
+    "first_response_at": 3.643,
+    "closed_at": 7.5,
+    "audio_to_s": 7.56,
+    "done_at": 8.434
+   },
+   {
+    "audio_from_s": 7.56,
+    "opened_at": 7.5,
+    "finals": [
+     [
+      10.179,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 10.179,
+    "closed_at": 9.501,
+    "audio_to_s": 9.552,
+    "done_at": 10.186
+   }
+  ],
+  "error": null
+ },
+ "op03-p700-wavenet-b": {
+  "text": "Uygulamayı kullanıyorum ama son güncellemeden sonra sık sık donuyor.",
+  "stops": [
+   6.96
+  ],
+  "audio_end_s": 6.953,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      7.785,
+      "Uygulamayı kullanıyorum ama son güncellemeden sonra sık sık donuyor.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.215,
+    "closed_at": 6.901,
+    "audio_to_s": 6.96,
+    "done_at": 7.788
+   },
+   {
+    "audio_from_s": 6.96,
+    "opened_at": 6.901,
+    "finals": [
+     [
+      9.601,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 9.601,
+    "closed_at": 8.9,
+    "audio_to_s": 8.953,
+    "done_at": 9.601
+   }
+  ],
+  "error": null
+ },
+ "op04-p300-wavenet-a": {
+  "text": "İnternet hızı yeterli yalnız akşamları biraz yavaşlıyor.",
+  "stops": [
+   5.96
+  ],
+  "audio_end_s": 5.967,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      6.719,
+      "İnternet hızı yeterli yalnız akşamları biraz yavaşlıyor.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.719,
+    "closed_at": 5.903,
+    "audio_to_s": 5.96,
+    "done_at": 6.723
+   },
+   {
+    "audio_from_s": 5.96,
+    "opened_at": 5.903,
+    "finals": [
+     [
+      8.566,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 8.566,
+    "closed_at": 7.901,
+    "audio_to_s": 7.967,
+    "done_at": 8.567
+   }
+  ],
+  "error": null
+ },
+ "op04-p300-wavenet-b": {
+  "text": "İnternet hızı yeterli, yalnız akşamları biraz yavaşlıyor.",
+  "stops": [
+   5.48
+  ],
+  "audio_end_s": 5.488,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      6.155,
+      "İnternet hızı yeterli, yalnız akşamları biraz yavaşlıyor.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.155,
+    "closed_at": 5.4,
+    "audio_to_s": 5.48,
+    "done_at": 6.155
+   },
+   {
+    "audio_from_s": 5.48,
+    "opened_at": 5.401,
+    "finals": [
+     [
+      8.148,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 8.148,
+    "closed_at": 7.4,
+    "audio_to_s": 7.488,
+    "done_at": 8.151
+   }
+  ],
+  "error": null
+ },
+ "op04-p700-wavenet-a": {
+  "text": "İnternet hızı yeterli. Yalnız akşamları biraz yavaşlıyor.",
+  "stops": [
+   6.76
+  ],
+  "audio_end_s": 6.758,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      3.607,
+      "İnternet hızı yeterli.",
+      0.0
+     ],
+     [
+      7.432,
+      "Yalnız akşamları biraz yavaşlıyor.",
+      0.0
+     ]
+    ],
+    "first_response_at": 3.607,
+    "closed_at": 6.701,
+    "audio_to_s": 6.76,
+    "done_at": 7.442
+   },
+   {
+    "audio_from_s": 6.76,
+    "opened_at": 6.701,
+    "finals": [
+     [
+      9.419,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 9.419,
+    "closed_at": 8.701,
+    "audio_to_s": 8.758,
+    "done_at": 9.422
+   }
+  ],
+  "error": null
+ },
+ "op04-p700-wavenet-b": {
+  "text": "İnternet hızı yeterli yalnız akşamları biraz yavaşlıyor.",
+  "stops": [
+   6.28
+  ],
+  "audio_end_s": 6.287,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      7.018,
+      "İnternet hızı yeterli yalnız akşamları biraz yavaşlıyor.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.191,
+    "closed_at": 6.202,
+    "audio_to_s": 6.28,
+    "done_at": 7.024
+   },
+   {
+    "audio_from_s": 6.28,
+    "opened_at": 6.202,
+    "finals": [
+     [
+      8.96,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 8.96,
+    "closed_at": 8.201,
+    "audio_to_s": 8.287,
+    "done_at": 8.966
+   }
+  ],
+  "error": null
+ },
+ "op05-p300-wavenet-a": {
+  "text": "Daha önce başka bir şirketteydim. Fiyat yüzünden buraya geçtim.",
+  "stops": [
+   6.32
+  ],
+  "audio_end_s": 6.322,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      7.037,
+      "Daha önce başka bir şirketteydim. Fiyat yüzünden buraya geçtim.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.189,
+    "closed_at": 6.3,
+    "audio_to_s": 6.32,
+    "done_at": 7.043
+   },
+   {
+    "audio_from_s": 6.32,
+    "opened_at": 6.3,
+    "finals": [
+     [
+      8.987,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 8.987,
+    "closed_at": 8.3,
+    "audio_to_s": 8.322,
+    "done_at": 8.987
+   }
+  ],
+  "error": null
+ },
+ "op05-p300-wavenet-b": {
+  "text": "Daha önce başka bir şirketteydim. Fiyat yüzünden buraya geçtim.",
+  "stops": [
+   5.76
+  ],
+  "audio_end_s": 5.737,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      6.572,
+      "Daha önce başka bir şirketteydim. Fiyat yüzünden buraya geçtim.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.572,
+    "closed_at": 5.701,
+    "audio_to_s": 5.76,
+    "done_at": 6.572
+   },
+   {
+    "audio_from_s": 5.76,
+    "opened_at": 5.701,
+    "finals": [
+     [
+      8.354,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 8.354,
+    "closed_at": 7.702,
+    "audio_to_s": 7.737,
+    "done_at": 8.354
+   }
+  ],
+  "error": null
+ },
+ "op05-p700-wavenet-a": {
+  "text": "Daha önce başka bir şirketteydim. fiyat yüzünden buraya geçtim.",
+  "stops": [
+   7.12
+  ],
+  "audio_end_s": 7.117,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.521,
+      "Daha önce başka bir şirketteydim.",
+      0.0
+     ],
+     [
+      7.743,
+      "fiyat yüzünden buraya geçtim.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.521,
+    "closed_at": 7.101,
+    "audio_to_s": 7.12,
+    "done_at": 7.745
+   },
+   {
+    "audio_from_s": 7.12,
+    "opened_at": 7.101,
+    "finals": [
+     [
+      9.784,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 9.784,
+    "closed_at": 9.1,
+    "audio_to_s": 9.117,
+    "done_at": 9.793
+   }
+  ],
+  "error": null
+ },
+ "op05-p700-wavenet-b": {
+  "text": "Daha önce başka bir şirketteydim. Fiyat yüzünden buraya geçtim.",
+  "stops": [
+   6.56
+  ],
+  "audio_end_s": 6.53,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      7.312,
+      "Daha önce başka bir şirketteydim. Fiyat yüzünden buraya geçtim.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.166,
+    "closed_at": 6.5,
+    "audio_to_s": 6.56,
+    "done_at": 7.313
+   },
+   {
+    "audio_from_s": 6.56,
+    "opened_at": 6.5,
+    "finals": [
+     [
+      9.158,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 9.158,
+    "closed_at": 8.501,
+    "audio_to_s": 8.53,
+    "done_at": 9.163
+   }
+  ],
+  "error": null
+ },
+ "op06-p300-wavenet-a": {
+  "text": "Tavsiye ederim ama faturalar daha anlaşılır olmalı.",
+  "stops": [
+   5.38
+  ],
+  "audio_end_s": 5.368,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      6.109,
+      "Tavsiye ederim ama faturalar daha anlaşılır olmalı.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.109,
+    "closed_at": 5.3,
+    "audio_to_s": 5.38,
+    "done_at": 6.11
+   },
+   {
+    "audio_from_s": 5.38,
+    "opened_at": 5.3,
+    "finals": [
+     [
+      8.071,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 8.071,
+    "closed_at": 7.3,
+    "audio_to_s": 7.368,
+    "done_at": 8.076
+   }
+  ],
+  "error": null
+ },
+ "op06-p300-wavenet-b": {
+  "text": "Tavsiye ederim ama faturalar daha anlaşılır olmalı.",
+  "stops": [
+   5.04
+  ],
+  "audio_end_s": 5.0,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.711,
+      "Tavsiye ederim ama faturalar daha anlaşılır olmalı.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.711,
+    "closed_at": 5.0,
+    "audio_to_s": 5.04,
+    "done_at": 5.711
+   },
+   {
+    "audio_from_s": 5.04,
+    "opened_at": 5.0,
+    "finals": [
+     [
+      7.777,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.777,
+    "closed_at": 6.901,
+    "audio_to_s": 7.0,
+    "done_at": 7.788
+   }
+  ],
+  "error": null
+ },
+ "op06-p700-wavenet-a": {
+  "text": "Tavsiye ederim ama faturalar. daha anlaşılır olmalı.",
+  "stops": [
+   6.18
+  ],
+  "audio_end_s": 6.167,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.628,
+      "Tavsiye ederim ama faturalar.",
+      0.0
+     ],
+     [
+      6.923,
+      "daha anlaşılır olmalı.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.628,
+    "closed_at": 6.1,
+    "audio_to_s": 6.18,
+    "done_at": 6.929
+   },
+   {
+    "audio_from_s": 6.18,
+    "opened_at": 6.1,
+    "finals": [
+     [
+      8.898,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 8.898,
+    "closed_at": 8.1,
+    "audio_to_s": 8.167,
+    "done_at": 8.908
+   }
+  ],
+  "error": null
+ },
+ "op06-p700-wavenet-b": {
+  "text": "Tavsiye ederim ama faturalar daha anlaşılır olmalı.",
+  "stops": [
+   5.84
+  ],
+  "audio_end_s": 5.791,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      6.555,
+      "Tavsiye ederim ama faturalar daha anlaşılır olmalı.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.555,
+    "closed_at": 5.8,
+    "audio_to_s": 5.84,
+    "done_at": 6.561
+   },
+   {
+    "audio_from_s": 5.84,
+    "opened_at": 5.8,
+    "finals": [
+     [
+      8.475,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 8.475,
+    "closed_at": 7.7,
+    "audio_to_s": 7.791,
+    "done_at": 8.48
+   }
+  ],
+  "error": null
+ },
+ "op07-p300-wavenet-a": {
+  "text": "Paketi değiştirmek istiyorum. Daha fazla internet, daha az dakika olsun.",
+  "stops": [
+   6.66
+  ],
+  "audio_end_s": 7.013,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      7.356,
+      "Paketi değiştirmek istiyorum. Daha fazla internet, daha az dakika olsun.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.52,
+    "closed_at": 6.6,
+    "audio_to_s": 6.66,
+    "done_at": 7.357
+   },
+   {
+    "audio_from_s": 6.66,
+    "opened_at": 6.6,
+    "finals": [
+     [
+      9.755,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 9.755,
+    "closed_at": 9.0,
+    "audio_to_s": 9.012,
+    "done_at": 9.763
+   }
+  ],
+  "error": null
+ },
+ "op07-p300-wavenet-b": {
+  "text": "Paketi değiştirmek istiyorum. Daha fazla internet, daha az dakika olsun.",
+  "stops": [
+   6.22
+  ],
+  "audio_end_s": 6.546,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      6.946,
+      "Paketi değiştirmek istiyorum. Daha fazla internet, daha az dakika olsun.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.341,
+    "closed_at": 6.2,
+    "audio_to_s": 6.22,
+    "done_at": 6.95
+   },
+   {
+    "audio_from_s": 6.22,
+    "opened_at": 6.2,
+    "finals": [
+     [
+      9.234,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 9.234,
+    "closed_at": 8.501,
+    "audio_to_s": 8.546,
+    "done_at": 9.234
+   }
+  ],
+  "error": null
+ },
+ "op07-p700-wavenet-a": {
+  "text": "Paketi değiştirmek istiyorum. Daha fazla Daha az dakika olsun.",
+  "stops": [
+   7.46
+  ],
+  "audio_end_s": 7.817,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.773,
+      "Paketi değiştirmek istiyorum. Daha fazla",
+      0.0
+     ],
+     [
+      8.072,
+      "Daha az dakika olsun.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.773,
+    "closed_at": 7.402,
+    "audio_to_s": 7.46,
+    "done_at": 8.077
+   },
+   {
+    "audio_from_s": 7.46,
+    "opened_at": 7.402,
+    "finals": [
+     [
+      10.507,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 10.507,
+    "closed_at": 9.8,
+    "audio_to_s": 9.817,
+    "done_at": 10.511
+   }
+  ],
+  "error": null
+ },
+ "op07-p700-wavenet-b": {
+  "text": "Paketi değiştirmek istiyorum. Daha fazla internet, daha az dakika olsun.",
+  "stops": [
+   7.04
+  ],
+  "audio_end_s": 7.355,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      7.762,
+      "Paketi değiştirmek istiyorum. Daha fazla internet, daha az dakika olsun.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.285,
+    "closed_at": 7.001,
+    "audio_to_s": 7.04,
+    "done_at": 7.766
+   },
+   {
+    "audio_from_s": 7.04,
+    "opened_at": 7.001,
+    "finals": [
+     [
+      9.982,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 9.982,
+    "closed_at": 9.3,
+    "audio_to_s": 9.355,
+    "done_at": 9.984
+   }
+  ],
+  "error": null
+ },
+ "op08-p300-wavenet-a": {
+  "text": "Mağazadaki çalışan çok ilgiliydi. Sorunumu hemen çözdü.",
+  "stops": [
+   5.92
+  ],
+  "audio_end_s": 5.926,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      6.619,
+      "Mağazadaki çalışan çok ilgiliydi. Sorunumu hemen çözdü.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.619,
+    "closed_at": 5.901,
+    "audio_to_s": 5.92,
+    "done_at": 6.628
+   },
+   {
+    "audio_from_s": 5.92,
+    "opened_at": 5.901,
+    "finals": [
+     [
+      8.636,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 8.636,
+    "closed_at": 7.9,
+    "audio_to_s": 7.926,
+    "done_at": 8.64
+   }
+  ],
+  "error": null
+ },
+ "op08-p300-wavenet-b": {
+  "text": "Mağazadaki çalışan çok ilgiliydi, sorunumu hemen çözdü.",
+  "stops": [
+   5.48
+  ],
+  "audio_end_s": 5.447,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      6.163,
+      "Mağazadaki çalışan çok ilgiliydi, sorunumu hemen çözdü.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.163,
+    "closed_at": 5.4,
+    "audio_to_s": 5.48,
+    "done_at": 6.165
+   },
+   {
+    "audio_from_s": 5.48,
+    "opened_at": 5.4,
+    "finals": [
+     [
+      8.102,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 8.102,
+    "closed_at": 7.4,
+    "audio_to_s": 7.447,
+    "done_at": 8.104
+   }
+  ],
+  "error": null
+ },
+ "op08-p700-wavenet-a": {
+  "text": "mağazadaki çalışan Çok ilgiliydi. Sorunumu hemen çözdü.",
+  "stops": [
+   6.72
+  ],
+  "audio_end_s": 6.737,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      3.356,
+      "mağazadaki çalışan",
+      0.0
+     ],
+     [
+      7.369,
+      "Çok ilgiliydi. Sorunumu hemen çözdü.",
+      0.0
+     ]
+    ],
+    "first_response_at": 3.356,
+    "closed_at": 6.701,
+    "audio_to_s": 6.72,
+    "done_at": 7.377
+   },
+   {
+    "audio_from_s": 6.72,
+    "opened_at": 6.701,
+    "finals": [
+     [
+      9.391,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 9.391,
+    "closed_at": 8.701,
+    "audio_to_s": 8.737,
+    "done_at": 9.395
+   }
+  ],
+  "error": null
+ },
+ "op08-p700-wavenet-b": {
+  "text": "Mağazadaki çalışan çok ilgiliydi. Sorunumu hemen çözdü.",
+  "stops": [
+   6.28
+  ],
+  "audio_end_s": 6.24,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.66,
+      "Mağazadaki çalışan çok ilgiliydi.",
+      0.0
+     ],
+     [
+      6.949,
+      "Sorunumu hemen çözdü.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.66,
+    "closed_at": 6.2,
+    "audio_to_s": 6.28,
+    "done_at": 6.95
+   },
+   {
+    "audio_from_s": 6.28,
+    "opened_at": 6.201,
+    "finals": [
+     [
+      9.066,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 9.066,
+    "closed_at": 8.2,
+    "audio_to_s": 8.24,
+    "done_at": 9.066
+   }
+  ],
+  "error": null
+ },
+ "pl01-p300-wavenet-a": {
+  "text": "Kadıköy'de Moda Caddesi'nde oturuyorum.",
+  "stops": [
+   4.3
+  ],
+  "audio_end_s": 4.297,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.014,
+      "Kadıköy'de Moda Caddesi'nde oturuyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.014,
+    "closed_at": 4.2,
+    "audio_to_s": 4.3,
+    "done_at": 5.016
+   },
+   {
+    "audio_from_s": 4.3,
+    "opened_at": 4.2,
+    "finals": [
+     [
+      7.145,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.145,
+    "closed_at": 6.2,
+    "audio_to_s": 6.297,
+    "done_at": 7.148
+   }
+  ],
+  "error": null
+ },
+ "pl01-p300-wavenet-b": {
+  "text": "Kadıköy'de Moda Caddesi'nde oturuyorum.",
+  "stops": [
+   3.94
+  ],
+  "audio_end_s": 3.945,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.672,
+      "Kadıköy'de Moda Caddesi'nde oturuyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.672,
+    "closed_at": 3.9,
+    "audio_to_s": 3.94,
+    "done_at": 4.679
+   },
+   {
+    "audio_from_s": 3.94,
+    "opened_at": 3.9,
+    "finals": [
+     [
+      6.529,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.529,
+    "closed_at": 5.9,
+    "audio_to_s": 5.945,
+    "done_at": 6.531
+   }
+  ],
+  "error": null
+ },
+ "pl01-p700-wavenet-a": {
+  "text": "Kadıköy'de Caddesi'nde oturuyorum.",
+  "stops": [
+   4.68
+  ],
+  "audio_end_s": 4.696,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      2.89,
+      "Kadıköy'de",
+      0.0
+     ],
+     [
+      5.279,
+      "Caddesi'nde oturuyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 2.89,
+    "closed_at": 4.6,
+    "audio_to_s": 4.68,
+    "done_at": 5.285
+   },
+   {
+    "audio_from_s": 4.68,
+    "opened_at": 4.6,
+    "finals": [
+     [
+      7.353,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.353,
+    "closed_at": 6.601,
+    "audio_to_s": 6.696,
+    "done_at": 7.353
+   }
+  ],
+  "error": null
+ },
+ "pl01-p700-wavenet-b": {
+  "text": "Kadıköy'de Caddesi'nde oturuyorum.",
+  "stops": [
+   4.36
+  ],
+  "audio_end_s": 4.344,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      2.848,
+      "Kadıköy'de",
+      0.0
+     ],
+     [
+      4.989,
+      "Caddesi'nde oturuyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 2.848,
+    "closed_at": 4.3,
+    "audio_to_s": 4.36,
+    "done_at": 4.991
+   },
+   {
+    "audio_from_s": 4.36,
+    "opened_at": 4.3,
+    "finals": [
+     [
+      6.976,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.976,
+    "closed_at": 6.3,
+    "audio_to_s": 6.344,
+    "done_at": 6.982
+   }
+  ],
+  "error": null
+ },
+ "pl02-p300-wavenet-a": {
+  "text": "Adım Ayşe Yılmaz.",
+  "stops": [
+   3.04
+  ],
+  "audio_end_s": 2.896,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      3.741,
+      "Adım Ayşe Yılmaz.",
+      0.0
+     ]
+    ],
+    "first_response_at": 3.741,
+    "closed_at": 3.0,
+    "audio_to_s": 3.04,
+    "done_at": 3.741
+   },
+   {
+    "audio_from_s": 3.04,
+    "opened_at": 3.001,
+    "finals": [
+     [
+      5.43,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.43,
+    "closed_at": 4.8,
+    "audio_to_s": 4.896,
+    "done_at": 5.43
+   }
+  ],
+  "error": null
+ },
+ "pl02-p300-wavenet-b": {
+  "text": "Adım Ayşe Yılmaz.",
+  "stops": [
+   3.02
+  ],
+  "audio_end_s": 2.871,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      3.693,
+      "Adım Ayşe Yılmaz.",
+      0.0
+     ]
+    ],
+    "first_response_at": 3.693,
+    "closed_at": 3.001,
+    "audio_to_s": 3.02,
+    "done_at": 3.698
+   },
+   {
+    "audio_from_s": 3.02,
+    "opened_at": 3.001,
+    "finals": [
+     [
+      5.54,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.54,
+    "closed_at": 4.801,
+    "audio_to_s": 4.871,
+    "done_at": 5.543
+   }
+  ],
+  "error": null
+ },
+ "pl02-p700-wavenet-a": {
+  "text": "Adım Ayşe Yılmaz.",
+  "stops": [
+   3.44
+  ],
+  "audio_end_s": 3.299,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.119,
+      "Adım Ayşe Yılmaz.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.119,
+    "closed_at": 3.4,
+    "audio_to_s": 3.44,
+    "done_at": 4.121
+   },
+   {
+    "audio_from_s": 3.44,
+    "opened_at": 3.4,
+    "finals": [
+     [
+      6.087,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.087,
+    "closed_at": 5.2,
+    "audio_to_s": 5.299,
+    "done_at": 6.089
+   }
+  ],
+  "error": null
+ },
+ "pl02-p700-wavenet-b": {
+  "text": "Adım Ayşe Yılmaz.",
+  "stops": [
+   3.4
+  ],
+  "audio_end_s": 3.266,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.008,
+      "Adım Ayşe Yılmaz.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.008,
+    "closed_at": 3.3,
+    "audio_to_s": 3.4,
+    "done_at": 4.013
+   },
+   {
+    "audio_from_s": 3.4,
+    "opened_at": 3.301,
+    "finals": [
+     [
+      5.865,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.865,
+    "closed_at": 5.2,
+    "audio_to_s": 5.266,
+    "done_at": 5.873
+   }
+  ],
+  "error": null
+ },
+ "pl03-p300-wavenet-a": {
+  "text": "Ankara, Çankaya ilçesinde yaşıyorum.",
+  "stops": [
+   4.2
+  ],
+  "audio_end_s": 4.214,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.877,
+      "Ankara, Çankaya ilçesinde yaşıyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.877,
+    "closed_at": 4.1,
+    "audio_to_s": 4.2,
+    "done_at": 4.885
+   },
+   {
+    "audio_from_s": 4.2,
+    "opened_at": 4.1,
+    "finals": [
+     [
+      6.796,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.796,
+    "closed_at": 6.2,
+    "audio_to_s": 6.214,
+    "done_at": 6.806
+   }
+  ],
+  "error": null
+ },
+ "pl03-p300-wavenet-b": {
+  "text": "Ankara, Çankaya ilçesinde yaşıyorum.",
+  "stops": [
+   3.92
+  ],
+  "audio_end_s": 3.89,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.535,
+      "Ankara, Çankaya ilçesinde yaşıyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.535,
+    "closed_at": 3.9,
+    "audio_to_s": 3.92,
+    "done_at": 4.542
+   },
+   {
+    "audio_from_s": 3.92,
+    "opened_at": 3.9,
+    "finals": [
+     [
+      6.621,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.621,
+    "closed_at": 5.8,
+    "audio_to_s": 5.89,
+    "done_at": 6.621
+   }
+  ],
+  "error": null
+ },
+ "pl03-p700-wavenet-a": {
+  "text": "Ankara, Çankaya ilçesinde yaşıyorum.",
+  "stops": [
+   4.62
+  ],
+  "audio_end_s": 4.614,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.299,
+      "Ankara, Çankaya ilçesinde yaşıyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.299,
+    "closed_at": 4.6,
+    "audio_to_s": 4.62,
+    "done_at": 5.305
+   },
+   {
+    "audio_from_s": 4.62,
+    "opened_at": 4.6,
+    "finals": [
+     [
+      7.305,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.305,
+    "closed_at": 6.6,
+    "audio_to_s": 6.614,
+    "done_at": 7.308
+   }
+  ],
+  "error": null
+ },
+ "pl03-p700-wavenet-b": {
+  "text": "Ankara, Çankaya ilçesinde yaşıyorum.",
+  "stops": [
+   4.3
+  ],
+  "audio_end_s": 4.278,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.954,
+      "Ankara, Çankaya ilçesinde yaşıyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.954,
+    "closed_at": 4.2,
+    "audio_to_s": 4.3,
+    "done_at": 4.956
+   },
+   {
+    "audio_from_s": 4.3,
+    "opened_at": 4.2,
+    "finals": [
+     [
+      6.985,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.985,
+    "closed_at": 6.201,
+    "audio_to_s": 6.278,
+    "done_at": 6.985
+   }
+  ],
+  "error": null
+ },
+ "pl04-p300-wavenet-a": {
+  "text": "İzmir'den Karşıyaka şubesinden aldım.",
+  "stops": [
+   4.46
+  ],
+  "audio_end_s": 4.444,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.087,
+      "İzmir'den Karşıyaka şubesinden aldım.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.087,
+    "closed_at": 4.401,
+    "audio_to_s": 4.46,
+    "done_at": 5.091
+   },
+   {
+    "audio_from_s": 4.46,
+    "opened_at": 4.401,
+    "finals": [
+     [
+      7.079,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.079,
+    "closed_at": 6.4,
+    "audio_to_s": 6.444,
+    "done_at": 7.082
+   }
+  ],
+  "error": null
+ },
+ "pl04-p300-wavenet-b": {
+  "text": "İzmir'den Karşıyaka şubesinden aldım.",
+  "stops": [
+   4.14
+  ],
+  "audio_end_s": 4.129,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.942,
+      "İzmir'den Karşıyaka şubesinden aldım.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.942,
+    "closed_at": 4.101,
+    "audio_to_s": 4.14,
+    "done_at": 4.961
+   },
+   {
+    "audio_from_s": 4.14,
+    "opened_at": 4.101,
+    "finals": [
+     [
+      6.704,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.704,
+    "closed_at": 6.1,
+    "audio_to_s": 6.129,
+    "done_at": 6.718
+   }
+  ],
+  "error": null
+ },
+ "pl04-p700-wavenet-a": {
+  "text": "İzmir'den Karşıyaka şubesinden aldım.",
+  "stops": [
+   4.84
+  ],
+  "audio_end_s": 4.839,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      2.832,
+      "İzmir'den",
+      0.0
+     ],
+     [
+      5.522,
+      "Karşıyaka şubesinden aldım.",
+      0.0
+     ]
+    ],
+    "first_response_at": 2.832,
+    "closed_at": 4.801,
+    "audio_to_s": 4.84,
+    "done_at": 5.526
+   },
+   {
+    "audio_from_s": 4.84,
+    "opened_at": 4.801,
+    "finals": [
+     [
+      7.459,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.459,
+    "closed_at": 6.8,
+    "audio_to_s": 6.839,
+    "done_at": 7.468
+   }
+  ],
+  "error": null
+ },
+ "pl04-p700-wavenet-b": {
+  "text": "İzmir'den Karşıyaka şubesinden aldım.",
+  "stops": [
+   4.56
+  ],
+  "audio_end_s": 4.526,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.364,
+      "İzmir'den Karşıyaka şubesinden aldım.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.364,
+    "closed_at": 4.501,
+    "audio_to_s": 4.56,
+    "done_at": 5.365
+   },
+   {
+    "audio_from_s": 4.56,
+    "opened_at": 4.501,
+    "finals": [
+     [
+      7.124,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.124,
+    "closed_at": 6.5,
+    "audio_to_s": 6.526,
+    "done_at": 7.129
+   }
+  ],
+  "error": null
+ },
+ "pl05-p300-wavenet-a": {
+  "text": "Soyadım Öztürk, Ö ile.",
+  "stops": [
+   3.56
+  ],
+  "audio_end_s": 3.529,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.051,
+      "Soyadım Öztürk, Ö ile.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.051,
+    "closed_at": 3.5,
+    "audio_to_s": 3.56,
+    "done_at": 4.053
+   },
+   {
+    "audio_from_s": 3.56,
+    "opened_at": 3.5,
+    "finals": [
+     [
+      6.24,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.24,
+    "closed_at": 5.501,
+    "audio_to_s": 5.529,
+    "done_at": 6.245
+   }
+  ],
+  "error": null
+ },
+ "pl05-p300-wavenet-b": {
+  "text": "Soyadım Öztürk Ö ile.",
+  "stops": [
+   3.36
+  ],
+  "audio_end_s": 3.33,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.111,
+      "Soyadım Öztürk Ö ile.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.111,
+    "closed_at": 3.301,
+    "audio_to_s": 3.36,
+    "done_at": 4.125
+   },
+   {
+    "audio_from_s": 3.36,
+    "opened_at": 3.301,
+    "finals": [
+     [
+      6.021,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.021,
+    "closed_at": 5.3,
+    "audio_to_s": 5.33,
+    "done_at": 6.022
+   }
+  ],
+  "error": null
+ },
+ "pl05-p700-wavenet-a": {
+  "text": "Soyadım Öztürk. Öyle.",
+  "stops": [
+   2.5,
+   3.94
+  ],
+  "audio_end_s": 3.918,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      3.027,
+      "Soyadım Öztürk.",
+      0.0
+     ]
+    ],
+    "first_response_at": 3.027,
+    "closed_at": 2.4,
+    "audio_to_s": 2.5,
+    "done_at": 3.033
+   },
+   {
+    "audio_from_s": 2.5,
+    "opened_at": 2.4,
+    "finals": [
+     [
+      4.487,
+      "Öyle.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.487,
+    "closed_at": 3.901,
+    "audio_to_s": 3.94,
+    "done_at": 4.493
+   },
+   {
+    "audio_from_s": 3.94,
+    "opened_at": 3.901,
+    "finals": [
+     [
+      6.574,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.574,
+    "closed_at": 5.9,
+    "audio_to_s": 5.918,
+    "done_at": 6.583
+   }
+  ],
+  "error": null
+ },
+ "pl05-p700-wavenet-b": {
+  "text": "Soyadım Öztürk, Ö ile.",
+  "stops": [
+   3.76
+  ],
+  "audio_end_s": 3.729,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.5,
+      "Soyadım Öztürk, Ö ile.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.5,
+    "closed_at": 3.701,
+    "audio_to_s": 3.76,
+    "done_at": 4.503
+   },
+   {
+    "audio_from_s": 3.76,
+    "opened_at": 3.701,
+    "finals": [
+     [
+      6.418,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.418,
+    "closed_at": 5.7,
+    "audio_to_s": 5.729,
+    "done_at": 6.418
+   }
+  ],
+  "error": null
+ },
+ "pl06-p300-wavenet-a": {
+  "text": "Bursa'da Nilüfer'de çalışıyorum.",
+  "stops": [
+   3.84
+  ],
+  "audio_end_s": 3.716,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.531,
+      "Bursa'da Nilüfer'de çalışıyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.531,
+    "closed_at": 3.8,
+    "audio_to_s": 3.84,
+    "done_at": 4.532
+   },
+   {
+    "audio_from_s": 3.84,
+    "opened_at": 3.8,
+    "finals": [
+     [
+      6.328,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.328,
+    "closed_at": 5.701,
+    "audio_to_s": 5.716,
+    "done_at": 6.334
+   }
+  ],
+  "error": null
+ },
+ "pl06-p300-wavenet-b": {
+  "text": "Bursa'da Nilüfer'de çalışıyorum.",
+  "stops": [
+   3.6
+  ],
+  "audio_end_s": 3.421,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.315,
+      "Bursa'da Nilüfer'de çalışıyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.315,
+    "closed_at": 3.501,
+    "audio_to_s": 3.6,
+    "done_at": 4.322
+   },
+   {
+    "audio_from_s": 3.6,
+    "opened_at": 3.501,
+    "finals": [
+     [
+      6.107,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.107,
+    "closed_at": 5.401,
+    "audio_to_s": 5.421,
+    "done_at": 6.111
+   }
+  ],
+  "error": null
+ },
+ "pl06-p700-wavenet-a": {
+  "text": "Bursa'da Nilüfer'de çalışıyorum.",
+  "stops": [
+   4.24
+  ],
+  "audio_end_s": 4.102,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.945,
+      "Bursa'da Nilüfer'de çalışıyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.945,
+    "closed_at": 4.2,
+    "audio_to_s": 4.24,
+    "done_at": 4.945
+   },
+   {
+    "audio_from_s": 4.24,
+    "opened_at": 4.2,
+    "finals": [
+     [
+      6.686,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.686,
+    "closed_at": 6.1,
+    "audio_to_s": 6.102,
+    "done_at": 6.694
+   }
+  ],
+  "error": null
+ },
+ "pl06-p700-wavenet-b": {
+  "text": "Bursa'da Nilüfer'de çalışıyorum.",
+  "stops": [
+   4.0
+  ],
+  "audio_end_s": 3.824,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.663,
+      "Bursa'da Nilüfer'de çalışıyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.663,
+    "closed_at": 3.9,
+    "audio_to_s": 4.0,
+    "done_at": 4.668
+   },
+   {
+    "audio_from_s": 4.0,
+    "opened_at": 3.9,
+    "finals": [
+     [
+      6.468,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.468,
+    "closed_at": 5.8,
+    "audio_to_s": 5.824,
+    "done_at": 6.469
+   }
+  ],
+  "error": null
+ },
+ "yn01-p300-wavenet-a": {
+  "text": "Evet ama sadece hafta sonları kullanıyorum.",
+  "stops": [
+   4.58
+  ],
+  "audio_end_s": 4.585,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.217,
+      "Evet ama sadece hafta sonları kullanıyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.217,
+    "closed_at": 4.501,
+    "audio_to_s": 4.58,
+    "done_at": 5.222
+   },
+   {
+    "audio_from_s": 4.58,
+    "opened_at": 4.501,
+    "finals": [
+     [
+      7.226,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.226,
+    "closed_at": 6.5,
+    "audio_to_s": 6.585,
+    "done_at": 7.236
+   }
+  ],
+  "error": null
+ },
+ "yn01-p300-wavenet-b": {
+  "text": "Evet ama sadece hafta sonları kullanıyorum.",
+  "stops": [
+   4.32
+  ],
+  "audio_end_s": 4.313,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.941,
+      "Evet ama sadece hafta sonları kullanıyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.941,
+    "closed_at": 4.3,
+    "audio_to_s": 4.32,
+    "done_at": 4.943
+   },
+   {
+    "audio_from_s": 4.32,
+    "opened_at": 4.3,
+    "finals": [
+     [
+      6.917,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.917,
+    "closed_at": 6.3,
+    "audio_to_s": 6.313,
+    "done_at": 6.918
+   }
+  ],
+  "error": null
+ },
+ "yn01-p700-wavenet-a": {
+  "text": "Evet ama sadece hafta sonları kullanıyorum.",
+  "stops": [
+   5.0
+  ],
+  "audio_end_s": 4.998,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.727,
+      "Evet ama sadece hafta sonları kullanıyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.727,
+    "closed_at": 4.901,
+    "audio_to_s": 5.0,
+    "done_at": 5.73
+   },
+   {
+    "audio_from_s": 5.0,
+    "opened_at": 4.901,
+    "finals": [
+     [
+      7.631,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.631,
+    "closed_at": 6.9,
+    "audio_to_s": 6.998,
+    "done_at": 7.632
+   }
+  ],
+  "error": null
+ },
+ "yn01-p700-wavenet-b": {
+  "text": "Evet ama sadece hafta sonları kullanıyorum.",
+  "stops": [
+   4.74
+  ],
+  "audio_end_s": 4.714,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.434,
+      "Evet ama sadece hafta sonları kullanıyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.434,
+    "closed_at": 4.7,
+    "audio_to_s": 4.74,
+    "done_at": 5.436
+   },
+   {
+    "audio_from_s": 4.74,
+    "opened_at": 4.7,
+    "finals": [
+     [
+      7.352,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.352,
+    "closed_at": 6.7,
+    "audio_to_s": 6.714,
+    "done_at": 7.355
+   }
+  ],
+  "error": null
+ },
+ "yn02-p300-wavenet-a": {
+  "text": "Hayır, geçen ay aboneliğimi iptal ettim.",
+  "stops": [
+   4.4
+  ],
+  "audio_end_s": 4.4,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.119,
+      "Hayır, geçen ay aboneliğimi iptal ettim.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.119,
+    "closed_at": 4.3,
+    "audio_to_s": 4.4,
+    "done_at": 5.121
+   },
+   {
+    "audio_from_s": 4.4,
+    "opened_at": 4.3,
+    "finals": [
+     [
+      7.024,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.024,
+    "closed_at": 6.4,
+    "audio_to_s": 6.4,
+    "done_at": 7.027
+   }
+  ],
+  "error": null
+ },
+ "yn02-p300-wavenet-b": {
+  "text": "Hayır, geçen ay aboneliğimi iptal ettim.",
+  "stops": [
+   4.2
+  ],
+  "audio_end_s": 4.178,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.96,
+      "Hayır, geçen ay aboneliğimi iptal ettim.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.96,
+    "closed_at": 4.1,
+    "audio_to_s": 4.2,
+    "done_at": 4.979
+   },
+   {
+    "audio_from_s": 4.2,
+    "opened_at": 4.1,
+    "finals": [
+     [
+      6.912,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.912,
+    "closed_at": 6.1,
+    "audio_to_s": 6.178,
+    "done_at": 6.915
+   }
+  ],
+  "error": null
+ },
+ "yn02-p700-wavenet-a": {
+  "text": "Hayır, geçen ay aboneliğimi iptal ettim.",
+  "stops": [
+   4.78
+  ],
+  "audio_end_s": 4.797,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.504,
+      "Hayır, geçen ay aboneliğimi iptal ettim.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.504,
+    "closed_at": 4.7,
+    "audio_to_s": 4.78,
+    "done_at": 5.506
+   },
+   {
+    "audio_from_s": 4.78,
+    "opened_at": 4.7,
+    "finals": [
+     [
+      7.611,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.611,
+    "closed_at": 6.701,
+    "audio_to_s": 6.797,
+    "done_at": 7.611
+   }
+  ],
+  "error": null
+ },
+ "yn02-p700-wavenet-b": {
+  "text": "Hayır, geçen ay aboneliğimi iptal ettim.",
+  "stops": [
+   4.58
+  ],
+  "audio_end_s": 4.572,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.048,
+      "Hayır, geçen ay aboneliğimi iptal ettim.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.048,
+    "closed_at": 4.5,
+    "audio_to_s": 4.58,
+    "done_at": 5.051
+   },
+   {
+    "audio_from_s": 4.58,
+    "opened_at": 4.501,
+    "finals": [
+     [
+      7.258,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.258,
+    "closed_at": 6.5,
+    "audio_to_s": 6.572,
+    "done_at": 7.26
+   }
+  ],
+  "error": null
+ },
+ "yn03-p300-wavenet-a": {
+  "text": "Evet, eşim de aynı hattı kullanıyor.",
+  "stops": [
+   4.14
+  ],
+  "audio_end_s": 4.136,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.91,
+      "Evet, eşim de aynı hattı kullanıyor.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.91,
+    "closed_at": 4.1,
+    "audio_to_s": 4.14,
+    "done_at": 4.922
+   },
+   {
+    "audio_from_s": 4.14,
+    "opened_at": 4.1,
+    "finals": [
+     [
+      6.697,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.697,
+    "closed_at": 6.1,
+    "audio_to_s": 6.136,
+    "done_at": 6.701
+   }
+  ],
+  "error": null
+ },
+ "yn03-p300-wavenet-b": {
+  "text": "Evet, eşim de aynı hattı kullanıyor.",
+  "stops": [
+   3.88
+  ],
+  "audio_end_s": 3.882,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.654,
+      "Evet, eşim de aynı hattı kullanıyor.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.654,
+    "closed_at": 3.801,
+    "audio_to_s": 3.88,
+    "done_at": 4.654
+   },
+   {
+    "audio_from_s": 3.88,
+    "opened_at": 3.801,
+    "finals": [
+     [
+      6.552,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.552,
+    "closed_at": 5.8,
+    "audio_to_s": 5.882,
+    "done_at": 6.569
+   }
+  ],
+  "error": null
+ },
+ "yn03-p700-wavenet-a": {
+  "text": "Evet, eşim de aynı hattı kullanıyor.",
+  "stops": [
+   4.56
+  ],
+  "audio_end_s": 4.542,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.365,
+      "Evet, eşim de aynı hattı kullanıyor.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.365,
+    "closed_at": 4.501,
+    "audio_to_s": 4.56,
+    "done_at": 5.369
+   },
+   {
+    "audio_from_s": 4.56,
+    "opened_at": 4.501,
+    "finals": [
+     [
+      7.158,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.158,
+    "closed_at": 6.5,
+    "audio_to_s": 6.542,
+    "done_at": 7.161
+   }
+  ],
+  "error": null
+ },
+ "yn03-p700-wavenet-b": {
+  "text": "Evet, eşim de aynı hattı kullanıyor.",
+  "stops": [
+   4.26
+  ],
+  "audio_end_s": 4.276,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.908,
+      "Evet, eşim de aynı hattı kullanıyor.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.908,
+    "closed_at": 4.201,
+    "audio_to_s": 4.26,
+    "done_at": 4.915
+   },
+   {
+    "audio_from_s": 4.26,
+    "opened_at": 4.201,
+    "finals": [
+     [
+      6.899,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.899,
+    "closed_at": 6.2,
+    "audio_to_s": 6.276,
+    "done_at": 6.905
+   }
+  ],
+  "error": null
+ },
+ "yn04-p300-wavenet-a": {
+  "text": "Tamam ama önce fiyatı öğrenmek istiyorum.",
+  "stops": [
+   4.4
+  ],
+  "audio_end_s": 4.393,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.06,
+      "Tamam ama önce fiyatı öğrenmek istiyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.06,
+    "closed_at": 4.301,
+    "audio_to_s": 4.4,
+    "done_at": 5.06
+   },
+   {
+    "audio_from_s": 4.4,
+    "opened_at": 4.301,
+    "finals": [
+     [
+      7.056,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.056,
+    "closed_at": 6.301,
+    "audio_to_s": 6.393,
+    "done_at": 7.056
+   }
+  ],
+  "error": null
+ },
+ "yn04-p300-wavenet-b": {
+  "text": "Tamam ama önce fiyatı öğrenmek istiyorum.",
+  "stops": [
+   4.14
+  ],
+  "audio_end_s": 4.108,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.087,
+      "Tamam ama önce fiyatı öğrenmek istiyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.087,
+    "closed_at": 4.1,
+    "audio_to_s": 4.14,
+    "done_at": 5.088
+   },
+   {
+    "audio_from_s": 4.14,
+    "opened_at": 4.1,
+    "finals": [
+     [
+      6.816,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.816,
+    "closed_at": 6.1,
+    "audio_to_s": 6.108,
+    "done_at": 6.826
+   }
+  ],
+  "error": null
+ },
+ "yn04-p700-wavenet-a": {
+  "text": "Tamam ama önce fiyatı öğrenmek istiyorum.",
+  "stops": [
+   4.78
+  ],
+  "audio_end_s": 4.768,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.56,
+      "Tamam ama önce fiyatı öğrenmek istiyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.56,
+    "closed_at": 4.7,
+    "audio_to_s": 4.78,
+    "done_at": 5.568
+   },
+   {
+    "audio_from_s": 4.78,
+    "opened_at": 4.7,
+    "finals": [
+     [
+      7.451,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.451,
+    "closed_at": 6.701,
+    "audio_to_s": 6.768,
+    "done_at": 7.461
+   }
+  ],
+  "error": null
+ },
+ "yn04-p700-wavenet-b": {
+  "text": "Tamam ama önce fiyatı öğrenmek istiyorum.",
+  "stops": [
+   4.56
+  ],
+  "audio_end_s": 4.515,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.281,
+      "Tamam ama önce fiyatı öğrenmek istiyorum.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.281,
+    "closed_at": 4.5,
+    "audio_to_s": 4.56,
+    "done_at": 5.282
+   },
+   {
+    "audio_from_s": 4.56,
+    "opened_at": 4.5,
+    "finals": [
+     [
+      7.186,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.186,
+    "closed_at": 6.5,
+    "audio_to_s": 6.515,
+    "done_at": 7.189
+   }
+  ],
+  "error": null
+ },
+ "yn05-p300-wavenet-a": {
+  "text": "Hayır, ben o kampanyayı hiç duymadım.",
+  "stops": [
+   4.2
+  ],
+  "audio_end_s": 4.177,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.934,
+      "Hayır, ben o kampanyayı hiç duymadım.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.934,
+    "closed_at": 4.1,
+    "audio_to_s": 4.2,
+    "done_at": 4.945
+   },
+   {
+    "audio_from_s": 4.2,
+    "opened_at": 4.1,
+    "finals": [
+     [
+      6.905,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.905,
+    "closed_at": 6.101,
+    "audio_to_s": 6.177,
+    "done_at": 6.905
+   }
+  ],
+  "error": null
+ },
+ "yn05-p300-wavenet-b": {
+  "text": "Hayır, ben o kampanyayı hiç duymadım.",
+  "stops": [
+   3.94
+  ],
+  "audio_end_s": 3.919,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.773,
+      "Hayır, ben o kampanyayı hiç duymadım.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.773,
+    "closed_at": 3.9,
+    "audio_to_s": 3.94,
+    "done_at": 4.78
+   },
+   {
+    "audio_from_s": 3.94,
+    "opened_at": 3.9,
+    "finals": [
+     [
+      6.645,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.645,
+    "closed_at": 5.9,
+    "audio_to_s": 5.919,
+    "done_at": 6.646
+   }
+  ],
+  "error": null
+ },
+ "yn05-p700-wavenet-a": {
+  "text": "Hayır, ben o kampanyayı hiç duymadım.",
+  "stops": [
+   4.58
+  ],
+  "audio_end_s": 4.573,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.326,
+      "Hayır, ben o kampanyayı hiç duymadım.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.326,
+    "closed_at": 4.501,
+    "audio_to_s": 4.58,
+    "done_at": 5.327
+   },
+   {
+    "audio_from_s": 4.58,
+    "opened_at": 4.501,
+    "finals": [
+     [
+      7.322,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.322,
+    "closed_at": 6.5,
+    "audio_to_s": 6.573,
+    "done_at": 7.322
+   }
+  ],
+  "error": null
+ },
+ "yn05-p700-wavenet-b": {
+  "text": "Hayır, ben o kampanyayı hiç duymadım.",
+  "stops": [
+   4.32
+  ],
+  "audio_end_s": 4.309,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.976,
+      "Hayır, ben o kampanyayı hiç duymadım.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.976,
+    "closed_at": 4.3,
+    "audio_to_s": 4.32,
+    "done_at": 4.984
+   },
+   {
+    "audio_from_s": 4.32,
+    "opened_at": 4.3,
+    "finals": [
+     [
+      8.192,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 8.192,
+    "closed_at": 6.3,
+    "audio_to_s": 6.309,
+    "done_at": 8.193
+   }
+  ],
+  "error": null
+ },
+ "yn06-p300-wavenet-a": {
+  "text": "Evet, onaylıyorum ama faturayı e-postayla gönderin.",
+  "stops": [
+   5.1
+  ],
+  "audio_end_s": 5.114,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.751,
+      "Evet, onaylıyorum ama faturayı e-postayla gönderin.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.751,
+    "closed_at": 5.001,
+    "audio_to_s": 5.1,
+    "done_at": 5.76
+   },
+   {
+    "audio_from_s": 5.1,
+    "opened_at": 5.001,
+    "finals": [
+     [
+      8.027,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 8.027,
+    "closed_at": 7.101,
+    "audio_to_s": 7.114,
+    "done_at": 8.035
+   }
+  ],
+  "error": null
+ },
+ "yn06-p300-wavenet-b": {
+  "text": "Evet, onaylıyorum ama faturayı e-postayla gönderin.",
+  "stops": [
+   4.78
+  ],
+  "audio_end_s": 4.752,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.526,
+      "Evet, onaylıyorum ama faturayı e-postayla gönderin.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.526,
+    "closed_at": 4.7,
+    "audio_to_s": 4.78,
+    "done_at": 5.526
+   },
+   {
+    "audio_from_s": 4.78,
+    "opened_at": 4.7,
+    "finals": [
+     [
+      7.414,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.414,
+    "closed_at": 6.7,
+    "audio_to_s": 6.752,
+    "done_at": 7.414
+   }
+  ],
+  "error": null
+ },
+ "yn06-p700-wavenet-a": {
+  "text": "Evet, onaylıyorum ama faturayı e-postayla gönderin.",
+  "stops": [
+   5.48
+  ],
+  "audio_end_s": 5.499,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      6.117,
+      "Evet, onaylıyorum ama faturayı e-postayla gönderin.",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.117,
+    "closed_at": 5.4,
+    "audio_to_s": 5.48,
+    "done_at": 6.117
+   },
+   {
+    "audio_from_s": 5.48,
+    "opened_at": 5.4,
+    "finals": [
+     [
+      8.207,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 8.207,
+    "closed_at": 7.401,
+    "audio_to_s": 7.499,
+    "done_at": 8.218
+   }
+  ],
+  "error": null
+ },
+ "yn06-p700-wavenet-b": {
+  "text": "Evet, onaylıyorum ama faturayı e-postayla gönderin.",
+  "stops": [
+   5.16
+  ],
+  "audio_end_s": 5.143,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.977,
+      "Evet, onaylıyorum ama faturayı e-postayla gönderin.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.977,
+    "closed_at": 5.1,
+    "audio_to_s": 5.16,
+    "done_at": 5.987
+   },
+   {
+    "audio_from_s": 5.16,
+    "opened_at": 5.1,
+    "finals": [
+     [
+      7.828,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.828,
+    "closed_at": 7.1,
+    "audio_to_s": 7.143,
+    "done_at": 7.829
+   }
+  ],
+  "error": null
+ },
+ "yn07-p300-wavenet-a": {
+  "text": "Olabilir. Yalnız akşam saatlerinde arayın.",
+  "stops": [
+   4.52
+  ],
+  "audio_end_s": 4.529,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.166,
+      "Olabilir. Yalnız akşam saatlerinde arayın.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.166,
+    "closed_at": 4.501,
+    "audio_to_s": 4.52,
+    "done_at": 5.167
+   },
+   {
+    "audio_from_s": 4.52,
+    "opened_at": 4.501,
+    "finals": [
+     [
+      7.121,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.121,
+    "closed_at": 6.5,
+    "audio_to_s": 6.529,
+    "done_at": 7.13
+   }
+  ],
+  "error": null
+ },
+ "yn07-p300-wavenet-b": {
+  "text": "Olabilir. Yalnız akşam saatlerinde arayın.",
+  "stops": [
+   4.24
+  ],
+  "audio_end_s": 4.22,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.9,
+      "Olabilir. Yalnız akşam saatlerinde arayın.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.9,
+    "closed_at": 4.2,
+    "audio_to_s": 4.24,
+    "done_at": 4.901
+   },
+   {
+    "audio_from_s": 4.24,
+    "opened_at": 4.2,
+    "finals": [
+     [
+      6.863,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 6.863,
+    "closed_at": 6.2,
+    "audio_to_s": 6.22,
+    "done_at": 6.863
+   }
+  ],
+  "error": null
+ },
+ "yn07-p700-wavenet-a": {
+  "text": "Olabilir. Yalnız akşam saatlerinde arayın.",
+  "stops": [
+   4.9
+  ],
+  "audio_end_s": 4.912,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.527,
+      "Olabilir. Yalnız akşam saatlerinde arayın.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.527,
+    "closed_at": 4.8,
+    "audio_to_s": 4.9,
+    "done_at": 5.527
+   },
+   {
+    "audio_from_s": 4.9,
+    "opened_at": 4.8,
+    "finals": [
+     [
+      7.569,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.569,
+    "closed_at": 6.9,
+    "audio_to_s": 6.912,
+    "done_at": 7.569
+   }
+  ],
+  "error": null
+ },
+ "yn07-p700-wavenet-b": {
+  "text": "Olabilir. Yalnız akşam saatlerinde arayın.",
+  "stops": [
+   4.62
+  ],
+  "audio_end_s": 4.595,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.372,
+      "Olabilir. Yalnız akşam saatlerinde arayın.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.372,
+    "closed_at": 4.6,
+    "audio_to_s": 4.62,
+    "done_at": 5.373
+   },
+   {
+    "audio_from_s": 4.62,
+    "opened_at": 4.6,
+    "finals": [
+     [
+      7.371,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.371,
+    "closed_at": 6.5,
+    "audio_to_s": 6.595,
+    "done_at": 7.372
+   }
+  ],
+  "error": null
+ },
+ "yn08-p300-wavenet-a": {
+  "text": "Hayır, şu an konuşmak için uygun değilim.",
+  "stops": [
+   4.4
+  ],
+  "audio_end_s": 4.402,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.078,
+      "Hayır, şu an konuşmak için uygun değilim.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.078,
+    "closed_at": 4.3,
+    "audio_to_s": 4.4,
+    "done_at": 5.078
+   },
+   {
+    "audio_from_s": 4.4,
+    "opened_at": 4.3,
+    "finals": [
+     [
+      7.059,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.059,
+    "closed_at": 6.4,
+    "audio_to_s": 6.402,
+    "done_at": 7.065
+   }
+  ],
+  "error": null
+ },
+ "yn08-p300-wavenet-b": {
+  "text": "Hayır, şu an konuşmak için uygun değilim.",
+  "stops": [
+   4.1
+  ],
+  "audio_end_s": 4.075,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      4.794,
+      "Hayır, şu an konuşmak için uygun değilim.",
+      0.0
+     ]
+    ],
+    "first_response_at": 4.794,
+    "closed_at": 4.001,
+    "audio_to_s": 4.1,
+    "done_at": 4.798
+   },
+   {
+    "audio_from_s": 4.1,
+    "opened_at": 4.001,
+    "finals": [
+     [
+      7.09,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.09,
+    "closed_at": 6.0,
+    "audio_to_s": 6.075,
+    "done_at": 7.09
+   }
+  ],
+  "error": null
+ },
+ "yn08-p700-wavenet-a": {
+  "text": "Hayır, şu an konuşmak için uygun değilim.",
+  "stops": [
+   4.8
+  ],
+  "audio_end_s": 4.795,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.535,
+      "Hayır, şu an konuşmak için uygun değilim.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.535,
+    "closed_at": 4.7,
+    "audio_to_s": 4.8,
+    "done_at": 5.535
+   },
+   {
+    "audio_from_s": 4.8,
+    "opened_at": 4.7,
+    "finals": [
+     [
+      7.457,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.457,
+    "closed_at": 6.7,
+    "audio_to_s": 6.795,
+    "done_at": 7.457
+   }
+  ],
+  "error": null
+ },
+ "yn08-p700-wavenet-b": {
+  "text": "Hayır, şu an konuşmak için uygun değilim.",
+  "stops": [
+   4.48
+  ],
+  "audio_end_s": 4.479,
+  "streams": [
+   {
+    "audio_from_s": 0.0,
+    "opened_at": 0.0,
+    "finals": [
+     [
+      5.178,
+      "Hayır, şu an konuşmak için uygun değilim.",
+      0.0
+     ]
+    ],
+    "first_response_at": 5.178,
+    "closed_at": 4.4,
+    "audio_to_s": 4.48,
+    "done_at": 5.179
+   },
+   {
+    "audio_from_s": 4.48,
+    "opened_at": 4.4,
+    "finals": [
+     [
+      7.2,
+      "",
+      0.0
+     ]
+    ],
+    "first_response_at": 7.2,
+    "closed_at": 6.4,
+    "audio_to_s": 6.479,
+    "done_at": 7.201
+   }
+  ],
+  "error": null
+ }
+}
