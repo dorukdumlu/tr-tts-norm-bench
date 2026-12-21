@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Two strategy-side rules against the endpoint path's early turn ends, on turn_sim.py's model.
+"""Strategy-side rules against the endpoint path's early turn ends, on turn_sim.py's model.
 
   python nonspeech/split/stale_final_rules.py --set <dir with _meta.json> --vad <pipecat_vad.json> --results <dir> [--model chirp_3]
 
@@ -12,17 +12,23 @@ and can end the turn on it (turn_sim.py's "early" and "cut").
   arrival   a final that arrives while VAD reports speech, earlier than stop_secs before that speech's VAD stop, does
             not count. It arrived before the user stopped talking, so it cannot cover the end of that speech. Needs
             nothing new on the frame.
+  demote    the finals the arrival rule picks keep their text but lose finalized, so the STT safety-net timer (or a
+            later finalized transcript) ends the turn. Run at GOOGLE_TTFS_P99 and at twice that; the model raises the
+            timer for every turn, so the second run overstates its latency cost.
 
-Both keep the final's words for the aggregator; only the stop decision ignores them. Part 1 prints, for finals that
+The rules keep the final's words for the aggregator; only the stop decision changes. Part 1 prints, for finals that
 arrive after a resumed VAD start, their end offset against that start and their arrival against the next VAD stop.
 """
 import argparse
 import json
 import os
+import statistics
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 import turn_sim  # noqa: E402
+
+ORIG_EVENTS = turn_sim.events_for
 
 STOP_SECS = 0.2
 
@@ -55,6 +61,18 @@ def hidden(vad, f, rule):
 
 def with_rule(det, vad, rule):
     return {**det, "finals": [[f[0], "" if hidden(vad, f, rule) else f[1], f[2], f[3]] for f in det["finals"]]}
+
+
+def demoted_events(vad, det, mode, stop_secs):
+    """turn_sim's endpoint events with the arrival rule's finals pushed as finalized=False."""
+    out = []
+    for e in ORIG_EVENTS(vad, det, mode, stop_secs):
+        if e[2] == "final":
+            f = next(f for f in det["finals"] if f[0] == e[0] and f[1] == e[3][0])
+            if hidden(vad, f, "arrival"):
+                e = (e[0], e[1], "final", (e[3][0], False))
+        out.append(e)
+    return out
 
 
 def main():
@@ -91,21 +109,30 @@ def main():
         print(f"  of those ending before it, {len(stop_gap)} arrive while VAD reports speech, "
               f"{min(stop_gap):.2f} to {max(stop_gap):.2f} s before the next VAD stop")
 
-    for rule in ("today", "end-time", "arrival"):
-        early, cut, never = [], [], []
+    p99 = turn_sim.STT_P99
+    runs = [("today", None, p99), ("end-time", "end-time", p99), ("arrival", "arrival", p99),
+            ("demote", "demote", p99), (f"demote, timer {2 * p99:.2f} s", "demote", 2 * p99)]
+    for label, rule, timer in runs:
+        early, cut, never, ends = [], [], [], []
+        turn_sim.STT_P99 = timer
+        turn_sim.events_for = demoted_events if rule == "demote" else ORIG_EVENTS
         for k in ids:
             v = vad[k]["0.2"]
-            d = det[k] if rule == "today" else with_rule(det[k], v, rule)
+            d = with_rule(det[k], v, rule) if rule in ("end-time", "arrival") else det[k]
             r = turn_sim.simulate(v, d, "endpoint", STOP_SECS)
             if r is None:
                 never.append(k)
                 continue
             if r["early"]:
                 early.append(k)
-            elif any(f[0] > r["end"] + 1e-6 for f in det[k]["finals"] if f[1]):
+                continue
+            ends.append(r["end"] - (v["stops"][-1] - STOP_SECS))
+            if any(f[0] > r["end"] + 1e-6 for f in det[k]["finals"] if f[1]):
                 cut.append(k)
-        print(f"{rule}: clips {len(ids)}, ended early {len(early)}, last words after turn end {len(cut)},"
-              f" no turn end {len(never)}")
+        turn_sim.STT_P99, turn_sim.events_for = p99, ORIG_EVENTS
+        med = f"{statistics.median(ends):.2f} s" if ends else "-"
+        print(f"{label}: clips {len(ids)}, ended early {len(early)}, last words after turn end {len(cut)},"
+              f" no turn end {len(never)}, turn end median {med} after end of speech")
         for name, ks in (("early", early), ("cut", cut), ("never", never)):
             if ks:
                 print(f"  {name}: {', '.join(ks)}")
