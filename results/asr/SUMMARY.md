@@ -6,7 +6,7 @@
 | freyatts | whisper-medium | 43/67 | 3/8 | 5/6 | 0/6 | 2/5 | 6/8 | 3/7 | 8/8 | 4/5 | 4/6 | 8/8 |
 | google-chirp3-hd-charon | balbal-manas | 67/67 | 8/8 | 6/6 | 6/6 | 5/5 | 8/8 | 7/7 | 8/8 | 5/5 | 6/6 | 8/8 |
 | google-chirp3-hd-charon | balbal-v2 | 67/67 | 8/8 | 6/6 | 6/6 | 5/5 | 8/8 | 7/7 | 8/8 | 5/5 | 6/6 | 8/8 |
-| google-chirp3-hd-charon | whisper-large-v3-turbo | 66/67 | 8/8 | 6/6 | 5/6 | 5/5 | 8/8 | 7/7 | 8/8 | 5/5 | 6/6 | 8/8 |
+| google-chirp3-hd-charon | whisper-large-v3-turbo | 67/67 | 8/8 | 6/6 | 6/6 | 5/5 | 8/8 | 7/7 | 8/8 | 5/5 | 6/6 | 8/8 |
 | google-chirp3-hd-charon | whisper-medium | 65/67 | 8/8 | 5/6 | 6/6 | 4/5 | 8/8 | 7/7 | 8/8 | 5/5 | 6/6 | 8/8 |
 | google-chirp3-hd-kore | balbal-manas | 67/67 | 8/8 | 6/6 | 6/6 | 5/5 | 8/8 | 7/7 | 8/8 | 5/5 | 6/6 | 8/8 |
 | google-chirp3-hd-kore | balbal-v2 | 67/67 | 8/8 | 6/6 | 6/6 | 5/5 | 8/8 | 7/7 | 8/8 | 5/5 | 6/6 | 8/8 |

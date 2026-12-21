@@ -143,7 +143,7 @@ and unit words heard match an accepted reading.
 |---|---|---|
 | [balbal-v2](https://github.com/erayyap/balbal) 0.6.11 | **267** | 46 |
 | balbal-v2-manas | **267** | 47 |
-| Whisper large-v3-turbo | 263 | 44 |
+| Whisper large-v3-turbo | 264 | 44 |
 | Whisper medium | 261 | 43 |
 
 Voices: Google `tr-TR-Standard-A`, `Wavenet-E`, `Chirp3-HD-Kore`, `Chirp3-HD-Charon`. Per voice and category:
