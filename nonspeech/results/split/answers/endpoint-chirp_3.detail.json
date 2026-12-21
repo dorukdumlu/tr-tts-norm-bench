@@ -7,19 +7,20 @@
   "closed_at_s": 10.0,
   "finals": [
    [
-    5.01,
+    4.83,
     "Evet.",
-    0.0
+    0.0,
+    4.04
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.23,
+    1.36,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.33,
+    4.4,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -32,19 +33,20 @@
   "closed_at_s": 9.1,
   "finals": [
    [
-    4.52,
+    4.54,
     "Evet.",
-    0.0
+    0.0,
+    3.68
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.01,
+    1.07,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.03,
+    4.05,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -57,19 +59,20 @@
   "closed_at_s": 9.9,
   "finals": [
    [
-    4.97,
+    5.07,
     "Hı.",
-    0.0
+    0.0,
+    4.16
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.22,
+    1.48,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.51,
+    4.53,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -82,19 +85,20 @@
   "closed_at_s": 10.1,
   "finals": [
    [
-    5.1,
+    4.78,
     "Evet.",
-    0.0
+    0.0,
+    4.04
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.24,
+    1.23,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.43,
+    4.37,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -107,19 +111,20 @@
   "closed_at_s": 9.5,
   "finals": [
    [
-    4.45,
+    4.22,
     "Evet, evet.",
-    0.0
+    0.0,
+    3.4
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.04,
+    1.21,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    3.82,
+    3.75,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -132,19 +137,20 @@
   "closed_at_s": 9.6,
   "finals": [
    [
-    4.66,
+    4.72,
     "Hı hı.",
-    0.0
+    0.0,
+    3.84
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.08,
+    1.19,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.21,
+    4.23,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -157,19 +163,20 @@
   "closed_at_s": 9.7,
   "finals": [
    [
-    4.89,
+    4.81,
     "Aha.",
-    0.0
+    0.0,
+    4.0
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.23,
+    1.32,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.39,
+    4.41,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -182,9 +189,10 @@
   "closed_at_s": 9.5,
   "finals": [
    [
-    4.66,
+    4.86,
     "Hı hı.",
-    0.0
+    0.0,
+    3.8
    ]
   ],
   "interims": [],
@@ -194,7 +202,7 @@
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.15,
+    4.13,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -207,19 +215,20 @@
   "closed_at_s": 9.4,
   "finals": [
    [
-    4.56,
+    4.51,
     "a",
-    0.0
+    0.0,
+    3.8
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.12,
+    1.07,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.19,
+    4.11,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -232,19 +241,20 @@
   "closed_at_s": 9.2,
   "finals": [
    [
-    4.44,
+    4.37,
     "Tamam.",
-    0.0
+    0.0,
+    3.68
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.03,
+    1.0,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.0,
+    3.97,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -257,19 +267,20 @@
   "closed_at_s": 9.4,
   "finals": [
    [
-    2.73,
+    2.98,
     "Tamam, tamam.",
-    0.0
+    0.0,
+    1.92
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.08,
+    1.22,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    2.25,
+    2.31,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -282,19 +293,20 @@
   "closed_at_s": 9.4,
   "finals": [
    [
-    4.32,
+    4.16,
     "Olur.",
-    0.0
+    0.0,
+    3.4
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.14,
+    1.22,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    3.72,
+    3.77,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -307,19 +319,20 @@
   "closed_at_s": 9.6,
   "finals": [
    [
-    2.57,
+    2.66,
     "Olur tabii.",
-    0.0
+    0.0,
+    1.92
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.15,
+    1.18,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    2.17,
+    2.18,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -332,19 +345,20 @@
   "closed_at_s": 9.2,
   "finals": [
    [
-    3.64,
+    3.62,
     "Aynen.",
-    0.0
+    0.0,
+    2.84
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.17,
+    1.1,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    3.22,
+    3.24,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -357,19 +371,20 @@
   "closed_at_s": 9.7,
   "finals": [
    [
-    4.7,
+    4.77,
     "Hı.",
-    0.0
+    0.0,
+    3.88
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.22,
+    1.14,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.22,
+    4.2,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -382,19 +397,20 @@
   "closed_at_s": 9.2,
   "finals": [
    [
-    3.0,
+    2.93,
     "Peki.",
-    0.0
+    0.0,
+    2.2
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.23,
+    1.24,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    2.61,
+    2.53,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -407,19 +423,20 @@
   "closed_at_s": 9.6,
   "finals": [
    [
-    2.93,
+    2.98,
     "Evet, onaylıyorum.",
-    0.0
+    0.0,
+    2.04
    ]
   ],
   "interims": [],
   "events": [
    [
-    0.85,
+    1.11,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    2.48,
+    2.46,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -432,15 +449,16 @@
   "closed_at_s": 9.5,
   "finals": [
    [
-    2.87,
+    3.01,
     "Evet, onaylıyorum.",
-    0.0
+    0.0,
+    2.0
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.2,
+    1.09,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
@@ -457,15 +475,16 @@
   "closed_at_s": 9.8,
   "finals": [
    [
-    2.68,
+    2.56,
     "Onaylıyorum.",
-    0.0
+    0.0,
+    1.84
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.16,
+    1.1,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
@@ -482,9 +501,10 @@
   "closed_at_s": 10.3,
   "finals": [
    [
-    4.78,
+    4.82,
     "Evet.",
-    0.0
+    0.0,
+    4.08
    ]
   ],
   "interims": [],
@@ -494,7 +514,7 @@
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.41,
+    4.35,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -507,19 +527,20 @@
   "closed_at_s": 10.2,
   "finals": [
    [
-    4.77,
+    4.81,
     "Öf.",
-    0.0
+    0.0,
+    4.04
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.24,
+    1.15,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.33,
+    4.39,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -532,19 +553,20 @@
   "closed_at_s": 9.5,
   "finals": [
    [
-    3.95,
+    3.98,
     "Hayır.",
-    0.0
+    0.0,
+    3.2
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.19,
+    1.13,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    3.56,
+    3.55,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -557,19 +579,20 @@
   "closed_at_s": 9.6,
   "finals": [
    [
-    3.16,
+    2.94,
     "Hayır, istemiyorum.",
-    0.0
+    0.0,
+    2.12
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.12,
+    1.03,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    2.41,
+    2.38,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -582,19 +605,20 @@
   "closed_at_s": 10.7,
   "finals": [
    [
-    4.34,
+    4.49,
     "Bir saniye.",
-    0.0
+    0.0,
+    3.52
    ]
   ],
   "interims": [],
   "events": [
    [
-    2.15,
+    2.17,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    3.9,
+    3.92,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -607,19 +631,20 @@
   "closed_at_s": 10.5,
   "finals": [
    [
-    3.67,
+    3.62,
     "Emin değilim.",
-    0.0
+    0.0,
+    2.88
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.8,
+    1.77,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    3.24,
+    3.2,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -632,19 +657,20 @@
   "closed_at_s": 9.5,
   "finals": [
    [
-    3.37,
+    3.43,
     "yok",
-    0.0
+    0.0,
+    2.64
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.22,
+    1.24,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    2.99,
+    2.98,
     "SPEECH_ACTIVITY_END"
    ]
   ]

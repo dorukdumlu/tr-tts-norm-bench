@@ -7,19 +7,20 @@
   "closed_at_s": 12.4,
   "finals": [
    [
-    5.23,
+    5.61,
     "Doğum yılım 1987.",
-    0.0
+    0.0,
+    4.48
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.21,
+    1.55,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.76,
+    5.0,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -32,19 +33,20 @@
   "closed_at_s": 12.2,
   "finals": [
    [
-    5.11,
+    5.2,
     "Doğum yılım 1987.",
-    0.0
+    0.0,
+    4.28
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.18,
+    1.33,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.58,
+    4.59,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -59,22 +61,24 @@
    [
     3.71,
     "Doğum yılım 1900.",
-    0.0
+    0.0,
+    2.88
    ],
    [
-    5.64,
+    5.7,
     "87.",
-    0.0
+    0.0,
+    4.88
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.2,
+    1.33,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    3.13,
+    3.14,
     "SPEECH_ACTIVITY_END"
    ],
    [
@@ -82,7 +86,7 @@
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    5.26,
+    5.3,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -95,19 +99,20 @@
   "closed_at_s": 12.6,
   "finals": [
    [
-    5.43,
+    5.45,
     "Doğum yılım 1987.",
-    0.0
+    0.0,
+    4.6
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.22,
+    1.26,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.96,
+    5.0,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -120,25 +125,26 @@
   "closed_at_s": 15.4,
   "finals": [
    [
-    8.13,
+    8.11,
     "Telefon numaram 0532 418 2763.",
-    0.0
+    0.0,
+    7.28
    ]
   ],
   "interims": [
    [
-    6.23,
+    6.17,
     "Telefon numaram 0532 418 27",
     0.0
    ]
   ],
   "events": [
    [
-    1.24,
+    1.16,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    7.57,
+    7.56,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -151,25 +157,26 @@
   "closed_at_s": 15.3,
   "finals": [
    [
-    7.72,
+    7.81,
     "Telefon numaram 0532 418 2763.",
-    0.0
+    0.0,
+    6.92
    ]
   ],
   "interims": [
    [
-    6.19,
+    6.26,
     "Telefon numaram 0532 418 27",
     0.0
    ]
   ],
   "events": [
    [
-    1.21,
+    1.29,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    7.2,
+    7.22,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -182,14 +189,15 @@
   "closed_at_s": 16.2,
   "finals": [
    [
-    8.93,
+    8.96,
     "Telefon numaram 0532 418 2763'üncü.",
-    0.0
+    0.0,
+    8.04
    ]
   ],
   "interims": [
    [
-    6.07,
+    6.08,
     "Telefon numaram 0532 418",
     0.0
    ]
@@ -200,7 +208,7 @@
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    8.32,
+    8.34,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -213,25 +221,26 @@
   "closed_at_s": 16.1,
   "finals": [
    [
-    8.53,
+    8.65,
     "Telefon numaram 0532 418 2763.",
-    0.0
+    0.0,
+    7.72
    ]
   ],
   "interims": [
    [
-    6.08,
+    6.07,
     "Telefon numaram 0532 418",
     0.0
    ]
   ],
   "events": [
    [
-    1.21,
+    1.16,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    7.97,
+    7.95,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -244,19 +253,20 @@
   "closed_at_s": 12.3,
   "finals": [
    [
-    4.93,
+    4.97,
     "Yaklaşık 2.500 lira ödüyorum.",
-    0.0
+    0.0,
+    4.16
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.15,
+    1.35,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.37,
+    4.46,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -269,19 +279,20 @@
   "closed_at_s": 12.1,
   "finals": [
    [
-    4.68,
+    4.77,
     "Yaklaşık 2.500 lira ödüyorum.",
-    0.0
+    0.0,
+    4.0
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.15,
+    1.19,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.21,
+    4.24,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -294,19 +305,20 @@
   "closed_at_s": 12.7,
   "finals": [
    [
-    5.41,
+    5.38,
     "Yaklaşık 2.500 lira ödüyorum.",
-    0.0
+    0.0,
+    4.56
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.21,
+    1.25,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.83,
+    4.81,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -319,19 +331,20 @@
   "closed_at_s": 12.5,
   "finals": [
    [
-    5.56,
+    5.11,
     "Yaklaşık 2.500 lira ödüyorum.",
-    0.0
+    0.0,
+    4.36
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.18,
+    1.12,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.63,
+    4.59,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -344,19 +357,20 @@
   "closed_at_s": 11.8,
   "finals": [
    [
-    4.57,
+    4.61,
     "Ayda 3-4 kez kullanıyorum.",
-    0.0
+    0.0,
+    3.68
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.25,
+    1.18,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.09,
+    4.06,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -369,15 +383,16 @@
   "closed_at_s": 11.5,
   "finals": [
    [
-    4.43,
+    4.48,
     "Ayda 3-4 kez kullanıyorum.",
-    0.0
+    0.0,
+    3.6
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.14,
+    1.19,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
@@ -394,19 +409,20 @@
   "closed_at_s": 12.2,
   "finals": [
    [
-    5.07,
+    4.94,
     "Ayda 3-4 kez kullanıyorum.",
-    0.0
+    0.0,
+    4.08
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.18,
+    1.15,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.48,
+    4.46,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -419,19 +435,20 @@
   "closed_at_s": 11.9,
   "finals": [
    [
-    4.63,
+    4.61,
     "Ayda 3-4 kez kullanıyorum.",
-    0.0
+    0.0,
+    3.88
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.12,
+    1.15,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.13,
+    4.15,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -444,19 +461,20 @@
   "closed_at_s": 13.6,
   "finals": [
    [
-    6.47,
+    6.35,
     "Müşteri numaram 4 7 1 9 0 2.",
-    0.0
+    0.0,
+    5.52
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.17,
+    1.13,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    5.8,
+    5.78,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -469,19 +487,20 @@
   "closed_at_s": 13.4,
   "finals": [
    [
-    6.27,
+    6.24,
     "Müşteri numaram 471902.",
-    0.0
+    0.0,
+    5.4
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.23,
+    1.33,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    5.76,
+    5.77,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -494,32 +513,34 @@
   "closed_at_s": 14.4,
   "finals": [
    [
-    5.31,
+    5.24,
     "Müşteri numaram 4 7 1 9",
-    0.0
+    0.0,
+    4.52
    ],
    [
-    7.2,
+    7.23,
     "0 2.",
-    0.0
+    0.0,
+    6.44
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.15,
+    1.18,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.78,
+    4.76,
     "SPEECH_ACTIVITY_END"
    ],
    [
-    5.31,
+    5.24,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    6.78,
+    6.79,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -527,30 +548,25 @@
  "num05-p700-wavenet-b": {
   "final": "Müşteri numaram 471902.",
   "final_before_close": "Müşteri numaram 471902.",
-  "longest_interim": "Müşteri numaram 4 7 1 9 0 2.",
+  "longest_interim": "",
   "audio_end_s": 6.2,
   "closed_at_s": 14.2,
   "finals": [
    [
-    7.05,
+    7.08,
     "Müşteri numaram 471902.",
-    0.0
+    0.0,
+    6.24
    ]
   ],
-  "interims": [
-   [
-    6.2,
-    "Müşteri numaram 4 7 1 9 0 2.",
-    0.0
-   ]
-  ],
+  "interims": [],
   "events": [
    [
-    1.18,
+    1.2,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    6.55,
+    6.56,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -563,19 +579,20 @@
   "closed_at_s": 11.1,
   "finals": [
    [
-    4.13,
+    4.15,
     "Yaşım 45.",
-    0.0
+    0.0,
+    3.28
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.16,
+    1.25,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    3.7,
+    3.69,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -588,19 +605,20 @@
   "closed_at_s": 10.8,
   "finals": [
    [
-    3.63,
+    3.62,
     "Yaşım 45.",
-    0.0
+    0.0,
+    2.92
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.13,
+    1.18,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    3.19,
+    3.18,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -613,19 +631,20 @@
   "closed_at_s": 11.4,
   "finals": [
    [
-    4.18,
+    4.26,
     "Yeşim 45.",
-    0.0
+    0.0,
+    3.44
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.22,
+    1.16,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    3.78,
+    3.73,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -638,19 +657,20 @@
   "closed_at_s": 11.2,
   "finals": [
    [
-    4.11,
+    4.1,
     "Yaşım 40. 5.",
-    0.0
+    0.0,
+    3.36
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.16,
+    1.13,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    3.62,
+    3.6,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -663,25 +683,26 @@
   "closed_at_s": 14.2,
   "finals": [
    [
-    7.05,
+    7.03,
     "Fiyatlar biraz yüksek ama hizmetten genel olarak memnunum.",
-    0.0
+    0.0,
+    6.16
    ]
   ],
   "interims": [
    [
-    6.3,
+    6.25,
     "Fiyatlar biraz yüksek ama hizmetten genel olarak memnunum.",
     0.0
    ]
   ],
   "events": [
    [
-    1.24,
+    1.16,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    6.51,
+    6.53,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -694,19 +715,20 @@
   "closed_at_s": 13.6,
   "finals": [
    [
-    6.42,
+    6.38,
     "Fiyatlar biraz yüksek ama hizmetten genel olarak memnunum.",
-    0.0
+    0.0,
+    5.48
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.24,
+    1.25,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    5.85,
+    5.87,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -719,25 +741,26 @@
   "closed_at_s": 15.0,
   "finals": [
    [
-    7.75,
+    7.79,
     "Fiyatlar biraz yüksek ama hizmetten genel olarak memnunum.",
-    0.0
+    0.0,
+    6.92
    ]
   ],
   "interims": [
    [
-    6.18,
+    6.26,
     "Fiyatlar biraz yüksek ama hizmetten genel olarak",
     0.0
    ]
   ],
   "events": [
    [
-    1.21,
+    1.26,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    7.25,
+    7.29,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -750,14 +773,15 @@
   "closed_at_s": 14.3,
   "finals": [
    [
-    7.09,
+    7.01,
     "Fiyatlar biraz yüksek ama hizmetten genel olarak memnunum.",
-    0.0
+    0.0,
+    6.28
    ]
   ],
   "interims": [
    [
-    6.29,
+    6.3,
     "Fiyatlar biraz yüksek ama hizmetten genel olarak memnunum.",
     0.0
    ]
@@ -768,7 +792,7 @@
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    6.55,
+    6.53,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -781,25 +805,26 @@
   "closed_at_s": 14.2,
   "finals": [
    [
-    6.89,
+    6.86,
     "Hekim gücü iyi ama müşteri hizmetlerine ulaşmak çok zor.",
-    0.0
+    0.0,
+    6.08
    ]
   ],
   "interims": [
    [
-    6.31,
+    6.22,
     "Hekim gücü iyi ama müşteri hizmetlerine ulaşmak çok zor.",
     0.0
    ]
   ],
   "events": [
    [
-    1.23,
+    1.22,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    6.38,
+    6.33,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -812,19 +837,20 @@
   "closed_at_s": 13.6,
   "finals": [
    [
-    6.49,
+    6.43,
     "Çekim gücü iyi ama müşteri hizmetlerine ulaşmak çok zor.",
-    0.0
+    0.0,
+    5.56
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.25,
+    0.98,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    5.96,
+    5.92,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -837,25 +863,26 @@
   "closed_at_s": 15.0,
   "finals": [
    [
-    7.76,
+    7.77,
     "Çekim gücü iyi ama müşteri hizmetlerine ulaşmak çok zor.",
-    0.0
+    0.0,
+    6.84
    ]
   ],
   "interims": [
    [
-    6.31,
+    6.29,
     "Çekim gücü iyi ama müşteri hizmetlerine ulaşmak",
     0.0
    ]
   ],
   "events": [
    [
-    1.19,
+    1.27,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    7.26,
+    7.24,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -868,32 +895,34 @@
   "closed_at_s": 14.4,
   "finals": [
    [
-    5.06,
+    5.0,
     "Çekim gücü iyi ama müşteri hizmetlerine",
-    0.0
+    0.0,
+    4.28
    ],
    [
-    7.09,
+    7.04,
     "Ulaşmak çok zor.",
-    0.0
+    0.0,
+    6.32
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.21,
+    1.2,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.54,
+    4.57,
     "SPEECH_ACTIVITY_END"
    ],
    [
-    5.06,
+    5.0,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    6.59,
+    6.58,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -906,32 +935,34 @@
   "closed_at_s": 14.8,
   "finals": [
    [
-    3.32,
+    3.49,
     "Uygulamayı kullanıyorum.",
-    0.0
+    0.0,
+    2.6
    ],
    [
-    7.42,
+    7.41,
     "son güncellemeden sonra sık sık donuyor.",
-    0.0
+    0.0,
+    6.68
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.15,
+    1.19,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    2.79,
+    2.83,
     "SPEECH_ACTIVITY_END"
    ],
    [
-    3.32,
+    3.49,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    6.98,
+    6.96,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -944,25 +975,26 @@
   "closed_at_s": 14.2,
   "finals": [
    [
-    6.98,
+    7.85,
     "Uygulamayı kullanıyorum ama son güncellemeden sonra sık sık donuyor.",
-    0.0
+    0.0,
+    6.12
    ]
   ],
   "interims": [
    [
-    6.23,
+    6.16,
     "Uygulamayı kullanıyorum ama son güncellemeden sonra sık sık donuyor.",
     0.0
    ]
   ],
   "events": [
    [
-    1.22,
+    1.15,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    6.4,
+    6.38,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -975,25 +1007,28 @@
   "closed_at_s": 15.6,
   "finals": [
    [
-    3.64,
+    3.65,
     "Uygulamayı kullanıyorum.",
-    0.0
+    0.0,
+    2.96
    ],
    [
-    6.43,
+    6.51,
     "son güncellemeden sonra",
-    0.0
+    0.0,
+    5.68
    ],
    [
-    8.14,
+    8.27,
     "sık dönüyor.",
-    0.0
+    0.0,
+    7.48
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.19,
+    1.23,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
@@ -1001,19 +1036,19 @@
     "SPEECH_ACTIVITY_END"
    ],
    [
-    3.64,
+    3.65,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    5.98,
+    5.97,
     "SPEECH_ACTIVITY_END"
    ],
    [
-    6.44,
+    6.51,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    7.74,
+    7.76,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1026,25 +1061,26 @@
   "closed_at_s": 15.0,
   "finals": [
    [
-    7.76,
+    8.02,
     "Uygulamayı kullanıyorum ama son güncellemeden sonra sık sık donuyor.",
-    0.0
+    0.0,
+    6.92
    ]
   ],
   "interims": [
    [
-    6.11,
+    6.13,
     "Uygulamayı kullanıyorum ama son güncellemeden sonra sık",
     0.0
    ]
   ],
   "events": [
    [
-    0.95,
+    1.18,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    7.16,
+    7.18,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1057,19 +1093,20 @@
   "closed_at_s": 14.0,
   "finals": [
    [
-    6.72,
+    6.81,
     "İnternet hızı yeterli yalnız akşamları biraz yavaşlıyor.",
-    0.0
+    0.0,
+    5.92
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.22,
+    1.23,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    6.2,
+    6.21,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1082,19 +1119,20 @@
   "closed_at_s": 13.5,
   "finals": [
    [
-    6.29,
+    6.27,
     "İnternet hızı yeterli, yalnız akşamları biraz yavaşlıyor.",
-    0.0
+    0.0,
+    5.44
    ]
   ],
   "interims": [],
   "events": [
    [
-    0.99,
+    0.95,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    5.76,
+    5.72,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1107,28 +1145,30 @@
   "closed_at_s": 14.8,
   "finals": [
    [
-    3.69,
+    3.61,
     "İnternet hızı yeterli.",
-    0.0
+    0.0,
+    2.88
    ],
    [
-    7.47,
+    7.41,
     "Yalnız akşamları biraz yavaşlıyor.",
-    0.0
+    0.0,
+    6.68
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.0,
+    1.12,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    3.18,
+    3.13,
     "SPEECH_ACTIVITY_END"
    ],
    [
-    3.75,
+    3.73,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
@@ -1145,25 +1185,26 @@
   "closed_at_s": 14.3,
   "finals": [
    [
-    7.1,
+    7.07,
     "İnternet hızı yeterli yalnız akşamları biraz yavaşlıyor.",
-    0.0
+    0.0,
+    6.24
    ]
   ],
   "interims": [
    [
-    6.22,
+    6.13,
     "İnternet hızı yeterli yalnız akşamları biraz yavaşlıyor.",
     0.0
    ]
   ],
   "events": [
    [
-    1.2,
+    1.27,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    6.56,
+    6.51,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1176,25 +1217,26 @@
   "closed_at_s": 14.4,
   "finals": [
    [
-    7.19,
+    7.27,
     "Daha önce başka bir şirketteydim. Fiyat yüzünden buraya geçtim.",
-    0.0
+    0.0,
+    6.28
    ]
   ],
   "interims": [
    [
-    6.12,
+    6.18,
     "Daha önce başka bir şirketteydim. Fiyat yüzünden buraya geçtim.",
     0.0
    ]
   ],
   "events": [
    [
-    1.2,
+    1.24,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    6.63,
+    6.68,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1207,19 +1249,20 @@
   "closed_at_s": 13.8,
   "finals": [
    [
-    6.5,
+    6.94,
     "Daha önce başka bir şirketteydim. Fiyat yüzünden buraya geçtim.",
-    0.0
+    0.0,
+    5.72
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.15,
+    1.2,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    5.95,
+    5.97,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1232,14 +1275,16 @@
   "closed_at_s": 15.2,
   "finals": [
    [
-    4.46,
+    4.41,
     "Daha önce başka bir şirketteydim.",
-    0.0
+    0.0,
+    3.64
    ],
    [
-    7.91,
+    7.9,
     "fiyat yüzünden buraya geçtim.",
-    0.0
+    0.0,
+    7.08
    ]
   ],
   "interims": [],
@@ -1249,15 +1294,15 @@
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    3.97,
+    3.94,
     "SPEECH_ACTIVITY_END"
    ],
    [
-    4.46,
+    4.41,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    7.43,
+    7.45,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1270,9 +1315,10 @@
   "closed_at_s": 14.6,
   "finals": [
    [
-    7.28,
+    7.38,
     "Daha önce başka bir şirketteydim. Fiyat yüzünden buraya geçtim.",
-    0.0
+    0.0,
+    6.48
    ]
   ],
   "interims": [
@@ -1284,11 +1330,11 @@
   ],
   "events": [
    [
-    1.19,
+    1.2,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    6.77,
+    6.79,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1303,17 +1349,18 @@
    [
     6.2,
     "Tavsiye ederim ama faturalar daha anlaşılır olmalı.",
-    0.0
+    0.0,
+    5.32
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.22,
+    1.33,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    5.61,
+    5.62,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1326,9 +1373,10 @@
   "closed_at_s": 13.0,
   "finals": [
    [
-    5.75,
+    5.69,
     "Tavsiye ederim ama faturalar daha anlaşılır olmalı.",
-    0.0
+    0.0,
+    4.96
    ]
   ],
   "interims": [],
@@ -1338,7 +1386,7 @@
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    5.17,
+    5.2,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1351,20 +1399,22 @@
   "closed_at_s": 14.2,
   "finals": [
    [
-    4.67,
+    4.66,
     "Tavsiye ederim ama faturalar.",
-    0.0
+    0.0,
+    3.96
    ],
    [
-    6.97,
+    6.98,
     "daha anlaşılır olmalı.",
-    0.0
+    0.0,
+    6.2
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.01,
+    1.23,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
@@ -1372,11 +1422,11 @@
     "SPEECH_ACTIVITY_END"
    ],
    [
-    5.03,
+    5.01,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    6.56,
+    6.54,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1391,17 +1441,18 @@
    [
     6.52,
     "Tavsiye ederim ama faturalar daha anlaşılır olmalı.",
-    0.0
+    0.0,
+    5.76
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.18,
+    1.01,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    5.99,
+    6.01,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1414,21 +1465,22 @@
   "closed_at_s": 15.1,
   "finals": [
    [
-    7.4,
+    7.38,
     "Paketi değiştirmek istiyorum. Daha fazla internet, daha az dakika olsun.",
-    0.0
+    0.0,
+    6.6
    ]
   ],
   "interims": [
    [
-    6.36,
+    6.26,
     "Paketi değiştirmek istiyorum. Daha fazla internet, daha az dakika",
     0.0
    ]
   ],
   "events": [
    [
-    1.27,
+    1.23,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
@@ -1445,21 +1497,22 @@
   "closed_at_s": 14.6,
   "finals": [
    [
-    6.98,
+    6.92,
     "Paketi değiştirmek istiyorum. Daha fazla internet, daha az dakika olsun.",
-    0.0
+    0.0,
+    6.16
    ]
   ],
   "interims": [
    [
-    6.27,
+    6.28,
     "Paketi değiştirmek istiyorum. Daha fazla internet, daha az dakika olsun.",
     0.0
    ]
   ],
   "events": [
    [
-    1.31,
+    1.25,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
@@ -1476,32 +1529,34 @@
   "closed_at_s": 15.9,
   "finals": [
    [
-    4.77,
+    4.85,
     "Paketi değiştirmek istiyorum. Daha fazla",
-    0.0
+    0.0,
+    4.04
    ],
    [
-    7.98,
+    8.12,
     "Daha az dakika olsun.",
-    0.0
+    0.0,
+    7.4
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.19,
+    1.25,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.31,
+    4.34,
     "SPEECH_ACTIVITY_END"
    ],
    [
-    4.77,
+    4.85,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    7.59,
+    7.63,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1514,25 +1569,26 @@
   "closed_at_s": 15.4,
   "finals": [
    [
-    7.78,
+    7.9,
     "Paketi değiştirmek istiyorum. Daha fazla internet, daha az dakika olsun.",
-    0.0
+    0.0,
+    7.0
    ]
   ],
   "interims": [
    [
-    6.3,
+    6.53,
     "Paketi değiştirmek istiyorum. Daha fazla internet, daha az dakika",
     0.0
    ]
   ],
   "events": [
    [
-    1.19,
+    1.24,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    7.2,
+    7.24,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1545,9 +1601,10 @@
   "closed_at_s": 14.0,
   "finals": [
    [
-    6.81,
+    6.88,
     "Mağazadaki çalışan çok ilgiliydi. Sorunumu hemen çözdü.",
-    0.0
+    0.0,
+    5.92
    ]
   ],
   "interims": [
@@ -1559,11 +1616,11 @@
   ],
   "events": [
    [
-    1.21,
+    1.2,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    6.3,
+    6.31,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1576,19 +1633,20 @@
   "closed_at_s": 13.5,
   "finals": [
    [
-    6.31,
+    6.34,
     "Mağazadaki çalışan çok ilgiliydi, sorunumu hemen çözdü.",
-    0.0
+    0.0,
+    5.52
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.17,
+    1.15,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    5.79,
+    5.75,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1601,32 +1659,34 @@
   "closed_at_s": 14.8,
   "finals": [
    [
-    3.46,
+    3.43,
     "mağazadaki çalışan",
-    0.0
+    0.0,
+    2.72
    ],
    [
-    7.71,
+    7.65,
     "Çok ilgiliydi. Sorunumu hemen çözdü.",
-    0.0
+    0.0,
+    6.8
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.2,
+    1.18,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    3.0,
+    2.96,
     "SPEECH_ACTIVITY_END"
    ],
    [
-    3.46,
+    3.43,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    7.17,
+    7.19,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1639,20 +1699,22 @@
   "closed_at_s": 14.3,
   "finals": [
    [
-    4.62,
+    4.6,
     "Mağazadaki çalışan çok ilgiliydi.",
-    0.0
+    0.0,
+    3.88
    ],
    [
-    7.02,
+    7.1,
     "Sorunumu hemen çözdü.",
-    0.0
+    0.0,
+    6.32
    ]
   ],
   "interims": [],
   "events": [
    [
-    0.98,
+    1.41,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
@@ -1660,11 +1722,11 @@
     "SPEECH_ACTIVITY_END"
    ],
    [
-    4.62,
+    4.6,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    6.58,
+    6.59,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1677,15 +1739,16 @@
   "closed_at_s": 12.3,
   "finals": [
    [
-    5.02,
+    4.99,
     "Kadıköy'de Moda Caddesi'nde oturuyorum.",
-    0.0
+    0.0,
+    4.24
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.0,
+    1.2,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
@@ -1702,19 +1765,20 @@
   "closed_at_s": 12.0,
   "finals": [
    [
-    4.68,
+    4.69,
     "Kadıköy'de Moda Caddesi'nde oturuyorum.",
-    0.0
+    0.0,
+    3.88
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.22,
+    1.25,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.16,
+    4.17,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1727,32 +1791,34 @@
   "closed_at_s": 12.7,
   "finals": [
    [
-    2.89,
+    2.87,
     "Kadıköy'de",
-    0.0
+    0.0,
+    2.2
    ],
    [
-    5.48,
+    5.79,
     "Caddesi'nde oturuyorum.",
-    0.0
+    0.0,
+    4.64
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.21,
+    1.0,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    2.44,
+    2.43,
     "SPEECH_ACTIVITY_END"
    ],
    [
-    2.89,
+    2.87,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.97,
+    4.95,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1765,32 +1831,34 @@
   "closed_at_s": 12.4,
   "finals": [
    [
-    2.78,
+    2.85,
     "Kadıköy'de",
-    0.0
+    0.0,
+    2.08
    ],
    [
-    5.04,
+    5.13,
     "Caddesi'nde oturuyorum.",
-    0.0
+    0.0,
+    4.28
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.19,
+    1.0,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    2.38,
+    2.37,
     "SPEECH_ACTIVITY_END"
    ],
    [
-    2.78,
+    2.85,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.55,
+    4.6,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1803,19 +1871,20 @@
   "closed_at_s": 10.9,
   "finals": [
    [
-    3.79,
+    3.91,
     "Adım Ayşe Yılmaz.",
-    0.0
+    0.0,
+    3.04
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.15,
+    1.26,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    3.35,
+    3.37,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1828,15 +1897,16 @@
   "closed_at_s": 10.9,
   "finals": [
    [
-    3.74,
+    3.84,
     "Adım Ayşe Yılmaz.",
-    0.0
+    0.0,
+    3.0
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.17,
+    1.16,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
@@ -1853,19 +1923,20 @@
   "closed_at_s": 11.3,
   "finals": [
    [
-    4.15,
+    4.52,
     "Adım Ayşe Yılmaz.",
-    0.0
+    0.0,
+    3.4
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.18,
+    1.0,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    3.71,
+    3.75,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1878,19 +1949,20 @@
   "closed_at_s": 11.3,
   "finals": [
    [
-    4.07,
+    4.03,
     "Adım Ayşe Yılmaz.",
-    0.0
+    0.0,
+    3.32
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.0,
+    0.99,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    3.6,
+    3.59,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1903,19 +1975,20 @@
   "closed_at_s": 12.3,
   "finals": [
    [
-    4.9,
+    4.93,
     "Ankara, Çankaya ilçesinde yaşıyorum.",
-    0.0
+    0.0,
+    4.16
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.22,
+    1.18,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.41,
+    4.43,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1928,19 +2001,20 @@
   "closed_at_s": 11.9,
   "finals": [
    [
-    4.64,
+    4.66,
     "Ankara, Çankaya ilçesinde yaşıyorum.",
-    0.0
+    0.0,
+    3.88
    ]
   ],
   "interims": [],
   "events": [
    [
-    0.96,
+    0.99,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.15,
+    4.17,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1953,9 +2027,10 @@
   "closed_at_s": 12.7,
   "finals": [
    [
-    5.35,
+    5.32,
     "Ankara, Çankaya ilçesinde yaşıyorum.",
-    0.0
+    0.0,
+    4.56
    ]
   ],
   "interims": [],
@@ -1965,7 +2040,7 @@
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.81,
+    4.8,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -1978,19 +2053,20 @@
   "closed_at_s": 12.3,
   "finals": [
    [
-    4.89,
+    4.93,
     "Ankara, Çankaya ilçesinde yaşıyorum.",
-    0.0
+    0.0,
+    4.2
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.19,
+    1.2,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.41,
+    4.42,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2003,19 +2079,20 @@
   "closed_at_s": 12.5,
   "finals": [
    [
-    5.24,
+    5.29,
     "İzmir'den Karşıyaka şubesinden aldım.",
-    0.0
+    0.0,
+    4.44
    ]
   ],
   "interims": [],
   "events": [
    [
-    0.96,
+    0.99,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.72,
+    4.75,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2028,19 +2105,20 @@
   "closed_at_s": 12.2,
   "finals": [
    [
-    5.06,
+    5.05,
     "İzmir'den Karşıyaka şubesinden aldım.",
-    0.0
+    0.0,
+    4.2
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.18,
+    1.21,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.57,
+    4.55,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2053,20 +2131,22 @@
   "closed_at_s": 12.9,
   "finals": [
    [
-    2.8,
+    2.76,
     "İzmir'den",
-    0.0
+    0.0,
+    2.12
    ],
    [
-    5.49,
+    5.79,
     "Karşıyaka şubesinden aldım.",
-    0.0
+    0.0,
+    4.76
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.19,
+    1.0,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
@@ -2074,11 +2154,11 @@
     "SPEECH_ACTIVITY_END"
    ],
    [
-    2.81,
+    2.77,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.97,
+    4.98,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2091,19 +2171,20 @@
   "closed_at_s": 12.6,
   "finals": [
    [
-    5.59,
+    5.57,
     "İzmir'den Karşıyaka şubesinden aldım.",
-    0.0
+    0.0,
+    4.64
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.19,
+    1.14,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    5.04,
+    5.01,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2116,19 +2197,20 @@
   "closed_at_s": 11.6,
   "finals": [
    [
-    4.05,
+    4.12,
     "Soyadım Öztürk, Ö ile.",
-    0.0
+    0.0,
+    3.36
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.15,
+    1.26,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    3.61,
+    3.62,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2141,19 +2223,20 @@
   "closed_at_s": 11.4,
   "finals": [
    [
-    4.25,
+    4.22,
     "Soyadım Öztürk Ö ile.",
-    0.0
+    0.0,
+    3.36
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.02,
+    1.0,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    3.77,
+    3.74,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2166,19 +2249,20 @@
   "closed_at_s": 12.0,
   "finals": [
    [
-    3.32,
+    3.35,
     "Soyadım Öztürk.",
-    0.0
+    0.0,
+    2.64
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.21,
+    1.18,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    2.93,
+    2.91,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2191,15 +2275,16 @@
   "closed_at_s": 11.8,
   "finals": [
    [
-    4.38,
+    4.52,
     "Soyadım Öztürk, Ö ile.",
-    0.0
+    0.0,
+    3.68
    ]
   ],
   "interims": [],
   "events": [
    [
-    0.98,
+    1.23,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
@@ -2216,19 +2301,20 @@
   "closed_at_s": 11.8,
   "finals": [
    [
-    4.55,
+    4.67,
     "Bursa'da Nilüfer'de çalışıyorum.",
-    0.0
+    0.0,
+    3.8
    ]
   ],
   "interims": [],
   "events": [
    [
-    0.97,
+    1.19,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.1,
+    4.14,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2241,19 +2327,20 @@
   "closed_at_s": 11.5,
   "finals": [
    [
-    4.33,
+    4.42,
     "Bursa'da Nilüfer'de çalışıyorum.",
-    0.0
+    0.0,
+    3.52
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.16,
+    0.97,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    3.86,
+    3.89,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2266,19 +2353,20 @@
   "closed_at_s": 12.2,
   "finals": [
    [
-    5.02,
+    4.98,
     "Bursa'da Nilüfer'de çalışıyorum.",
-    0.0
+    0.0,
+    4.2
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.21,
+    1.17,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.54,
+    4.51,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2291,19 +2379,20 @@
   "closed_at_s": 11.9,
   "finals": [
    [
-    5.26,
+    4.79,
     "Bursa'da Nilüfer'de çalışıyorum.",
-    0.0
+    0.0,
+    3.96
    ]
   ],
   "interims": [],
   "events": [
    [
-    0.99,
+    0.98,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.31,
+    4.3,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2316,19 +2405,20 @@
   "closed_at_s": 12.6,
   "finals": [
    [
-    5.2,
+    5.26,
     "Evet ama sadece hafta sonları kullanıyorum.",
-    0.0
+    0.0,
+    4.52
    ]
   ],
   "interims": [],
   "events": [
    [
-    0.96,
+    1.18,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.76,
+    4.77,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2341,9 +2431,10 @@
   "closed_at_s": 12.4,
   "finals": [
    [
-    5.25,
+    5.19,
     "Evet ama sadece hafta sonları kullanıyorum.",
-    0.0
+    0.0,
+    4.4
    ]
   ],
   "interims": [],
@@ -2353,7 +2444,7 @@
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.76,
+    4.72,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2366,19 +2457,20 @@
   "closed_at_s": 13.0,
   "finals": [
    [
-    5.69,
+    5.75,
     "Evet ama sadece hafta sonları kullanıyorum.",
-    0.0
+    0.0,
+    4.96
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.17,
+    0.99,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    5.2,
+    5.21,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2391,9 +2483,10 @@
   "closed_at_s": 12.8,
   "finals": [
    [
-    5.57,
+    5.52,
     "Evet ama sadece hafta sonları kullanıyorum.",
-    0.0
+    0.0,
+    4.68
    ]
   ],
   "interims": [],
@@ -2418,17 +2511,18 @@
    [
     5.14,
     "Hayır, geçen ay aboneliğimi iptal ettim.",
-    0.0
+    0.0,
+    4.32
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.27,
+    1.0,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.63,
+    4.58,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2441,15 +2535,16 @@
   "closed_at_s": 12.2,
   "finals": [
    [
-    4.95,
+    4.98,
     "Hayır, geçen ay aboneliğimi iptal ettim.",
-    0.0
+    0.0,
+    4.16
    ]
   ],
   "interims": [],
   "events": [
    [
-    0.97,
+    1.21,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
@@ -2466,19 +2561,20 @@
   "closed_at_s": 12.8,
   "finals": [
    [
-    5.53,
+    5.52,
     "Hayır, geçen ay aboneliğimi iptal ettim.",
-    0.0
+    0.0,
+    4.68
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.01,
+    1.23,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.97,
+    4.98,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2491,19 +2587,20 @@
   "closed_at_s": 12.6,
   "finals": [
    [
-    5.03,
+    5.09,
     "Hayır, geçen ay aboneliğimi iptal ettim.",
-    0.0
+    0.0,
+    4.24
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.22,
+    1.0,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.56,
+    4.52,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2516,19 +2613,20 @@
   "closed_at_s": 12.2,
   "finals": [
    [
-    4.81,
+    4.86,
     "Evet, eşim de aynı hattı kullanıyor.",
-    0.0
+    0.0,
+    4.08
    ]
   ],
   "interims": [],
   "events": [
    [
-    0.99,
+    1.0,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.36,
+    4.37,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2541,9 +2639,10 @@
   "closed_at_s": 11.9,
   "finals": [
    [
-    4.74,
+    4.69,
     "Evet, eşim de aynı hattı kullanıyor.",
-    0.0
+    0.0,
+    3.92
    ]
   ],
   "interims": [],
@@ -2566,19 +2665,20 @@
   "closed_at_s": 12.6,
   "finals": [
    [
-    5.29,
+    5.18,
     "Evet, eşim de aynı hattı kullanıyor.",
-    0.0
+    0.0,
+    4.48
    ]
   ],
   "interims": [],
   "events": [
    [
-    0.99,
+    1.15,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.79,
+    4.76,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2591,19 +2691,20 @@
   "closed_at_s": 12.3,
   "finals": [
    [
-    5.05,
+    5.01,
     "Evet, eşim de aynı hattı kullanıyor.",
-    0.0
+    0.0,
+    4.28
    ]
   ],
   "interims": [],
   "events": [
    [
-    0.98,
+    1.16,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.58,
+    4.53,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2616,19 +2717,20 @@
   "closed_at_s": 12.4,
   "finals": [
    [
-    5.03,
+    5.0,
     "Tamam ama önce fiyatı öğrenmek istiyorum.",
-    0.0
+    0.0,
+    4.32
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.23,
+    1.15,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.57,
+    4.55,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2641,15 +2743,16 @@
   "closed_at_s": 12.2,
   "finals": [
    [
-    4.95,
+    4.94,
     "Tamam ama önce fiyatı öğrenmek istiyorum.",
-    0.0
+    0.0,
+    4.12
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.01,
+    1.19,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
@@ -2666,19 +2769,20 @@
   "closed_at_s": 12.8,
   "finals": [
    [
-    5.49,
+    5.45,
     "Tamam ama önce fiyatı öğrenmek istiyorum.",
-    0.0
+    0.0,
+    4.68
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.03,
+    1.19,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.98,
+    4.95,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2691,19 +2795,20 @@
   "closed_at_s": 12.6,
   "finals": [
    [
-    5.47,
+    5.46,
     "Tamam ama önce fiyatı öğrenmek istiyorum.",
-    0.0
+    0.0,
+    4.6
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.05,
+    1.18,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.94,
+    4.93,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2716,15 +2821,16 @@
   "closed_at_s": 12.2,
   "finals": [
    [
-    5.2,
+    5.06,
     "Hayır, ben o kampanyayı hiç duymadım.",
-    0.0
+    0.0,
+    4.2
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.02,
+    1.17,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
@@ -2741,19 +2847,20 @@
   "closed_at_s": 12.0,
   "finals": [
    [
-    4.78,
+    4.75,
     "Hayır, ben o kampanyayı hiç duymadım.",
-    0.0
+    0.0,
+    3.92
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.2,
+    1.22,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.3,
+    4.28,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2766,9 +2873,10 @@
   "closed_at_s": 12.6,
   "finals": [
    [
-    5.28,
+    5.26,
     "Hayır, ben o kampanyayı hiç duymadım.",
-    0.0
+    0.0,
+    4.56
    ]
   ],
   "interims": [],
@@ -2791,19 +2899,20 @@
   "closed_at_s": 12.4,
   "finals": [
    [
-    5.09,
+    5.13,
     "Hayır, ben o kampanyayı hiç duymadım.",
-    0.0
+    0.0,
+    4.28
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.17,
+    1.01,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.64,
+    4.68,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2816,19 +2925,20 @@
   "closed_at_s": 13.2,
   "finals": [
    [
-    5.74,
+    5.76,
     "Evet, onaylıyorum ama faturayı e-postayla gönderin.",
-    0.0
+    0.0,
+    5.0
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.2,
+    1.16,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    5.25,
+    5.19,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2841,19 +2951,20 @@
   "closed_at_s": 12.8,
   "finals": [
    [
-    5.55,
+    5.51,
     "Evet, onaylıyorum ama faturayı e-postayla gönderin.",
-    0.0
+    0.0,
+    4.72
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.21,
+    1.2,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    5.0,
+    4.96,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2866,19 +2977,20 @@
   "closed_at_s": 13.5,
   "finals": [
    [
-    6.16,
+    6.28,
     "Evet, onaylıyorum ama faturayı e-postayla gönderin.",
-    0.0
+    0.0,
+    5.4
    ]
   ],
   "interims": [],
   "events": [
    [
-    0.99,
+    1.1,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    5.62,
+    5.59,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2891,19 +3003,20 @@
   "closed_at_s": 13.2,
   "finals": [
    [
-    5.85,
+    5.97,
     "Evet, onaylıyorum ama faturayı e-postayla gönderin.",
-    0.0
+    0.0,
+    5.08
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.18,
+    1.2,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    5.33,
+    5.38,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2916,9 +3029,10 @@
   "closed_at_s": 12.6,
   "finals": [
    [
-    5.25,
+    5.34,
     "Olabilir. Yalnız akşam saatlerinde arayın.",
-    0.0
+    0.0,
+    4.44
    ]
   ],
   "interims": [],
@@ -2941,19 +3055,20 @@
   "closed_at_s": 12.3,
   "finals": [
    [
-    4.95,
+    4.94,
     "Olabilir. Yalnız akşam saatlerinde arayın.",
-    0.0
+    0.0,
+    4.16
    ]
   ],
   "interims": [],
   "events": [
    [
-    0.93,
+    1.16,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.38,
+    4.42,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2966,19 +3081,20 @@
   "closed_at_s": 13.0,
   "finals": [
    [
-    5.59,
+    5.54,
     "Olabilir. Yalnız akşam saatlerinde arayın.",
-    0.0
+    0.0,
+    4.8
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.22,
+    1.17,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    5.05,
+    5.04,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -2991,19 +3107,20 @@
   "closed_at_s": 12.6,
   "finals": [
    [
-    5.28,
+    5.73,
     "Olabilir. Yalnız akşam saatlerinde arayın.",
-    0.0
+    0.0,
+    4.56
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.2,
+    1.01,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.81,
+    4.84,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -3016,19 +3133,20 @@
   "closed_at_s": 12.5,
   "finals": [
    [
-    5.15,
+    5.08,
     "Hayır, şu an konuşmak için uygun değilim.",
-    0.0
+    0.0,
+    4.32
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.22,
+    1.01,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.59,
+    4.58,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -3041,19 +3159,20 @@
   "closed_at_s": 12.1,
   "finals": [
    [
-    4.84,
+    4.85,
     "Hayır, şu an konuşmak için uygun değilim.",
-    0.0
+    0.0,
+    4.08
    ]
   ],
   "interims": [],
   "events": [
    [
-    0.99,
+    1.22,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.35,
+    4.38,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -3066,19 +3185,20 @@
   "closed_at_s": 12.8,
   "finals": [
    [
-    5.55,
+    5.52,
     "Hayır, şu an konuşmak için uygun değilim.",
-    0.0
+    0.0,
+    4.76
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.23,
+    1.24,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    5.0,
+    5.04,
     "SPEECH_ACTIVITY_END"
    ]
   ]
@@ -3091,19 +3211,20 @@
   "closed_at_s": 12.5,
   "finals": [
    [
-    5.3,
+    5.34,
     "Hayır, şu an konuşmak için uygun değilim.",
-    0.0
+    0.0,
+    4.52
    ]
   ],
   "interims": [],
   "events": [
    [
-    1.01,
+    0.99,
     "SPEECH_ACTIVITY_BEGIN"
    ],
    [
-    4.79,
+    4.77,
     "SPEECH_ACTIVITY_END"
    ]
   ]

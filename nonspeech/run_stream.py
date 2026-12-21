@@ -108,7 +108,8 @@ def streamer(spec, tail_s=TAIL_S, tail_kind="zero", sensitivity=None, end_timeou
                     continue
                 text = r.alternatives[0].transcript.strip()
                 if r.is_final:
-                    finals.append([t, text, round(r.alternatives[0].confidence, 3)])
+                    finals.append([t, text, round(r.alternatives[0].confidence, 3),
+                                   round(r.result_end_offset.total_seconds(), 3)])
                 elif text:
                     interims.append([t, text, round(r.stability, 3)])
         closed_at = len(chunks) * CHUNK_S

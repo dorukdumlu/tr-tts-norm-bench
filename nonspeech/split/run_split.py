@@ -10,7 +10,8 @@ being opened waits in its queue and goes out as soon as the stream is up, as STT
 the clip, TAIL_S seconds of quiet line go to the last stream, then it is closed.
 
 Writes {id: text of all finals, in stream order} and, in <out>.detail.json, per clip: the stops used, and per stream
-its audio span, when it was closed, and its finals [t, text, confidence] with t in seconds from the first chunk.
+its audio span, when it was closed, its finals [t, text, confidence] and interims [t, text], with t in seconds
+from the first chunk.
 Already done ids are skipped. Needs application default credentials. Nothing secret is printed.
 """
 import argparse
@@ -67,7 +68,7 @@ def make_runner(spec):
         def open_stream(start_sample):
             q = queue.Queue()
             rec = {"audio_from_s": round(start_sample / SR, 3), "opened_at": round(time.monotonic() - t0, 3),
-                   "finals": [], "first_response_at": None}
+                   "finals": [], "interims": [], "first_response_at": None}
 
             def requests():
                 yield cs.StreamingRecognizeRequest(recognizer=recognizer, streaming_config=cfg)
@@ -87,6 +88,8 @@ def make_runner(spec):
                             if r.is_final and r.alternatives:
                                 rec["finals"].append([t, r.alternatives[0].transcript.strip(),
                                                       round(r.alternatives[0].confidence, 3)])
+                            elif r.alternatives and r.alternatives[0].transcript.strip():
+                                rec["interims"].append([t, r.alternatives[0].transcript.strip()])
                 except Exception as e:  # recorded, the clip is re-run if any stream failed
                     rec["error"] = type(e).__name__ + ": " + str(e)[:200]
                 rec["done_at"] = round(time.monotonic() - t0, 3)

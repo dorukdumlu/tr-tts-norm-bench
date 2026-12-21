@@ -11,30 +11,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      7.43,
+      3.406,
       "Evet.",
       0.0
      ]
     ],
-    "first_response_at": 7.43,
-    "closed_at": 1.914,
+    "interims": [],
+    "first_response_at": 3.406,
+    "closed_at": 1.9,
     "audio_to_s": 2.0,
-    "done_at": 7.44
+    "done_at": 3.406
    },
    {
     "audio_from_s": 2.0,
-    "opened_at": 1.914,
+    "opened_at": 1.9,
     "finals": [
      [
-      7.437,
+      4.712,
       "",
       0.0
      ]
     ],
-    "first_response_at": 7.437,
-    "closed_at": 3.903,
+    "interims": [],
+    "first_response_at": 4.712,
+    "closed_at": 3.901,
     "audio_to_s": 3.976,
-    "done_at": 7.445
+    "done_at": 4.712
    }
   ],
   "error": null
@@ -49,15 +51,16 @@
     "opened_at": 0.0,
     "finals": [
      [
-      6.572,
+      3.808,
       "Evet.",
       0.0
      ]
     ],
-    "first_response_at": 6.572,
-    "closed_at": 3.009,
+    "interims": [],
+    "first_response_at": 3.808,
+    "closed_at": 3.001,
     "audio_to_s": 3.014,
-    "done_at": 6.578
+    "done_at": 3.809
    }
   ],
   "error": null
@@ -74,30 +77,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      6.029,
+      3.286,
       "Hı.",
       0.0
      ]
     ],
-    "first_response_at": 6.029,
-    "closed_at": 1.712,
+    "interims": [],
+    "first_response_at": 3.286,
+    "closed_at": 1.701,
     "audio_to_s": 1.74,
-    "done_at": 6.068
+    "done_at": 3.298
    },
    {
     "audio_from_s": 1.74,
-    "opened_at": 1.712,
+    "opened_at": 1.701,
     "finals": [
      [
-      7.918,
+      4.572,
       "",
       0.0
      ]
     ],
-    "first_response_at": 7.918,
-    "closed_at": 3.802,
+    "interims": [],
+    "first_response_at": 4.572,
+    "closed_at": 3.801,
     "audio_to_s": 3.846,
-    "done_at": 7.926
+    "done_at": 4.572
    }
   ],
   "error": null
@@ -114,30 +119,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      2.672,
+      3.297,
       "Evet.",
       0.0
      ]
     ],
-    "first_response_at": 2.672,
-    "closed_at": 1.9,
+    "interims": [],
+    "first_response_at": 3.297,
+    "closed_at": 1.901,
     "audio_to_s": 1.96,
-    "done_at": 2.689
+    "done_at": 3.298
    },
    {
     "audio_from_s": 1.96,
     "opened_at": 1.901,
     "finals": [
      [
-      4.794,
+      4.85,
       "",
       0.0
      ]
     ],
-    "first_response_at": 4.794,
+    "interims": [],
+    "first_response_at": 4.85,
     "closed_at": 4.0,
     "audio_to_s": 4.054,
-    "done_at": 4.794
+    "done_at": 4.851
    }
   ],
   "error": null
@@ -154,30 +161,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      2.511,
+      3.189,
       "Evet, evet.",
       0.0
      ]
     ],
-    "first_response_at": 2.511,
+    "interims": [],
+    "first_response_at": 3.189,
     "closed_at": 1.9,
     "audio_to_s": 1.92,
-    "done_at": 2.512
+    "done_at": 3.196
    },
    {
     "audio_from_s": 1.92,
     "opened_at": 1.9,
     "finals": [
      [
-      4.214,
+      4.141,
       "",
       0.0
      ]
     ],
-    "first_response_at": 4.214,
+    "interims": [],
+    "first_response_at": 4.141,
     "closed_at": 3.4,
     "audio_to_s": 3.456,
-    "done_at": 4.223
+    "done_at": 4.148
    }
   ],
   "error": null
@@ -194,30 +203,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      2.339,
+      3.127,
       "Hı hı.",
       0.0
      ]
     ],
-    "first_response_at": 2.339,
+    "interims": [],
+    "first_response_at": 3.127,
     "closed_at": 1.6,
     "audio_to_s": 1.68,
-    "done_at": 2.34
+    "done_at": 3.15
    },
    {
     "audio_from_s": 1.68,
     "opened_at": 1.6,
     "finals": [
      [
-      4.261,
+      4.2,
       "",
       0.0
      ]
     ],
-    "first_response_at": 4.261,
+    "interims": [],
+    "first_response_at": 4.2,
     "closed_at": 3.5,
     "audio_to_s": 3.508,
-    "done_at": 4.262
+    "done_at": 4.2
    }
   ],
   "error": null
@@ -234,30 +245,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      2.296,
+      2.285,
       "Aha.",
       0.0
      ]
     ],
-    "first_response_at": 2.296,
-    "closed_at": 1.6,
+    "interims": [],
+    "first_response_at": 2.285,
+    "closed_at": 1.601,
     "audio_to_s": 1.68,
-    "done_at": 2.297
+    "done_at": 2.287
    },
    {
     "audio_from_s": 1.68,
-    "opened_at": 1.6,
+    "opened_at": 1.601,
     "finals": [
      [
-      4.311,
+      4.393,
       "",
       0.0
      ]
     ],
-    "first_response_at": 4.311,
-    "closed_at": 3.6,
+    "interims": [],
+    "first_response_at": 4.393,
+    "closed_at": 3.601,
     "audio_to_s": 3.638,
-    "done_at": 4.32
+    "done_at": 4.396
    }
   ],
   "error": null
@@ -274,30 +287,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      2.262,
+      2.298,
       "Hı hı.",
       0.0
      ]
     ],
-    "first_response_at": 2.262,
-    "closed_at": 1.631,
+    "interims": [],
+    "first_response_at": 2.298,
+    "closed_at": 1.6,
     "audio_to_s": 1.68,
-    "done_at": 2.269
+    "done_at": 2.298
    },
    {
     "audio_from_s": 1.68,
-    "opened_at": 1.631,
+    "opened_at": 1.6,
     "finals": [
      [
-      4.175,
+      4.329,
       "",
       0.0
      ]
     ],
-    "first_response_at": 4.175,
+    "interims": [],
+    "first_response_at": 4.329,
     "closed_at": 3.4,
     "audio_to_s": 3.404,
-    "done_at": 4.182
+    "done_at": 4.332
    }
   ],
   "error": null
@@ -312,15 +327,16 @@
     "opened_at": 0.0,
     "finals": [
      [
-      4.014,
+      4.051,
       "a",
       0.0
      ]
     ],
-    "first_response_at": 4.014,
-    "closed_at": 3.316,
+    "interims": [],
+    "first_response_at": 4.051,
+    "closed_at": 3.3,
     "audio_to_s": 3.378,
-    "done_at": 4.022
+    "done_at": 4.059
    }
   ],
   "error": null
@@ -335,15 +351,16 @@
     "opened_at": 0.0,
     "finals": [
      [
-      3.869,
+      3.842,
       "Tamam.",
       0.0
      ]
     ],
-    "first_response_at": 3.869,
-    "closed_at": 3.1,
+    "interims": [],
+    "first_response_at": 3.842,
+    "closed_at": 3.101,
     "audio_to_s": 3.144,
-    "done_at": 3.869
+    "done_at": 3.843
    }
   ],
   "error": null
@@ -360,30 +377,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      2.506,
+      2.426,
       "Tamam tamam.",
       0.0
      ]
     ],
-    "first_response_at": 2.506,
-    "closed_at": 1.811,
+    "interims": [],
+    "first_response_at": 2.426,
+    "closed_at": 1.8,
     "audio_to_s": 1.86,
-    "done_at": 2.506
+    "done_at": 2.427
    },
    {
     "audio_from_s": 1.86,
-    "opened_at": 1.811,
+    "opened_at": 1.8,
     "finals": [
      [
-      4.064,
+      3.997,
       "",
       0.0
      ]
     ],
-    "first_response_at": 4.064,
+    "interims": [],
+    "first_response_at": 3.997,
     "closed_at": 3.3,
     "audio_to_s": 3.326,
-    "done_at": 4.072
+    "done_at": 3.997
    }
   ],
   "error": null
@@ -398,15 +417,16 @@
     "opened_at": 0.0,
     "finals": [
      [
-      4.055,
+      3.955,
       "Olur.",
       0.0
      ]
     ],
-    "first_response_at": 4.055,
-    "closed_at": 3.301,
+    "interims": [],
+    "first_response_at": 3.955,
+    "closed_at": 3.3,
     "audio_to_s": 3.378,
-    "done_at": 4.056
+    "done_at": 3.97
    }
   ],
   "error": null
@@ -423,30 +443,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      2.657,
+      2.621,
       "Olur tabii.",
       0.0
      ]
     ],
-    "first_response_at": 2.657,
+    "interims": [],
+    "first_response_at": 2.621,
     "closed_at": 1.9,
     "audio_to_s": 1.96,
-    "done_at": 2.658
+    "done_at": 2.628
    },
    {
     "audio_from_s": 1.96,
     "opened_at": 1.9,
     "finals": [
      [
-      4.195,
+      4.177,
       "",
       0.0
      ]
     ],
-    "first_response_at": 4.195,
-    "closed_at": 3.501,
+    "interims": [],
+    "first_response_at": 4.177,
+    "closed_at": 3.5,
     "audio_to_s": 3.586,
-    "done_at": 4.195
+    "done_at": 4.183
    }
   ],
   "error": null
@@ -463,30 +485,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      2.35,
+      2.222,
       "Aynen.",
       0.0
      ]
     ],
-    "first_response_at": 2.35,
+    "interims": [],
+    "first_response_at": 2.222,
     "closed_at": 1.501,
     "audio_to_s": 1.54,
-    "done_at": 2.351
+    "done_at": 2.222
    },
    {
     "audio_from_s": 1.54,
     "opened_at": 1.501,
     "finals": [
      [
-      3.795,
+      3.739,
       "",
       0.0
      ]
     ],
-    "first_response_at": 3.795,
+    "interims": [],
+    "first_response_at": 3.739,
     "closed_at": 3.1,
     "audio_to_s": 3.118,
-    "done_at": 3.795
+    "done_at": 3.739
    }
   ],
   "error": null
@@ -503,30 +527,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      2.252,
+      2.338,
       "Hı.",
       0.0
      ]
     ],
-    "first_response_at": 2.252,
-    "closed_at": 1.6,
+    "interims": [],
+    "first_response_at": 2.338,
+    "closed_at": 1.601,
     "audio_to_s": 1.64,
-    "done_at": 2.262
+    "done_at": 2.34
    },
    {
     "audio_from_s": 1.64,
-    "opened_at": 1.6,
+    "opened_at": 1.601,
     "finals": [
      [
-      4.242,
+      4.223,
       "",
       0.0
      ]
     ],
-    "first_response_at": 4.242,
-    "closed_at": 3.601,
+    "interims": [],
+    "first_response_at": 4.223,
+    "closed_at": 3.6,
     "audio_to_s": 3.638,
-    "done_at": 4.246
+    "done_at": 4.227
    }
   ],
   "error": null
@@ -543,30 +569,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      2.265,
+      2.257,
       "Peki.",
       0.0
      ]
     ],
-    "first_response_at": 2.265,
-    "closed_at": 1.501,
+    "interims": [],
+    "first_response_at": 2.257,
+    "closed_at": 1.5,
     "audio_to_s": 1.6,
-    "done_at": 2.265
+    "done_at": 2.26
    },
    {
     "audio_from_s": 1.6,
-    "opened_at": 1.501,
+    "opened_at": 1.5,
     "finals": [
      [
-      3.891,
+      3.817,
       "",
       0.0
      ]
     ],
-    "first_response_at": 3.891,
-    "closed_at": 3.1,
+    "interims": [],
+    "first_response_at": 3.817,
+    "closed_at": 3.102,
     "audio_to_s": 3.196,
-    "done_at": 3.892
+    "done_at": 3.821
    }
   ],
   "error": null
@@ -583,30 +611,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      2.701,
+      2.627,
       "Evet, onaylıyorum.",
       0.0
      ]
     ],
-    "first_response_at": 2.701,
-    "closed_at": 2.0,
+    "interims": [],
+    "first_response_at": 2.627,
+    "closed_at": 2.003,
     "audio_to_s": 2.02,
-    "done_at": 2.705
+    "done_at": 2.634
    },
    {
     "audio_from_s": 2.02,
-    "opened_at": 2.0,
+    "opened_at": 2.003,
     "finals": [
      [
-      4.26,
+      4.101,
       "",
       0.0
      ]
     ],
-    "first_response_at": 4.26,
-    "closed_at": 3.501,
+    "interims": [],
+    "first_response_at": 4.101,
+    "closed_at": 3.5,
     "audio_to_s": 3.508,
-    "done_at": 4.271
+    "done_at": 4.102
    }
   ],
   "error": null
@@ -623,30 +653,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      2.672,
+      2.645,
       "Evet, onaylıyorum.",
       0.0
      ]
     ],
-    "first_response_at": 2.672,
-    "closed_at": 2.0,
+    "interims": [],
+    "first_response_at": 2.645,
+    "closed_at": 2.001,
     "audio_to_s": 2.06,
-    "done_at": 2.686
+    "done_at": 2.646
    },
    {
     "audio_from_s": 2.06,
-    "opened_at": 2.0,
+    "opened_at": 2.001,
     "finals": [
      [
-      4.14,
+      4.132,
       "",
       0.0
      ]
     ],
-    "first_response_at": 4.14,
+    "interims": [],
+    "first_response_at": 4.132,
     "closed_at": 3.4,
     "audio_to_s": 3.482,
-    "done_at": 4.14
+    "done_at": 4.132
    }
   ],
   "error": null
@@ -663,30 +695,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      2.457,
+      2.416,
       "Onaylıyorum.",
       0.0
      ]
     ],
-    "first_response_at": 2.457,
-    "closed_at": 1.7,
+    "interims": [],
+    "first_response_at": 2.416,
+    "closed_at": 1.701,
     "audio_to_s": 1.8,
-    "done_at": 2.464
+    "done_at": 2.417
    },
    {
     "audio_from_s": 1.8,
     "opened_at": 1.701,
     "finals": [
      [
-      4.472,
+      4.542,
       "",
       0.0
      ]
     ],
-    "first_response_at": 4.472,
-    "closed_at": 3.701,
+    "interims": [],
+    "first_response_at": 4.542,
+    "closed_at": 3.7,
     "audio_to_s": 3.768,
-    "done_at": 4.481
+    "done_at": 4.542
    }
   ],
   "error": null
@@ -703,19 +737,20 @@
     "opened_at": 0.0,
     "finals": [
      [
-      2.824,
+      2.863,
       "Evet.",
       0.0
      ]
     ],
-    "first_response_at": 2.824,
-    "closed_at": 2.2,
+    "interims": [],
+    "first_response_at": 2.863,
+    "closed_at": 2.201,
     "audio_to_s": 2.24,
-    "done_at": 2.832
+    "done_at": 2.864
    },
    {
     "audio_from_s": 2.24,
-    "opened_at": 2.2,
+    "opened_at": 2.201,
     "finals": [
      [
       4.881,
@@ -723,10 +758,11 @@
       0.0
      ]
     ],
+    "interims": [],
     "first_response_at": 4.881,
-    "closed_at": 4.201,
+    "closed_at": 4.2,
     "audio_to_s": 4.262,
-    "done_at": 4.888
+    "done_at": 4.881
    }
   ],
   "error": null
@@ -743,30 +779,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      3.349,
+      3.226,
       "Öf.",
       0.0
      ]
     ],
-    "first_response_at": 3.349,
-    "closed_at": 2.5,
+    "interims": [],
+    "first_response_at": 3.226,
+    "closed_at": 2.501,
     "audio_to_s": 2.6,
-    "done_at": 3.349
+    "done_at": 3.232
    },
    {
     "audio_from_s": 2.6,
-    "opened_at": 2.5,
+    "opened_at": 2.501,
     "finals": [
      [
-      5.089,
+      4.824,
       "",
       0.0
      ]
     ],
-    "first_response_at": 5.089,
-    "closed_at": 4.1,
+    "interims": [],
+    "first_response_at": 4.824,
+    "closed_at": 4.101,
     "audio_to_s": 4.184,
-    "done_at": 5.089
+    "done_at": 4.827
    }
   ],
   "error": null
@@ -783,30 +821,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      2.22,
+      2.241,
       "Hayır.",
       0.0
      ]
     ],
-    "first_response_at": 2.22,
-    "closed_at": 1.506,
+    "interims": [],
+    "first_response_at": 2.241,
+    "closed_at": 1.5,
     "audio_to_s": 1.6,
-    "done_at": 2.227
+    "done_at": 2.242
    },
    {
     "audio_from_s": 1.6,
-    "opened_at": 1.506,
+    "opened_at": 1.5,
     "finals": [
      [
-      4.119,
+      4.162,
       "",
       0.0
      ]
     ],
-    "first_response_at": 4.119,
+    "interims": [],
+    "first_response_at": 4.162,
     "closed_at": 3.4,
     "audio_to_s": 3.482,
-    "done_at": 4.12
+    "done_at": 4.17
    }
   ],
   "error": null
@@ -823,30 +863,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      2.578,
+      2.51,
       "Hayır, istemiyorum.",
       0.0
      ]
     ],
-    "first_response_at": 2.578,
-    "closed_at": 1.9,
+    "interims": [],
+    "first_response_at": 2.51,
+    "closed_at": 1.901,
     "audio_to_s": 1.92,
-    "done_at": 2.578
+    "done_at": 2.511
    },
    {
     "audio_from_s": 1.92,
-    "opened_at": 1.9,
+    "opened_at": 1.901,
     "finals": [
      [
-      4.195,
+      4.1,
       "",
       0.0
      ]
     ],
-    "first_response_at": 4.195,
-    "closed_at": 3.5,
+    "interims": [],
+    "first_response_at": 4.1,
+    "closed_at": 3.501,
     "audio_to_s": 3.586,
-    "done_at": 4.202
+    "done_at": 4.1
    }
   ],
   "error": null
@@ -863,30 +905,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      3.75,
+      3.665,
       "Bir saniye.",
       0.0
      ]
     ],
-    "first_response_at": 3.75,
-    "closed_at": 2.914,
+    "interims": [],
+    "first_response_at": 3.665,
+    "closed_at": 2.9,
     "audio_to_s": 2.98,
-    "done_at": 3.75
+    "done_at": 3.666
    },
    {
     "audio_from_s": 2.98,
-    "opened_at": 2.914,
+    "opened_at": 2.9,
     "finals": [
      [
-      5.263,
+      5.239,
       "",
       0.0
      ]
     ],
-    "first_response_at": 5.263,
-    "closed_at": 4.601,
+    "interims": [],
+    "first_response_at": 5.239,
+    "closed_at": 4.6,
     "audio_to_s": 4.626,
-    "done_at": 5.271
+    "done_at": 5.239
    }
   ],
   "error": null
@@ -903,30 +947,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      3.494,
+      3.497,
       "Emin değilim.",
       0.0
      ]
     ],
-    "first_response_at": 3.494,
+    "interims": [],
+    "first_response_at": 3.497,
     "closed_at": 2.8,
     "audio_to_s": 2.86,
-    "done_at": 3.495
+    "done_at": 3.513
    },
    {
     "audio_from_s": 2.86,
-    "opened_at": 2.8,
+    "opened_at": 2.801,
     "finals": [
      [
-      5.046,
+      5.066,
       "",
       0.0
      ]
     ],
-    "first_response_at": 5.046,
-    "closed_at": 4.401,
+    "interims": [],
+    "first_response_at": 5.066,
+    "closed_at": 4.4,
     "audio_to_s": 4.444,
-    "done_at": 5.046
+    "done_at": 5.066
    }
   ],
   "error": null
@@ -943,30 +989,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      2.455,
+      2.509,
       "yok",
       0.0
      ]
     ],
-    "first_response_at": 2.455,
+    "interims": [],
+    "first_response_at": 2.509,
     "closed_at": 1.7,
     "audio_to_s": 1.8,
-    "done_at": 2.456
+    "done_at": 2.509
    },
    {
     "audio_from_s": 1.8,
     "opened_at": 1.7,
     "finals": [
      [
-      4.065,
+      4.732,
       "",
       0.0
      ]
     ],
-    "first_response_at": 4.065,
+    "interims": [],
+    "first_response_at": 4.732,
     "closed_at": 3.4,
     "audio_to_s": 3.43,
-    "done_at": 4.072
+    "done_at": 4.741
    }
   ],
   "error": null

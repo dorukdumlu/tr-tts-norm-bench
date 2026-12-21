@@ -11,30 +11,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      6.241,
+      4.742,
       "Doğum yılım 1987.",
       0.0
      ]
     ],
-    "first_response_at": 6.241,
+    "interims": [],
+    "first_response_at": 4.742,
     "closed_at": 4.0,
     "audio_to_s": 4.1,
-    "done_at": 6.249
+    "done_at": 4.745
    },
    {
     "audio_from_s": 4.1,
     "opened_at": 4.0,
     "finals": [
      [
-      6.767,
+      6.966,
       "",
       0.0
      ]
     ],
-    "first_response_at": 6.767,
+    "interims": [],
+    "first_response_at": 6.966,
     "closed_at": 6.0,
     "audio_to_s": 6.068,
-    "done_at": 6.786
+    "done_at": 6.966
    }
   ],
   "error": null
@@ -52,45 +54,48 @@
     "opened_at": 0.0,
     "finals": [
      [
-      5.402,
+      4.573,
       "Telefon numaram 0532.",
       0.0
      ]
     ],
-    "first_response_at": 5.402,
-    "closed_at": 3.8,
+    "interims": [],
+    "first_response_at": 4.573,
+    "closed_at": 3.801,
     "audio_to_s": 3.82,
-    "done_at": 5.41
+    "done_at": 4.578
    },
    {
     "audio_from_s": 3.82,
-    "opened_at": 3.8,
+    "opened_at": 3.801,
     "finals": [
      [
-      7.793,
+      7.994,
       "418 27 63",
       0.0
      ]
     ],
-    "first_response_at": 7.793,
+    "interims": [],
+    "first_response_at": 7.994,
     "closed_at": 7.101,
     "audio_to_s": 7.12,
-    "done_at": 7.801
+    "done_at": 7.997
    },
    {
     "audio_from_s": 7.12,
     "opened_at": 7.101,
     "finals": [
      [
-      9.811,
+      9.782,
       "",
       0.0
      ]
     ],
-    "first_response_at": 9.811,
+    "interims": [],
+    "first_response_at": 9.782,
     "closed_at": 9.1,
     "audio_to_s": 9.162,
-    "done_at": 9.819
+    "done_at": 9.789
    }
   ],
   "error": null
@@ -107,30 +112,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      6.944,
+      5.524,
       "2500 yaklaşık 2500 lira öderim.",
       0.0
      ]
     ],
-    "first_response_at": 6.944,
+    "interims": [],
+    "first_response_at": 5.524,
     "closed_at": 4.8,
     "audio_to_s": 4.84,
-    "done_at": 6.96
+    "done_at": 5.538
    },
    {
     "audio_from_s": 4.84,
     "opened_at": 4.8,
     "finals": [
      [
-      7.394,
+      7.458,
       "",
       0.0
      ]
     ],
-    "first_response_at": 7.394,
-    "closed_at": 6.8,
+    "interims": [],
+    "first_response_at": 7.458,
+    "closed_at": 6.801,
     "audio_to_s": 6.874,
-    "done_at": 7.395
+    "done_at": 7.461
    }
   ],
   "error": null
@@ -147,30 +154,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      4.473,
+      4.433,
       "Ayda 3-4 kez kullanıyorum.",
       0.0
      ]
     ],
-    "first_response_at": 4.473,
+    "interims": [],
+    "first_response_at": 4.433,
     "closed_at": 3.8,
     "audio_to_s": 3.82,
-    "done_at": 4.481
+    "done_at": 4.435
    },
    {
     "audio_from_s": 3.82,
     "opened_at": 3.8,
     "finals": [
      [
-      6.619,
+      6.634,
       "",
       0.0
      ]
     ],
-    "first_response_at": 6.619,
+    "interims": [],
+    "first_response_at": 6.634,
     "closed_at": 6.0,
     "audio_to_s": 6.016,
-    "done_at": 6.632
+    "done_at": 6.636
    }
   ],
   "error": null
@@ -187,30 +196,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      5.733,
+      5.698,
       "Telefon numaram 4 7 1 9 0 2.",
       0.0
      ]
     ],
-    "first_response_at": 5.733,
+    "interims": [],
+    "first_response_at": 5.698,
     "closed_at": 4.9,
     "audio_to_s": 4.94,
-    "done_at": 5.733
+    "done_at": 5.698
    },
    {
     "audio_from_s": 4.94,
     "opened_at": 4.9,
     "finals": [
      [
-      7.58,
+      7.654,
       "",
       0.0
      ]
     ],
-    "first_response_at": 7.58,
-    "closed_at": 7.0,
+    "interims": [],
+    "first_response_at": 7.654,
+    "closed_at": 7.001,
     "audio_to_s": 7.004,
-    "done_at": 7.587
+    "done_at": 7.656
    }
   ],
   "error": null
@@ -227,30 +238,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      3.391,
+      3.597,
       "45",
       0.0
      ]
     ],
-    "first_response_at": 3.391,
-    "closed_at": 2.7,
+    "interims": [],
+    "first_response_at": 3.597,
+    "closed_at": 2.701,
     "audio_to_s": 2.8,
-    "done_at": 3.392
+    "done_at": 3.597
    },
    {
     "audio_from_s": 2.8,
-    "opened_at": 2.7,
+    "opened_at": 2.701,
     "finals": [
      [
-      5.333,
+      5.235,
       "",
       0.0
      ]
     ],
-    "first_response_at": 5.333,
-    "closed_at": 4.6,
+    "interims": [],
+    "first_response_at": 5.235,
+    "closed_at": 4.602,
     "audio_to_s": 4.664,
-    "done_at": 5.333
+    "done_at": 5.237
    }
   ],
   "error": null
@@ -267,30 +280,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      5.972,
+      5.923,
       "Yatak biraz yüksek ama hizmetten genel olarak memnunum.",
       0.0
      ]
     ],
-    "first_response_at": 5.972,
-    "closed_at": 5.1,
+    "interims": [],
+    "first_response_at": 5.923,
+    "closed_at": 5.101,
     "audio_to_s": 5.2,
-    "done_at": 5.978
+    "done_at": 5.924
    },
    {
     "audio_from_s": 5.2,
-    "opened_at": 5.1,
+    "opened_at": 5.101,
     "finals": [
      [
-      8.667,
+      8.652,
       "",
       0.0
      ]
     ],
-    "first_response_at": 8.667,
+    "interims": [],
+    "first_response_at": 8.652,
     "closed_at": 8.0,
     "audio_to_s": 8.096,
-    "done_at": 8.68
+    "done_at": 8.658
    }
   ],
   "error": null
@@ -307,12 +322,13 @@
     "opened_at": 0.0,
     "finals": [
      [
-      6.295,
+      6.294,
       "Güzel ya ama bir şey izletme hizmetlerine ulaşmak çok zor.",
       0.0
      ]
     ],
-    "first_response_at": 6.295,
+    "interims": [],
+    "first_response_at": 6.294,
     "closed_at": 5.501,
     "audio_to_s": 5.58,
     "done_at": 6.295
@@ -322,15 +338,16 @@
     "opened_at": 5.501,
     "finals": [
      [
-      8.03,
+      7.985,
       "",
       0.0
      ]
     ],
-    "first_response_at": 8.03,
+    "interims": [],
+    "first_response_at": 7.985,
     "closed_at": 7.301,
     "audio_to_s": 7.342,
-    "done_at": 8.037
+    "done_at": 7.992
    }
   ],
   "error": null
@@ -347,30 +364,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      6.361,
+      6.415,
       "Uygulamayı kullanıyorum ama son güncellemeden sonra sık sık donuyor.",
       0.0
      ]
     ],
-    "first_response_at": 6.361,
+    "interims": [],
+    "first_response_at": 6.415,
     "closed_at": 5.6,
     "audio_to_s": 5.7,
-    "done_at": 6.362
+    "done_at": 6.415
    },
    {
     "audio_from_s": 5.7,
     "opened_at": 5.6,
     "finals": [
      [
-      8.457,
+      8.447,
       "",
       0.0
      ]
     ],
-    "first_response_at": 8.457,
+    "interims": [],
+    "first_response_at": 8.447,
     "closed_at": 7.8,
     "audio_to_s": 7.81,
-    "done_at": 8.466
+    "done_at": 8.454
    }
   ],
   "error": null
@@ -387,35 +406,37 @@
     "opened_at": 0.0,
     "finals": [
      [
-      3.69,
+      3.685,
       "İnternet hızı yeterli.",
       0.0
      ],
      [
-      6.287,
+      6.387,
       "akşamları biraz yavaşlıyor.",
       0.0
      ]
     ],
-    "first_response_at": 3.69,
-    "closed_at": 5.602,
+    "interims": [],
+    "first_response_at": 3.685,
+    "closed_at": 5.6,
     "audio_to_s": 5.68,
-    "done_at": 6.287
+    "done_at": 6.391
    },
    {
     "audio_from_s": 5.68,
-    "opened_at": 5.602,
+    "opened_at": 5.6,
     "finals": [
      [
-      8.317,
+      8.381,
       "",
       0.0
      ]
     ],
-    "first_response_at": 8.317,
+    "interims": [],
+    "first_response_at": 8.381,
     "closed_at": 7.7,
     "audio_to_s": 7.706,
-    "done_at": 8.326
+    "done_at": 8.382
    }
   ],
   "error": null
@@ -432,30 +453,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      5.477,
+      5.761,
       "Önce bir şirketteydim, fiyat yüzünden buraya geçtim.",
       0.0
      ]
     ],
-    "first_response_at": 5.477,
+    "interims": [],
+    "first_response_at": 5.761,
     "closed_at": 4.9,
     "audio_to_s": 4.94,
-    "done_at": 5.478
+    "done_at": 5.764
    },
    {
     "audio_from_s": 4.94,
     "opened_at": 4.9,
     "finals": [
      [
-      7.775,
+      7.813,
       "",
       0.0
      ]
     ],
-    "first_response_at": 7.775,
+    "interims": [],
+    "first_response_at": 7.813,
     "closed_at": 7.1,
     "audio_to_s": 7.134,
-    "done_at": 7.775
+    "done_at": 7.815
    }
   ],
   "error": null
@@ -472,30 +495,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      5.485,
+      5.49,
       "Teşekkür ederim ama faturalar daha anlaşılır olmalı.",
       0.0
      ]
     ],
-    "first_response_at": 5.485,
-    "closed_at": 4.7,
+    "interims": [],
+    "first_response_at": 5.49,
+    "closed_at": 4.701,
     "audio_to_s": 4.74,
-    "done_at": 5.494
+    "done_at": 5.49
    },
    {
     "audio_from_s": 4.74,
     "opened_at": 4.701,
     "finals": [
      [
-      7.536,
+      7.482,
       "",
       0.0
      ]
     ],
-    "first_response_at": 7.536,
+    "interims": [],
+    "first_response_at": 7.482,
     "closed_at": 6.8,
     "audio_to_s": 6.848,
-    "done_at": 7.537
+    "done_at": 7.488
    }
   ],
   "error": null
@@ -512,30 +537,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      6.367,
+      6.266,
       "değiştirmek istiyorum. Daha fazla internet, daha az dakika olsun.",
       0.0
      ]
     ],
-    "first_response_at": 6.367,
+    "interims": [],
+    "first_response_at": 6.266,
     "closed_at": 5.6,
     "audio_to_s": 5.64,
-    "done_at": 6.368
+    "done_at": 6.269
    },
    {
     "audio_from_s": 5.64,
     "opened_at": 5.6,
     "finals": [
      [
-      8.527,
+      8.464,
       "",
       0.0
      ]
     ],
-    "first_response_at": 8.527,
+    "interims": [],
+    "first_response_at": 8.464,
     "closed_at": 7.9,
     "audio_to_s": 7.914,
-    "done_at": 8.535
+    "done_at": 8.468
    }
   ],
   "error": null
@@ -552,30 +579,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      6.061,
+      6.126,
       "Mağazadaki çalışan çok ilgiliydi, sorunumu hemen çözdü.",
       0.0
      ]
     ],
-    "first_response_at": 6.061,
-    "closed_at": 5.3,
+    "interims": [],
+    "first_response_at": 6.126,
+    "closed_at": 5.301,
     "audio_to_s": 5.36,
-    "done_at": 6.069
+    "done_at": 6.127
    },
    {
     "audio_from_s": 5.36,
-    "opened_at": 5.3,
+    "opened_at": 5.301,
     "finals": [
      [
-      7.895,
+      7.869,
       "",
       0.0
      ]
     ],
-    "first_response_at": 7.895,
-    "closed_at": 7.2,
+    "interims": [],
+    "first_response_at": 7.869,
+    "closed_at": 7.201,
     "audio_to_s": 7.212,
-    "done_at": 7.908
+    "done_at": 7.87
    }
   ],
   "error": null
@@ -592,30 +621,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      4.712,
+      4.93,
       "Kadıköy'de Moda Caddesi'nde oturuyorum.",
       0.0
      ]
     ],
-    "first_response_at": 4.712,
-    "closed_at": 3.9,
+    "interims": [],
+    "first_response_at": 4.93,
+    "closed_at": 3.901,
     "audio_to_s": 4.0,
-    "done_at": 4.729
+    "done_at": 4.941
    },
    {
     "audio_from_s": 4.0,
-    "opened_at": 3.9,
+    "opened_at": 3.901,
     "finals": [
      [
-      6.469,
+      6.46,
       "",
       0.0
      ]
     ],
-    "first_response_at": 6.469,
+    "interims": [],
+    "first_response_at": 6.46,
     "closed_at": 5.801,
     "audio_to_s": 5.834,
-    "done_at": 6.469
+    "done_at": 6.461
    }
   ],
   "error": null
@@ -632,30 +663,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      4.157,
+      4.038,
       "Adım Ayşe Yılmaz.",
       0.0
      ]
     ],
-    "first_response_at": 4.157,
+    "interims": [],
+    "first_response_at": 4.038,
     "closed_at": 3.4,
     "audio_to_s": 3.5,
-    "done_at": 4.161
+    "done_at": 4.04
    },
    {
     "audio_from_s": 3.5,
     "opened_at": 3.4,
     "finals": [
      [
-      6.451,
+      6.253,
       "",
       0.0
      ]
     ],
-    "first_response_at": 6.451,
-    "closed_at": 5.6,
+    "interims": [],
+    "first_response_at": 6.253,
+    "closed_at": 5.601,
     "audio_to_s": 5.626,
-    "done_at": 6.454
+    "done_at": 6.265
    }
   ],
   "error": null
@@ -672,30 +705,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      4.455,
+      4.505,
       "Ankara Çankaya ilçesinde yaşıyorum.",
       0.0
      ]
     ],
-    "first_response_at": 4.455,
-    "closed_at": 3.801,
+    "interims": [],
+    "first_response_at": 4.505,
+    "closed_at": 3.8,
     "audio_to_s": 3.84,
-    "done_at": 4.457
+    "done_at": 4.505
    },
    {
     "audio_from_s": 3.84,
-    "opened_at": 3.801,
+    "opened_at": 3.8,
     "finals": [
      [
-      6.412,
+      6.388,
       "",
       0.0
      ]
     ],
-    "first_response_at": 6.412,
-    "closed_at": 5.7,
+    "interims": [],
+    "first_response_at": 6.388,
+    "closed_at": 5.701,
     "audio_to_s": 5.73,
-    "done_at": 6.415
+    "done_at": 6.388
    }
   ],
   "error": null
@@ -712,30 +747,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      4.474,
+      4.419,
       "İzmir'den Karşıyaka şubesinden aldım.",
       0.0
      ]
     ],
-    "first_response_at": 4.474,
-    "closed_at": 3.7,
+    "interims": [],
+    "first_response_at": 4.419,
+    "closed_at": 3.701,
     "audio_to_s": 3.76,
-    "done_at": 4.481
+    "done_at": 4.42
    },
    {
     "audio_from_s": 3.76,
     "opened_at": 3.701,
     "finals": [
      [
-      6.167,
+      6.21,
       "",
       0.0
      ]
     ],
-    "first_response_at": 6.167,
-    "closed_at": 5.5,
+    "interims": [],
+    "first_response_at": 6.21,
+    "closed_at": 5.501,
     "audio_to_s": 5.574,
-    "done_at": 6.174
+    "done_at": 6.21
    }
   ],
   "error": null
@@ -752,30 +789,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      3.693,
+      3.677,
       "Adım Öztürk, öyle.",
       0.0
      ]
     ],
-    "first_response_at": 3.693,
+    "interims": [],
+    "first_response_at": 3.677,
     "closed_at": 2.9,
     "audio_to_s": 2.98,
-    "done_at": 3.701
+    "done_at": 3.677
    },
    {
     "audio_from_s": 2.98,
     "opened_at": 2.9,
     "finals": [
      [
-      5.559,
+      5.583,
       "",
       0.0
      ]
     ],
-    "first_response_at": 5.559,
+    "interims": [],
+    "first_response_at": 5.583,
     "closed_at": 4.9,
     "audio_to_s": 4.924,
-    "done_at": 5.56
+    "done_at": 5.588
    }
   ],
   "error": null
@@ -792,30 +831,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      4.193,
+      4.145,
       "Ya da Nilüfer'de çalışıyorum.",
       0.0
      ]
     ],
-    "first_response_at": 4.193,
+    "interims": [],
+    "first_response_at": 4.145,
     "closed_at": 3.4,
     "audio_to_s": 3.44,
-    "done_at": 4.193
+    "done_at": 4.145
    },
    {
     "audio_from_s": 3.44,
     "opened_at": 3.4,
     "finals": [
      [
-      5.953,
+      5.878,
       "",
       0.0
      ]
     ],
-    "first_response_at": 5.953,
+    "interims": [],
+    "first_response_at": 5.878,
     "closed_at": 5.301,
     "audio_to_s": 5.314,
-    "done_at": 5.959
+    "done_at": 5.878
    }
   ],
   "error": null
@@ -832,30 +873,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      4.135,
+      4.113,
       "Evet ama sadece alt tonları kullanıyorum.",
       0.0
      ]
     ],
-    "first_response_at": 4.135,
+    "interims": [],
+    "first_response_at": 4.113,
     "closed_at": 3.4,
     "audio_to_s": 3.46,
-    "done_at": 4.145
+    "done_at": 4.121
    },
    {
     "audio_from_s": 3.46,
     "opened_at": 3.4,
     "finals": [
      [
-      6.756,
+      6.713,
       "",
       0.0
      ]
     ],
-    "first_response_at": 6.756,
-    "closed_at": 6.0,
+    "interims": [],
+    "first_response_at": 6.713,
+    "closed_at": 6.001,
     "audio_to_s": 6.068,
-    "done_at": 6.763
+    "done_at": 6.713
    }
   ],
   "error": null
@@ -872,30 +915,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      4.344,
+      4.372,
       "Ay, geçen ay aboneliğimi iptal ettim.",
       0.0
      ]
     ],
-    "first_response_at": 4.344,
+    "interims": [],
+    "first_response_at": 4.372,
     "closed_at": 3.6,
     "audio_to_s": 3.68,
-    "done_at": 4.35
+    "done_at": 4.372
    },
    {
     "audio_from_s": 3.68,
-    "opened_at": 3.601,
+    "opened_at": 3.6,
     "finals": [
      [
-      6.469,
+      6.485,
       "",
       0.0
      ]
     ],
-    "first_response_at": 6.469,
-    "closed_at": 5.801,
+    "interims": [],
+    "first_response_at": 6.485,
+    "closed_at": 5.8,
     "audio_to_s": 5.808,
-    "done_at": 6.487
+    "done_at": 6.486
    }
   ],
   "error": null
@@ -912,30 +957,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      3.767,
+      3.715,
       "Eşim de aynı hattı kullanıyor.",
       0.0
      ]
     ],
-    "first_response_at": 3.767,
+    "interims": [],
+    "first_response_at": 3.715,
     "closed_at": 3.0,
     "audio_to_s": 3.08,
-    "done_at": 3.776
+    "done_at": 3.716
    },
    {
     "audio_from_s": 3.08,
     "opened_at": 3.0,
     "finals": [
      [
-      6.479,
+      6.5,
       "",
       0.0
      ]
     ],
-    "first_response_at": 6.479,
-    "closed_at": 5.8,
+    "interims": [],
+    "first_response_at": 6.5,
+    "closed_at": 5.801,
     "audio_to_s": 5.808,
-    "done_at": 6.479
+    "done_at": 6.5
    }
   ],
   "error": null
@@ -952,30 +999,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      4.688,
+      4.72,
       "Tamam, ama önce fiyatı öğrenmek istiyorum.",
       0.0
      ]
     ],
-    "first_response_at": 4.688,
-    "closed_at": 4.0,
+    "interims": [],
+    "first_response_at": 4.72,
+    "closed_at": 4.001,
     "audio_to_s": 4.1,
-    "done_at": 4.698
+    "done_at": 4.72
    },
    {
     "audio_from_s": 4.1,
-    "opened_at": 4.0,
+    "opened_at": 4.001,
     "finals": [
      [
-      6.695,
+      6.607,
       "",
       0.0
      ]
     ],
-    "first_response_at": 6.695,
+    "interims": [],
+    "first_response_at": 6.607,
     "closed_at": 6.001,
     "audio_to_s": 6.042,
-    "done_at": 6.695
+    "done_at": 6.618
    }
   ],
   "error": null
@@ -992,30 +1041,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      4.685,
+      4.634,
       "Hayır, ben o kampanyayı hiç duymadım.",
       0.0
      ]
     ],
-    "first_response_at": 4.685,
+    "interims": [],
+    "first_response_at": 4.634,
     "closed_at": 3.9,
     "audio_to_s": 3.94,
-    "done_at": 4.693
+    "done_at": 4.64
    },
    {
     "audio_from_s": 3.94,
     "opened_at": 3.9,
     "finals": [
      [
-      6.309,
+      6.271,
       "",
       0.0
      ]
     ],
-    "first_response_at": 6.309,
+    "interims": [],
+    "first_response_at": 6.271,
     "closed_at": 5.701,
     "audio_to_s": 5.73,
-    "done_at": 6.327
+    "done_at": 6.272
    }
   ],
   "error": null
@@ -1032,30 +1083,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      5.709,
+      5.703,
       "Evet, onaylıyorum ama faturayı e-postayla gönderin.",
       0.0
      ]
     ],
-    "first_response_at": 5.709,
-    "closed_at": 4.901,
+    "interims": [],
+    "first_response_at": 5.703,
+    "closed_at": 4.9,
     "audio_to_s": 5.0,
-    "done_at": 5.709
+    "done_at": 5.708
    },
    {
     "audio_from_s": 5.0,
-    "opened_at": 4.901,
+    "opened_at": 4.9,
     "finals": [
      [
-      7.448,
+      7.457,
       "",
       0.0
      ]
     ],
-    "first_response_at": 7.448,
-    "closed_at": 6.7,
+    "interims": [],
+    "first_response_at": 7.457,
+    "closed_at": 6.701,
     "audio_to_s": 6.796,
-    "done_at": 7.449
+    "done_at": 7.457
    }
   ],
   "error": null
@@ -1072,30 +1125,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      4.908,
+      4.822,
       "Olabilir. Yalnız akşam saatlerinde arayın.",
       0.0
      ]
     ],
-    "first_response_at": 4.908,
+    "interims": [],
+    "first_response_at": 4.822,
     "closed_at": 4.101,
     "audio_to_s": 4.14,
-    "done_at": 4.909
+    "done_at": 4.829
    },
    {
     "audio_from_s": 4.14,
     "opened_at": 4.101,
     "finals": [
      [
-      6.537,
+      6.531,
       "",
       0.0
      ]
     ],
-    "first_response_at": 6.537,
+    "interims": [],
+    "first_response_at": 6.531,
     "closed_at": 5.8,
     "audio_to_s": 5.86,
-    "done_at": 6.546
+    "done_at": 6.533
    }
   ],
   "error": null
@@ -1112,30 +1167,32 @@
     "opened_at": 0.0,
     "finals": [
      [
-      3.933,
+      3.92,
       "Hayır, şu an konuşmak için uygun değilim.",
       0.0
      ]
     ],
-    "first_response_at": 3.933,
+    "interims": [],
+    "first_response_at": 3.92,
     "closed_at": 3.1,
     "audio_to_s": 3.18,
-    "done_at": 3.933
+    "done_at": 3.924
    },
    {
     "audio_from_s": 3.18,
     "opened_at": 3.1,
     "finals": [
      [
-      5.6,
+      5.715,
       "",
       0.0
      ]
     ],
-    "first_response_at": 5.6,
+    "interims": [],
+    "first_response_at": 5.715,
     "closed_at": 5.001,
     "audio_to_s": 5.028,
-    "done_at": 5.601
+    "done_at": 5.717
    }
   ],
   "error": null

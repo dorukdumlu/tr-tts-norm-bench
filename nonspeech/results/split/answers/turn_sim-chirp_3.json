@@ -1,0 +1,83 @@
+[
+ {
+  "path": "endpoint",
+  "clips": 22,
+  "interims": 0,
+  "turn_end_med": 3.2,
+  "early": 0,
+  "cut": 0,
+  "never": 0,
+  "early_ids": [],
+  "cut_ids": []
+ },
+ {
+  "path": "naive 0.2",
+  "clips": 22,
+  "interims": 0,
+  "turn_end_med": 3.11,
+  "early": 0,
+  "cut": 1,
+  "never": 0,
+  "early_ids": [],
+  "cut_ids": [
+   "a25"
+  ]
+ },
+ {
+  "path": "confirm 0.2",
+  "clips": 22,
+  "interims": 0,
+  "turn_end_med": 3.11,
+  "early": 0,
+  "cut": 0,
+  "never": 0,
+  "early_ids": [],
+  "cut_ids": []
+ },
+ {
+  "path": "naive 0.4",
+  "clips": 22,
+  "interims": 0,
+  "turn_end_med": 1.08,
+  "early": 0,
+  "cut": 1,
+  "never": 0,
+  "early_ids": [],
+  "cut_ids": [
+   "a25"
+  ]
+ },
+ {
+  "path": "confirm 0.4",
+  "clips": 22,
+  "interims": 0,
+  "turn_end_med": 1.09,
+  "early": 0,
+  "cut": 0,
+  "never": 0,
+  "early_ids": [],
+  "cut_ids": []
+ },
+ {
+  "path": "naive 0.8",
+  "clips": 22,
+  "interims": 0,
+  "turn_end_med": 1.48,
+  "early": 0,
+  "cut": 0,
+  "never": 0,
+  "early_ids": [],
+  "cut_ids": []
+ },
+ {
+  "path": "confirm 0.8",
+  "clips": 22,
+  "interims": 0,
+  "turn_end_med": 1.48,
+  "early": 0,
+  "cut": 0,
+  "never": 0,
+  "early_ids": [],
+  "cut_ids": []
+ }
+]
