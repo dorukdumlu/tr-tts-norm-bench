@@ -1889,6 +1889,276 @@ false,
 false
 ]
 },
+"raw.el-flash-v2-5-matilda": {
+"date-01": [
+false,
+false
+],
+"date-02": [
+false,
+false
+],
+"date-03": [
+false,
+false
+],
+"date-04": [
+false,
+false
+],
+"date-05": [
+false,
+false
+],
+"date-06": [
+false,
+false
+],
+"date-07": [
+false,
+false
+],
+"date-08": [
+false,
+false
+],
+"zero-01": [
+false,
+false
+],
+"zero-02": [
+false,
+false
+],
+"zero-03": [
+false,
+false
+],
+"zero-04": [
+false,
+false
+],
+"zero-05": [
+false,
+false
+],
+"zero-06": [
+false,
+false
+],
+"phone-01": [
+false,
+false
+],
+"phone-02": [
+false,
+false
+],
+"phone-03": [
+false,
+false
+],
+"phone-04": [
+false,
+false
+],
+"phone-05": [
+false,
+false
+],
+"phone-06": [
+false,
+false
+],
+"id-01": [
+false,
+false
+],
+"id-02": [
+false,
+false
+],
+"id-03": [
+false,
+false
+],
+"id-04": [
+false,
+false
+],
+"id-05": [
+false,
+false
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+false,
+false
+],
+"time-06": [
+false,
+false
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+false,
+false
+],
+"dec-02": [
+false,
+false
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+false,
+false
+],
+"dec-05": [
+false,
+false
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+false,
+false
+],
+"money-01": [
+false,
+true
+],
+"money-02": [
+false,
+false
+],
+"money-03": [
+false,
+false
+],
+"money-04": [
+false,
+false
+],
+"money-05": [
+false,
+false
+],
+"money-06": [
+false,
+true
+],
+"money-07": [
+false,
+false
+],
+"money-08": [
+false,
+false
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+false,
+false
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+false,
+false
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+false,
+false
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+false,
+false
+],
+"ctrl-07": [
+false,
+false
+],
+"ctrl-08": [
+false,
+false
+]
+},
 "raw.el-multilingual-v2-daniel": {
 "date-01": [
 false,
