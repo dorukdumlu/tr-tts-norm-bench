@@ -23,6 +23,8 @@ for three service behaviours: `endpoint` (today's service, every final `finalize
 final `finalized=True`) and `confirm` (half-close using `STTService.request_finalize()` / `confirm_finalize()`: only
 the end of the stream closed at the latest stop sends a `TranscriptionFinalizedFrame`). `split_eval.py` scores words
 and text wait; its `turn()` is the earlier closed form of the same rule and gives the same numbers.
+`stale_final_rules.py` replays the endpoint path with two strategy rules that keep a final of the words before a
+pause from ending the turn: one by its `result_end_offset`, one by its arrival while VAD still reports speech.
 
 ```
 python nonspeech/split/make_split_set.py --out <tts> --voices tr-TR-Wavenet-A,tr-TR-Wavenet-B --pauses 300,700
@@ -31,6 +33,7 @@ python nonspeech/run_stream.py --model chirp_3@us --audio <set> --out nonspeech/
 python nonspeech/split/run_split.py --model chirp_3@us --audio <set> --vad nonspeech/results/split/vad/<set>.json --stop-secs 0.2 --out nonspeech/results/split/<set>/stop0.2-chirp_3.json
 python nonspeech/split/split_eval.py --set <set> --vad nonspeech/results/split/vad/<set>.json --results nonspeech/results/split/<set>
 python nonspeech/split/turn_sim.py --set <set> --vad nonspeech/results/split/vad/<set>.json --results nonspeech/results/split/<set>
+python nonspeech/split/stale_final_rules.py --set nonspeech/results/split/<set> --vad nonspeech/results/split/vad/<set>.json --results nonspeech/results/split/<set>
 ```
 
 Results here are the 2026-12-20 run (chirp_3). The endpoint path was run three times on `human` and `tts`: the
