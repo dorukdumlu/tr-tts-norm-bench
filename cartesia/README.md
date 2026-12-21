@@ -17,13 +17,14 @@ large-v3-turbo word timestamps (faster-whisper) as a second reference from anoth
 | Cartesia vs Whisper | 50 ms | 221 ms | 53 ms | 142 ms |
 | MMS vs Whisper | 75 ms | 232 ms | 25 ms | 87 ms |
 
-The two references disagree with each other as much as Cartesia differs from either. Full tables:
+At word starts Cartesia is closer to each reference than they are to each other (most of their 75 ms gap is
+Whisper starting 80 to 110 ms early). At word ends it is 10 to 30 ms outside their 25 ms gap. Full tables:
 `out/report.md`, `out/second_ref.md`; per word: `out/words.json`.
 
 `measure.py report` also runs the LiveKit plugin's word matching (`sent.find(word)`, copied from
 livekit-plugins-cartesia 1.9.1). Default mode: 40 of 40 sentences matched to the end. Normalized mode: 31 of
 40; all 9 breaks are at a number or an abbreviation. `lk_repro.py` runs the real plugin and shows the effect
-on the agent transcript; livekit/agents#9088 is the fix.
+on the agent transcript (a lost space before the first unmatched word); livekit/agents#9088 is the fix.
 
 ## Prices
 
