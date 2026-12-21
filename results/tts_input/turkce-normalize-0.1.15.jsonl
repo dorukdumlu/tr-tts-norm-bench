@@ -1,0 +1,67 @@
+{"id": "date-01", "out": "Doğum tarihiniz on dört mart bin dokuz yüz seksen sekiz mi?"}
+{"id": "date-02", "out": "Randevunuz yirmi bir kasım iki bin yirmi altı tarihinde."}
+{"id": "date-03", "out": "Poliçeniz bir ocak iki bin yirmi yedide sona eriyor."}
+{"id": "date-04", "out": "Son ödeme tarihi beş aralık iki bin yirmi altı."}
+{"id": "date-05", "out": "Kartınız otuz haziran iki bin yirmi beş tarihinde teslim edildi."}
+{"id": "date-06", "out": "Teslimat on dokuz mayıs iki bin yirmi altı günü yapılacak."}
+{"id": "date-07", "out": "Başvurunuz on dört kasım iki bin yirmi altı tarihinde alındı."}
+{"id": "date-08", "out": "Sözleşmeniz yirmi sekiz şubat iki bin yirmi altı itibarıyla yenilendi."}
+{"id": "zero-01", "out": "Kartınızın son dört hanesi sıfır sıfır kırk iki."}
+{"id": "zero-02", "out": "Doğrulama kodunuz sıfır yedi bir sekiz."}
+{"id": "zero-03", "out": "Dahili numaramız sıfır sıfır yedi."}
+{"id": "zero-04", "out": "Şube kodunuz sıfır üç bir iki olarak görünüyor."}
+{"id": "zero-05", "out": "Kimlik numaranızın son üç hanesi sıfır kırk altı."}
+{"id": "zero-06", "out": "Tek kullanımlık şifreniz sıfır dokuz sıfır beş."}
+{"id": "phone-01", "out": "Bizi sıfır sekiz beş sıfır iki iki iki iki üç üç beş numarasından arayabilirsiniz."}
+{"id": "phone-02", "out": "Kayıtlı numaranız sıfır beş üç iki sıfır sıfır sıfır sıfır sıfır sıfır bir mi?"}
+{"id": "phone-03", "out": "Sizi +doksan beş yüz otuz iki yüz yirmi üç kırk beş altmış yedi numarasından arayacağız."}
+{"id": "phone-04", "out": "Hasar hattımız sıfır(iki yüz on iki) beş yüz elli beş on iki otuz dört."}
+{"id": "phone-05", "out": "Numaranız sıfır beş üç iki bir iki üç dört beş altı yedi olarak kayıtlı."}
+{"id": "phone-06", "out": "Destek hattımız sıfır sekiz beş sıfır iki iki iki iki üç üç beş."}
+{"id": "id-01", "out": "Kargo takip numaranız yedi üç dört sıfır, bir bir iki dokuz, beş sekiz."}
+{"id": "id-02", "out": "Havale için hesap numaranız tere bir iki sıfır sıfır sıfır altı dört sıfır sıfır sıfır sıfır sıfır bir bir iki üç dört beş altı yedi sekiz dokuz sıfır bir."}
+{"id": "id-03", "out": "Poliçe numaranız iki sıfır iki dört, bir bir sekiz yedi üç dört."}
+{"id": "id-04", "out": "Başvuru numaranız iki sıfır iki altı bir bir bir dört."}
+{"id": "id-05", "out": "Müşteri numaranız sıfır sıfır dört beş bir iki."}
+{"id": "time-01", "out": "Randevunuz saat on dört kırk beşte."}
+{"id": "time-02", "out": "Kurye saat dokuz sıfır beşte kapınızda olacak."}
+{"id": "time-03", "out": "Sizi saat on dört kırk beşte arayacağız."}
+{"id": "time-04", "out": "Kurye perşembe dokuz ile on üç arası gelecek."}
+{"id": "time-05", "out": "Şubemiz dokuz ile on yedi otuz saatleri arasında açık."}
+{"id": "time-06", "out": "Toplantı on altı otuzda başlayacak."}
+{"id": "time-07", "out": "Teslimat on dört ile on sekiz arasında yapılacak."}
+{"id": "time-08", "out": "Çağrı merkezimiz sekiz otuzda açılıyor."}
+{"id": "dec-01", "out": "Faiz oranı yüzde üç virgül kırk dokuz olarak güncellendi."}
+{"id": "dec-02", "out": "Faiz oranı yüzde üç virgül beş olarak güncellendi."}
+{"id": "dec-03", "out": "Size yüzde on beş indirim tanımlandı."}
+{"id": "dec-04", "out": "Prim tutarınız yüzde on beş arttı."}
+{"id": "dec-05", "out": "Dolar kuru otuz dört virgül yetmiş beş seviyesinde."}
+{"id": "dec-06", "out": "Ortalama bekleme süresi bir virgül beş dakika."}
+{"id": "dec-07", "out": "Komisyon oranı yüzde sıfır virgül yirmi beş."}
+{"id": "money-01", "out": "Borcunuz iki bin dört yüz elli lira yetmiş beş kuruş."}
+{"id": "money-02", "out": "Asgari ödeme tutarınız bin lira."}
+{"id": "money-03", "out": "Hesabınıza iki yüz elli lira iade yapıldı."}
+{"id": "money-04", "out": "Yıllık aidat on lira."}
+{"id": "money-05", "out": "Toplam borcunuz iki bin dört yüz elli lira yetmiş beş kuruş."}
+{"id": "money-06", "out": "İşlem ücreti elli kuruş."}
+{"id": "money-07", "out": "Taksit tutarı üç yüz kırk dokuz lira doksan kuruş."}
+{"id": "money-08", "out": "Ödemeniz bin iki yüz elli lira olarak alındı."}
+{"id": "ord-01", "out": "Kredinizin üçüncü taksiti gecikmiş görünüyor."}
+{"id": "ord-02", "out": "Ofisimiz binanın on ikinci katında."}
+{"id": "ord-03", "out": "Bu ay sizi ikinci kez arıyoruz."}
+{"id": "ord-04", "out": "Başvurunuz birinci sırada bekliyor."}
+{"id": "ord-05", "out": "Ödemenizi ayın beşinde yapabilirsiniz."}
+{"id": "sym-01", "out": "Teşekkür ederiz, iyi günler!"}
+{"id": "sym-02", "out": "Merhaba! Ben bankanızın sesli asistanıyım."}
+{"id": "sym-03", "out": "Kartınız (sonu dört bin sekiz yüz yirmi bir) kullanıma kapatıldı."}
+{"id": "sym-04", "out": "Lütfen “onaylıyorum” deyin."}
+{"id": "sym-05", "out": "Başvurunuz alındı; üç beş iş günü içinde dönüş yapacağız."}
+{"id": "sym-06", "out": "Aylık ücret kırk dokuz lira doksan kuruş."}
+{"id": "ctrl-01", "out": "Kurye üç gün içinde gelecek."}
+{"id": "ctrl-02", "out": "Şubemizde bin iki yüz elli kişi çalışıyor."}
+{"id": "ctrl-03", "out": "Ekstre kesim tarihiniz her ayın on beşi."}
+{"id": "ctrl-04", "out": "Kartınız kargoya verildi."}
+{"id": "ctrl-05", "out": "Size nasıl yardımcı olabilirim?"}
+{"id": "ctrl-06", "out": "Limitiniz bir milyon iki yüz elli bin lira olarak belirlendi."}
+{"id": "ctrl-07", "out": "Çağrı merkezimiz dört yüz kırk dört sıfır üç yüz otuz üç."}
+{"id": "ctrl-08", "out": "Kartınızın son dört hanesi dört bin sekiz yüz yirmi bir."}

@@ -46,6 +46,79 @@ Some of what goes wrong (every output is in `results/`):
 | `Bizi 0850 222 23 35 numarasından` | **sekiz yüz elli**… | turkificate, FreyaTTS |
 | `Sizi saat 14.45'te arayacağız.` | saat **on dört.45**'te | turkificate |
 
+## Does the TTS need a normalizer at all?
+
+The table above checks text. An agent sends its text to a TTS, and commercial TTS engines do their own text
+normalization, so I checked what they say when given the line as written, and when given a normalizer's output.
+Each line was synthesized, band-limited to 8 kHz, and transcribed by balbal-v2 and Whisper large-v3-turbo; a line
+counts when either ASR hears its numbers right (same check as below). The "spoken" column is the accepted reading
+already spelled out: every voice gets 67/67 there, so a miss in the other columns is what the TTS said, not the ASR.
+
+| TTS | spoken | as written | as written, `apply_text_normalization: "on"` | turkce-normalize 0.1.15 | normalizer-tr 0.11.1 `fallback` | trnorm-js 0.1.3 |
+|---|---|---|---|---|---|---|
+| Google `Chirp3-HD-Charon` | 67 | 52 (57) | - | 65 | 65 | 65 |
+| Google `Chirp3-HD-Kore` | 67 | 51 (56) | - | 65 | 66 | 65 |
+| Google `Standard-A` | 67 | 58 | - | 67 | 66 | 65 |
+| Google `Wavenet-E` | 67 | 58 | - | 67 | 66 | 65 |
+| Piper `tr_TR-dfki-medium` | 67 | 42 | - | 67 | 65 | 65 |
+| Cartesia `sonic-3`, voice Kerem | 67 | 47 (49) | - | 67 | - | - |
+| ElevenLabs `eleven_flash_v2_5`, voice Daniel | 67 | **23** (25) | **63** | - | - | - |
+| ElevenLabs `eleven_multilingual_v2`, Daniel | - | 24 (27) | - | - | - | - |
+| ElevenLabs `eleven_v3`, Daniel | - | 33 (34) | - | - | - | - |
+
+In brackets: also counting a decimal read without "virgül" ("otuz dört yetmiş beş" for `34,75`), a common way to
+say prices that the accepted readings do not list. Two Google misses per voice are the scorer's, not the TTS's:
+Google reads the IBAN and `2024-118734` in pairs of digits ("yirmi yirmi dört on bir seksen yedi otuz dört"),
+which is right but not among the accepted readings.
+
+- **ElevenLabs with default settings cannot read Turkish numbers.** Numbers are skipped or come out as other
+  sounds: `0718` is heard as "SYNX", `1.000 TL` as "bir dibin değil", `14.03.1988` as "on dört bin yüz sekiz",
+  and `49,90₺` loops until the audio ends. The same voice reads the spelled-out lines 67/67. The default
+  `apply_text_normalization` is `auto`; with `"on"`, `eleven_flash_v2_5` goes from 23 to 63. The four lines left
+  are times read digit by digit ("sıfır dokuz sıfır sıfır") and the IBAN.
+- **Google reads a number before a sentence-final period as an ordinal.** In Turkish `3.` is "üçüncü", and Google
+  applies that at the end of a sentence too. Minimal pairs on `Standard-A` and `Chirp3-HD-Kore`, both the same
+  (`asr/probe_google.py`, `results/tts_input/probe/`):
+
+  | written | read as |
+  |---|---|
+  | `Kalan borcunuz 1250.` | bin iki yüz **ellinci** |
+  | `Kalan borcunuz 1250` | bin iki yüz elli |
+  | `Kartınızın son dört hanesi 4821.` | dört bin sekiz yüz yirmi **birinci** |
+  | `Taksit sayısı 3.` | **üçüncü** |
+  | `Sizi saat 14.45'te arayacağız.` | saat **on dördüncü** kırk beşte |
+  | `Sizi saat 14:45'te arayacağız.` | saat on dört kırk beşte |
+  | `Hesabınıza ₺250 iade yapıldı.` | iki yüz elli iade yapıldı (no currency) |
+
+  An LLM's reply ends a sentence with a period, often right after an amount. Google also drops `₺` before or after
+  a number, and reads `20261114` as "yirmi milyon…".
+- **Cartesia** reads amounts digit by digit (`2450.75 TL` as "iki dört beş sıfır yedi beş"), drops "TL" in
+  `1.000 TL`, says `15%` as "on beş yüzde", reads `14.45'te` as "bir dört dört beş", and skipped a digit of
+  `0850 222 23 35`.
+- **Piper** passes the text to espeak-ng, which reads dates as "on dört nokta sıfır üç nokta…" (7 of 8), drops
+  every ordinal (`3. taksiti` as "üç taksiti") and reads `09:00` as "dokuz sıfır sıfır".
+- **With a normalizer in front, every TTS is at or near the normalizer's text score.** The misses left are the
+  normalizers' own (trnorm-js reads `2024-118734` with "ila", normalizer-tr as one number), plus one TTS effect:
+  both Chirp3 voices add a "sıfır" to `0532 000 00 01` or a digit to `0850 222 23 35` when they get a long
+  ungrouped run of single digits.
+
+What to do: put a normalizer in front of any of these, and on ElevenLabs set `apply_text_normalization` to `"on"`
+in any case. Which normalizer matters less than having one: the three are within two lines of each other here,
+on lines I wrote, where turkce-normalize also fixed failures I reported.
+
+Limits: one voice per provider except Google, one run per line, 67 lines. ElevenLabs normalization `"on"` was
+run on `eleven_flash_v2_5` only. The garbled ElevenLabs lines are what two ASRs wrote, not checked by ear.
+December 2026.
+
+```bash
+python asr/synth_input.py --voice tr-TR-Standard-A --source raw --out audio/raw/google-standard-a   # or a results/tts_input/*.jsonl
+python asr/synth_api.py --engine elevenlabs:eleven_flash_v2_5:onwK4e9ZLuTAKqWW03F9 --source raw [--el-normalization on] --out audio/raw/el-flash-v2-5-daniel
+python asr/synth_api.py --engine cartesia:sonic-3:c98c0a56-3371-4263-9aa5-abd5d5090c26 --source raw --out audio/raw/cartesia-sonic-3-kerem
+python asr/synth_piper.py --model tr_TR-dfki-medium.onnx --source raw --out audio/raw/piper-dfki-medium
+python asr/transcribe.py balbal --audio audio/raw/google-standard-a --out results/tts_input/asr/raw.google-standard-a__balbal-v2.json
+python asr/score_tts.py results/tts_input/asr
+```
+
 ## The other direction: does an ASR hear the numbers on a phone line?
 
 The same lines, read aloud and band-limited to 8 kHz (telephone), then transcribed. Each voice reads the first
@@ -358,7 +431,7 @@ A normalizer is one function in `bench/adapters.py`: a list of lines in, a list 
 
 67 lines is small: one line moves a score by 1.5 points, and the top of the table is close to the ceiling. The
 lines come from banking and insurance only (no addresses, units, abbreviations, plates or foreign names, which
-several of these libraries also handle). It checks text, not how a TTS model then pronounces it. My own FreyaTTS
+several of these libraries also handle). The first table checks text; what four TTS providers then say is measured in "Does the TTS need a normalizer at all?". My own FreyaTTS
 normalizer is not in the table, because it was written against these lines.
 
 ## License

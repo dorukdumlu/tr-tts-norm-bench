@@ -1,0 +1,8912 @@
+{
+"normalizer-tr-0.11.1-fallback.google-chirp3-hd-charon": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+false,
+false
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+true,
+true
+],
+"id-02": [
+true,
+true
+],
+"id-03": [
+false,
+false
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+true,
+true
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+true,
+true
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"normalizer-tr-0.11.1-fallback.google-chirp3-hd-kore": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+true,
+true
+],
+"id-02": [
+true,
+true
+],
+"id-03": [
+false,
+false
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+true,
+true
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+true,
+true
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"normalizer-tr-0.11.1-fallback.google-standard-a": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+true,
+true
+],
+"id-02": [
+true,
+true
+],
+"id-03": [
+false,
+false
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+true,
+true
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+true,
+true
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"normalizer-tr-0.11.1-fallback.google-wavenet-e": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+true,
+true
+],
+"id-02": [
+true,
+true
+],
+"id-03": [
+false,
+false
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+true,
+true
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+true,
+true
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"normalizer-tr-0.11.1-fallback.piper-dfki-medium": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+true,
+true
+],
+"id-02": [
+true,
+true
+],
+"id-03": [
+false,
+false
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+true,
+true
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+false,
+false
+],
+"sym-06": [
+true,
+true
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"raw.cartesia-sonic-3-kerem": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+false,
+false
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+false,
+false
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+false,
+false
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+false,
+false
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+false,
+false
+],
+"phone-04": [
+false,
+false
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+true,
+true
+],
+"id-02": [
+true,
+true
+],
+"id-03": [
+true,
+true
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+false,
+false
+],
+"time-04": [
+false,
+false
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+false,
+false
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+false,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+false,
+false
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+false,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+false,
+false
+],
+"money-02": [
+false,
+false
+],
+"money-03": [
+false,
+false
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+false,
+false
+],
+"money-06": [
+false,
+false
+],
+"money-07": [
+false,
+false
+],
+"money-08": [
+false,
+false
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+false,
+false
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"raw.el-flash-v2-5-daniel": {
+"date-01": [
+false,
+false
+],
+"date-02": [
+false,
+false
+],
+"date-03": [
+false,
+false
+],
+"date-04": [
+false,
+false
+],
+"date-05": [
+false,
+false
+],
+"date-06": [
+false,
+false
+],
+"date-07": [
+false,
+false
+],
+"date-08": [
+false,
+false
+],
+"zero-01": [
+false,
+false
+],
+"zero-02": [
+false,
+false
+],
+"zero-03": [
+false,
+false
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+false,
+false
+],
+"phone-02": [
+false,
+false
+],
+"phone-03": [
+false,
+false
+],
+"phone-04": [
+false,
+false
+],
+"phone-05": [
+false,
+false
+],
+"phone-06": [
+false,
+false
+],
+"id-01": [
+false,
+false
+],
+"id-02": [
+false,
+false
+],
+"id-03": [
+false,
+false
+],
+"id-04": [
+false,
+false
+],
+"id-05": [
+false,
+false
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+false,
+false
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+false,
+false
+],
+"time-05": [
+false,
+false
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+false,
+false
+],
+"dec-01": [
+false,
+true
+],
+"dec-02": [
+false,
+false
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+false,
+false
+],
+"dec-05": [
+false,
+false
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+false,
+false
+],
+"money-01": [
+false,
+false
+],
+"money-02": [
+false,
+false
+],
+"money-03": [
+false,
+false
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+false,
+false
+],
+"money-06": [
+false,
+true
+],
+"money-07": [
+false,
+false
+],
+"money-08": [
+false,
+false
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+false,
+false
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+false,
+false
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+false,
+false
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+false,
+false
+],
+"ctrl-07": [
+false,
+false
+],
+"ctrl-08": [
+false,
+false
+]
+},
+"raw.el-multilingual-v2-daniel": {
+"date-01": [
+false,
+false
+],
+"date-02": [
+false,
+false
+],
+"date-03": [
+false,
+false
+],
+"date-04": [
+false,
+false
+],
+"date-05": [
+false,
+false
+],
+"date-06": [
+false,
+false
+],
+"date-07": [
+false,
+false
+],
+"date-08": [
+false,
+false
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+false,
+false
+],
+"zero-03": [
+false,
+false
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+false,
+false
+],
+"phone-01": [
+false,
+false
+],
+"phone-02": [
+false,
+false
+],
+"phone-03": [
+false,
+false
+],
+"phone-04": [
+false,
+false
+],
+"phone-05": [
+false,
+false
+],
+"phone-06": [
+false,
+false
+],
+"id-01": [
+false,
+false
+],
+"id-02": [
+false,
+false
+],
+"id-03": [
+false,
+false
+],
+"id-04": [
+false,
+false
+],
+"id-05": [
+false,
+false
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+false,
+false
+],
+"time-05": [
+false,
+false
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+false,
+false
+],
+"time-08": [
+false,
+false
+],
+"dec-01": [
+false,
+true
+],
+"dec-02": [
+false,
+false
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+false,
+false
+],
+"dec-05": [
+false,
+false
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+false,
+true
+],
+"money-01": [
+false,
+false
+],
+"money-02": [
+false,
+false
+],
+"money-03": [
+false,
+false
+],
+"money-04": [
+false,
+false
+],
+"money-05": [
+false,
+true
+],
+"money-06": [
+false,
+false
+],
+"money-07": [
+false,
+false
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+false,
+false
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+false,
+false
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+false,
+false
+],
+"ctrl-07": [
+false,
+false
+],
+"ctrl-08": [
+false,
+false
+]
+},
+"raw.el-v3-daniel": {
+"date-01": [
+false,
+false
+],
+"date-02": [
+false,
+false
+],
+"date-03": [
+false,
+false
+],
+"date-04": [
+false,
+false
+],
+"date-05": [
+false,
+false
+],
+"date-06": [
+false,
+false
+],
+"date-07": [
+false,
+false
+],
+"date-08": [
+false,
+false
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+false,
+false
+],
+"zero-03": [
+false,
+false
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+false,
+false
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+false,
+false
+],
+"phone-06": [
+false,
+false
+],
+"id-01": [
+false,
+false
+],
+"id-02": [
+false,
+false
+],
+"id-03": [
+false,
+false
+],
+"id-04": [
+false,
+false
+],
+"id-05": [
+false,
+false
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+false,
+false
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+false,
+false
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+false,
+false
+],
+"dec-01": [
+false,
+false
+],
+"dec-02": [
+false,
+false
+],
+"dec-03": [
+false,
+false
+],
+"dec-04": [
+false,
+false
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+false,
+false
+],
+"money-01": [
+false,
+false
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+false,
+false
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+false,
+false
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+false,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+false,
+false
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+false,
+false
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+false,
+false
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+false,
+false
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"raw.google-chirp3-hd-charon": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+false,
+false
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+true,
+true
+],
+"id-02": [
+false,
+false
+],
+"id-03": [
+false,
+false
+],
+"id-04": [
+false,
+false
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+false,
+false
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+false,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+false,
+false
+],
+"money-01": [
+false,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+false,
+false
+],
+"money-04": [
+false,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+false,
+true
+],
+"money-07": [
+false,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+false,
+false
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+false,
+false
+],
+"ctrl-08": [
+false,
+false
+]
+},
+"raw.google-chirp3-hd-kore": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+false,
+false
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+false,
+false
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+true,
+true
+],
+"id-02": [
+false,
+false
+],
+"id-03": [
+false,
+false
+],
+"id-04": [
+false,
+false
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+false,
+false
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+false,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+false,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+false,
+false
+],
+"money-01": [
+false,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+false,
+false
+],
+"money-04": [
+false,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+false,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+false,
+false
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+false,
+false
+],
+"ctrl-08": [
+false,
+false
+]
+},
+"raw.google-standard-a": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+false,
+false
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+true,
+true
+],
+"id-02": [
+false,
+false
+],
+"id-03": [
+false,
+false
+],
+"id-04": [
+false,
+false
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+false,
+false
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+false,
+false
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+false,
+false
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+false,
+false
+],
+"ctrl-08": [
+false,
+false
+]
+},
+"raw.google-wavenet-e": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+false,
+false
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+true,
+true
+],
+"id-02": [
+false,
+false
+],
+"id-03": [
+false,
+false
+],
+"id-04": [
+false,
+false
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+false,
+false
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+false,
+false
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+false,
+false
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+false,
+false
+],
+"ctrl-08": [
+false,
+false
+]
+},
+"raw.piper-dfki-medium": {
+"date-01": [
+false,
+false
+],
+"date-02": [
+false,
+false
+],
+"date-03": [
+false,
+false
+],
+"date-04": [
+false,
+false
+],
+"date-05": [
+false,
+false
+],
+"date-06": [
+false,
+false
+],
+"date-07": [
+false,
+false
+],
+"date-08": [
+false,
+false
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+false,
+false
+],
+"id-02": [
+false,
+false
+],
+"id-03": [
+false,
+false
+],
+"id-04": [
+false,
+false
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+false,
+false
+],
+"time-04": [
+false,
+false
+],
+"time-05": [
+false,
+false
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+false,
+false
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+false,
+false
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+false,
+false
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+false,
+false
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+false,
+false
+],
+"ord-02": [
+false,
+false
+],
+"ord-03": [
+false,
+false
+],
+"ord-04": [
+false,
+false
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+false,
+false
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+false,
+false
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"raw-norm-on.el-flash-v2-5-daniel": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+true,
+true
+],
+"id-02": [
+false,
+false
+],
+"id-03": [
+true,
+true
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+false,
+false
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+false,
+false
+],
+"time-08": [
+false,
+false
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+true,
+true
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+true,
+true
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"spoken.cartesia-sonic-3-kerem": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+true,
+true
+],
+"id-02": [
+true,
+true
+],
+"id-03": [
+true,
+true
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+true,
+true
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+true,
+true
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"spoken.el-flash-v2-5-daniel": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+true,
+true
+],
+"id-02": [
+true,
+true
+],
+"id-03": [
+true,
+true
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+true,
+true
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+true,
+true
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"spoken.google-chirp3-hd-charon": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+true,
+true
+],
+"id-02": [
+true,
+true
+],
+"id-03": [
+true,
+true
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+true,
+true
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+true,
+true
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"spoken.google-chirp3-hd-kore": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+true,
+true
+],
+"id-02": [
+true,
+true
+],
+"id-03": [
+true,
+true
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+true,
+true
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+true,
+true
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"spoken.google-standard-a": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+true,
+true
+],
+"id-02": [
+true,
+true
+],
+"id-03": [
+true,
+true
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+true,
+true
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+true,
+true
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"spoken.google-wavenet-e": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+true,
+true
+],
+"id-02": [
+true,
+true
+],
+"id-03": [
+true,
+true
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+true,
+true
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+true,
+true
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"spoken.piper-dfki-medium": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+true,
+true
+],
+"id-02": [
+true,
+true
+],
+"id-03": [
+true,
+true
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+true,
+true
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+true,
+true
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"trnorm-js-0.1.3.google-chirp3-hd-charon": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+false,
+false
+],
+"id-02": [
+true,
+true
+],
+"id-03": [
+false,
+false
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+true,
+true
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+true,
+true
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"trnorm-js-0.1.3.google-chirp3-hd-kore": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+false,
+false
+],
+"id-02": [
+true,
+true
+],
+"id-03": [
+false,
+false
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+true,
+true
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+true,
+true
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"trnorm-js-0.1.3.google-standard-a": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+false,
+false
+],
+"id-02": [
+true,
+true
+],
+"id-03": [
+false,
+false
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+true,
+true
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+true,
+true
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"trnorm-js-0.1.3.google-wavenet-e": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+false,
+false
+],
+"id-02": [
+true,
+true
+],
+"id-03": [
+false,
+false
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+true,
+true
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+true,
+true
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"trnorm-js-0.1.3.piper-dfki-medium": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+false,
+false
+],
+"id-02": [
+true,
+true
+],
+"id-03": [
+false,
+false
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+true,
+true
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+true,
+true
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"turkce-normalize-0.1.15.cartesia-sonic-3-kerem": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+true,
+true
+],
+"id-02": [
+true,
+true
+],
+"id-03": [
+true,
+true
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+true,
+true
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+true,
+true
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"turkce-normalize-0.1.15.google-chirp3-hd-charon": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+false,
+false
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+true,
+true
+],
+"id-02": [
+false,
+false
+],
+"id-03": [
+true,
+true
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+true,
+true
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+true,
+true
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"turkce-normalize-0.1.15.google-chirp3-hd-kore": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+false,
+false
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+false,
+false
+],
+"id-01": [
+true,
+true
+],
+"id-02": [
+true,
+true
+],
+"id-03": [
+true,
+true
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+true,
+true
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+true,
+true
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"turkce-normalize-0.1.15.google-standard-a": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+true,
+true
+],
+"id-02": [
+true,
+true
+],
+"id-03": [
+true,
+true
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+true,
+true
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+true,
+true
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"turkce-normalize-0.1.15.google-wavenet-e": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+true,
+true
+],
+"id-02": [
+true,
+true
+],
+"id-03": [
+true,
+true
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+true,
+true
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+true,
+true
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+},
+"turkce-normalize-0.1.15.piper-dfki-medium": {
+"date-01": [
+true,
+true
+],
+"date-02": [
+true,
+true
+],
+"date-03": [
+true,
+true
+],
+"date-04": [
+true,
+true
+],
+"date-05": [
+true,
+true
+],
+"date-06": [
+true,
+true
+],
+"date-07": [
+true,
+true
+],
+"date-08": [
+true,
+true
+],
+"zero-01": [
+true,
+true
+],
+"zero-02": [
+true,
+true
+],
+"zero-03": [
+true,
+true
+],
+"zero-04": [
+true,
+true
+],
+"zero-05": [
+true,
+true
+],
+"zero-06": [
+true,
+true
+],
+"phone-01": [
+true,
+true
+],
+"phone-02": [
+true,
+true
+],
+"phone-03": [
+true,
+true
+],
+"phone-04": [
+true,
+true
+],
+"phone-05": [
+true,
+true
+],
+"phone-06": [
+true,
+true
+],
+"id-01": [
+true,
+true
+],
+"id-02": [
+true,
+true
+],
+"id-03": [
+true,
+true
+],
+"id-04": [
+true,
+true
+],
+"id-05": [
+true,
+true
+],
+"time-01": [
+true,
+true
+],
+"time-02": [
+true,
+true
+],
+"time-03": [
+true,
+true
+],
+"time-04": [
+true,
+true
+],
+"time-05": [
+true,
+true
+],
+"time-06": [
+true,
+true
+],
+"time-07": [
+true,
+true
+],
+"time-08": [
+true,
+true
+],
+"dec-01": [
+true,
+true
+],
+"dec-02": [
+true,
+true
+],
+"dec-03": [
+true,
+true
+],
+"dec-04": [
+true,
+true
+],
+"dec-05": [
+true,
+true
+],
+"dec-06": [
+true,
+true
+],
+"dec-07": [
+true,
+true
+],
+"money-01": [
+true,
+true
+],
+"money-02": [
+true,
+true
+],
+"money-03": [
+true,
+true
+],
+"money-04": [
+true,
+true
+],
+"money-05": [
+true,
+true
+],
+"money-06": [
+true,
+true
+],
+"money-07": [
+true,
+true
+],
+"money-08": [
+true,
+true
+],
+"ord-01": [
+true,
+true
+],
+"ord-02": [
+true,
+true
+],
+"ord-03": [
+true,
+true
+],
+"ord-04": [
+true,
+true
+],
+"ord-05": [
+true,
+true
+],
+"sym-01": [
+true,
+true
+],
+"sym-02": [
+true,
+true
+],
+"sym-03": [
+true,
+true
+],
+"sym-04": [
+true,
+true
+],
+"sym-05": [
+true,
+true
+],
+"sym-06": [
+true,
+true
+],
+"ctrl-01": [
+true,
+true
+],
+"ctrl-02": [
+true,
+true
+],
+"ctrl-03": [
+true,
+true
+],
+"ctrl-04": [
+true,
+true
+],
+"ctrl-05": [
+true,
+true
+],
+"ctrl-06": [
+true,
+true
+],
+"ctrl-07": [
+true,
+true
+],
+"ctrl-08": [
+true,
+true
+]
+}
+}
