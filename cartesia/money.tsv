@@ -1,0 +1,13 @@
+id	tag	text
+m01	comma-decimal	Toplam tutar 249,90 lira.
+m02	dot-decimal	Toplam tutar 249.90 lira.
+m03	symbol	Toplam tutar ₺249,90.
+m04	tl	Toplam tutar 249,90 TL.
+m05	small	Toplam tutar 12,50 TL.
+m06	thousands	Toplam tutar 1.250,75 lira.
+m07	zero	Toplam tutar 0,99 lira.
+m08	one-decimal	Paketin ağırlığı 3,5 kilo.
+m09	percent	Faiz oranı %3,5 oldu.
+m10	lira-kurus	Toplam tutar 249 lira 90 kuruş.
+m11	integer	Toplam tutar 249 lira.
+m12	written	Toplam tutar iki yüz kırk dokuz lira doksan kuruş.

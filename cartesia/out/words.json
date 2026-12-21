@@ -1,0 +1,3737 @@
+[
+{
+"mode": "default",
+"id": "s01",
+"i": 0,
+"tag": "plain",
+"word": "Yarın",
+"start_err": -0.020137721238938054,
+"end_err": -0.004795353628318594
+},
+{
+"mode": "default",
+"id": "s01",
+"i": 1,
+"tag": "plain",
+"word": "sabah",
+"start_err": -0.06520851734513275,
+"end_err": 0.0027382177876106306
+},
+{
+"mode": "default",
+"id": "s01",
+"i": 2,
+"tag": "plain",
+"word": "erkenden",
+"start_err": -0.037537224690265436,
+"end_err": 0.02095639557522122
+},
+{
+"mode": "default",
+"id": "s01",
+"i": 3,
+"tag": "plain",
+"word": "yola",
+"start_err": 0.0008186743362832427,
+"end_err": 0.020818883185840686
+},
+{
+"mode": "default",
+"id": "s01",
+"i": 4,
+"tag": "plain",
+"word": "çıkmamız",
+"start_err": -0.01945655929203549,
+"end_err": 0.046845737168141444
+},
+{
+"mode": "default",
+"id": "s01",
+"i": 5,
+"tag": "plain",
+"word": "gerekiyor.",
+"start_err": -0.013567426548672712,
+"end_err": 0.06972160619468992
+},
+{
+"mode": "default",
+"id": "s02",
+"i": 0,
+"tag": "plain",
+"word": "Bu",
+"start_err": -0.031372787168141625,
+"end_err": 0.0630137491150442
+},
+{
+"mode": "default",
+"id": "s02",
+"i": 1,
+"tag": "plain",
+"word": "akşam",
+"start_err": -0.01753713584070793,
+"end_err": 0.010134216814159158
+},
+{
+"mode": "default",
+"id": "s02",
+"i": 2,
+"tag": "plain",
+"word": "annemlere",
+"start_err": -0.07041666814159298,
+"end_err": 0.006707907079645858
+},
+{
+"mode": "default",
+"id": "s02",
+"i": 3,
+"tag": "plain",
+"word": "yemeğe",
+"start_err": -0.0335675353982301,
+"end_err": -0.01671841150442499
+},
+{
+"mode": "default",
+"id": "s02",
+"i": 4,
+"tag": "plain",
+"word": "gideceğiz.",
+"start_err": -0.05699385398230117,
+"end_err": 0.024788542477875986
+},
+{
+"mode": "default",
+"id": "s03",
+"i": 0,
+"tag": "plain",
+"word": "Kargonuz",
+"start_err": 0.007403268260869553,
+"end_err": 0.06326492695652175
+},
+{
+"mode": "default",
+"id": "s03",
+"i": 1,
+"tag": "plain",
+"word": "bugün",
+"start_err": 0.022882318260869616,
+"end_err": 0.022208934782608658
+},
+{
+"mode": "default",
+"id": "s03",
+"i": 2,
+"tag": "plain",
+"word": "öğleden",
+"start_err": -0.018173673913043586,
+"end_err": -0.0006752434782608674
+},
+{
+"mode": "default",
+"id": "s03",
+"i": 3,
+"tag": "plain",
+"word": "sonra",
+"start_err": -0.04105785217391311,
+"end_err": 0.0356685043478262
+},
+{
+"mode": "default",
+"id": "s03",
+"i": 4,
+"tag": "plain",
+"word": "teslim",
+"start_err": -0.0047141043478260425,
+"end_err": 0.012784426086956291
+},
+{
+"mode": "default",
+"id": "s03",
+"i": 5,
+"tag": "plain",
+"word": "edilecek.",
+"start_err": -0.007406878260869609,
+"end_err": 0.10095202173913043
+},
+{
+"mode": "default",
+"id": "s04",
+"i": 0,
+"tag": "plain",
+"word": "Lütfen",
+"start_err": 0.020700398816568016,
+"end_err": 0.020241257692307668
+},
+{
+"mode": "default",
+"id": "s04",
+"i": 1,
+"tag": "plain",
+"word": "hattan",
+"start_err": -0.02903848727810654,
+"end_err": -0.01575776467455625
+},
+{
+"mode": "default",
+"id": "s04",
+"i": 2,
+"tag": "plain",
+"word": "ayrılmayın,",
+"start_err": -0.05587758715976332,
+"end_err": 0.06640331301775149
+},
+{
+"mode": "default",
+"id": "s04",
+"i": 3,
+"tag": "plain",
+"word": "sizi",
+"start_err": -0.06531533431952674,
+"end_err": 0.028205053254438006
+},
+{
+"mode": "default",
+"id": "s04",
+"i": 4,
+"tag": "plain",
+"word": "bir",
+"start_err": -0.011914769230769284,
+"end_err": 0.007045463313609446
+},
+{
+"mode": "default",
+"id": "s04",
+"i": 5,
+"tag": "plain",
+"word": "temsilciye",
+"start_err": -0.0330743591715974,
+"end_err": 0.059986837278106275
+},
+{
+"mode": "default",
+"id": "s04",
+"i": 6,
+"tag": "plain",
+"word": "bağlıyorum.",
+"start_err": -0.0001928964497044383,
+"end_err": 0.029208233727810562
+},
+{
+"mode": "default",
+"id": "s05",
+"i": 0,
+"tag": "plain",
+"word": "Hesabınızda",
+"start_err": -0.03835171402985077,
+"end_err": 0.013405394179104357
+},
+{
+"mode": "default",
+"id": "s05",
+"i": 1,
+"tag": "plain",
+"word": "son",
+"start_err": -0.06699759089552249,
+"end_err": 0.08803421641791043
+},
+{
+"mode": "default",
+"id": "s05",
+"i": 2,
+"tag": "plain",
+"word": "bir",
+"start_err": 0.02773197761194024,
+"end_err": 7.399999999879725e-06
+},
+{
+"mode": "default",
+"id": "s05",
+"i": 3,
+"tag": "plain",
+"word": "ayda",
+"start_err": -0.06029483880597031,
+"end_err": 0.0002395373134327361
+},
+{
+"mode": "default",
+"id": "s05",
+"i": 4,
+"tag": "plain",
+"word": "üç",
+"start_err": -0.06006270149253723,
+"end_err": 0.056153067164179005
+},
+{
+"mode": "default",
+"id": "s05",
+"i": 5,
+"tag": "plain",
+"word": "işlem",
+"start_err": -0.024249917910447838,
+"end_err": 0.050379134328358166
+},
+{
+"mode": "default",
+"id": "s05",
+"i": 6,
+"tag": "plain",
+"word": "görünüyor.",
+"start_err": -0.009923104477612021,
+"end_err": 0.10513927761193997
+},
+{
+"mode": "default",
+"id": "s06",
+"i": 0,
+"tag": "long-word",
+"word": "Bu",
+"start_err": 0.029479908853503184,
+"end_err": 0.09297690407643314
+},
+{
+"mode": "default",
+"id": "s06",
+"i": 1,
+"tag": "long-word",
+"word": "belgeleri",
+"start_err": 0.03263414929936309,
+"end_err": 0.023559744267515947
+},
+{
+"mode": "default",
+"id": "s06",
+"i": 2,
+"tag": "long-word",
+"word": "çalıştırılamayacaklarından",
+"start_err": -0.016668758917197435,
+"end_err": 0.061313595541401256
+},
+{
+"mode": "default",
+"id": "s06",
+"i": 3,
+"tag": "long-word",
+"word": "dolayı",
+"start_err": 0.021085092356687873,
+"end_err": 0.0382392216560512
+},
+{
+"mode": "default",
+"id": "s06",
+"i": 4,
+"tag": "long-word",
+"word": "geri",
+"start_err": -0.02210353312101887,
+"end_err": 0.018222254140127347
+},
+{
+"mode": "default",
+"id": "s06",
+"i": 5,
+"tag": "long-word",
+"word": "gönderdik.",
+"start_err": -0.022006249044586035,
+"end_err": 0.08506775796178356
+},
+{
+"mode": "default",
+"id": "s07",
+"i": 0,
+"tag": "long-word",
+"word": "Afyonkarahisarlılaştıramadıklarımızdan",
+"start_err": -0.00961904360946747,
+"end_err": -0.020434204142012025
+},
+{
+"mode": "default",
+"id": "s07",
+"i": 1,
+"tag": "long-word",
+"word": "mısınız",
+"start_err": -0.06055402662721887,
+"end_err": 0.06740639349112376
+},
+{
+"mode": "default",
+"id": "s07",
+"i": 2,
+"tag": "long-word",
+"word": "diye",
+"start_err": 0.027286571005916915,
+"end_err": 0.021606981065088515
+},
+{
+"mode": "default",
+"id": "s07",
+"i": 3,
+"tag": "long-word",
+"word": "sordu.",
+"start_err": -0.038572752662721754,
+"end_err": 0.10028795621301789
+},
+{
+"mode": "default",
+"id": "s08",
+"i": 0,
+"tag": "long-word",
+"word": "Gözlemlenebilirliğin",
+"start_err": -0.013932590000000009,
+"end_err": -0.009298666666666788
+},
+{
+"mode": "default",
+"id": "s08",
+"i": 1,
+"tag": "long-word",
+"word": "artırılması",
+"start_err": -0.05883543333333341,
+"end_err": 0.006175133333333083
+},
+{
+"mode": "default",
+"id": "s08",
+"i": 2,
+"tag": "long-word",
+"word": "için",
+"start_err": -0.05419736666666686,
+"end_err": -0.03871953333333367
+},
+{
+"mode": "default",
+"id": "s08",
+"i": 3,
+"tag": "long-word",
+"word": "yeni",
+"start_err": -0.11921620000000033,
+"end_err": 0.029389966666666822
+},
+{
+"mode": "default",
+"id": "s08",
+"i": 4,
+"tag": "long-word",
+"word": "bir",
+"start_err": -0.010858366666666619,
+"end_err": -0.003119600000000222
+},
+{
+"mode": "default",
+"id": "s08",
+"i": 5,
+"tag": "long-word",
+"word": "panel",
+"start_err": -0.04336793333333322,
+"end_err": -0.04646666666666688
+},
+{
+"mode": "default",
+"id": "s08",
+"i": 6,
+"tag": "long-word",
+"word": "kurduk.",
+"start_err": -0.08671500000000032,
+"end_err": 0.040217333333333105
+},
+{
+"mode": "default",
+"id": "s09",
+"i": 0,
+"tag": "long-word",
+"word": "Sorumluluklarınızı",
+"start_err": -0.057737084262295096,
+"end_err": 0.025609183606557284
+},
+{
+"mode": "default",
+"id": "s09",
+"i": 1,
+"tag": "long-word",
+"word": "yerine",
+"start_err": -0.014741226229508242,
+"end_err": 0.01570622459016402
+},
+{
+"mode": "default",
+"id": "s09",
+"i": 2,
+"tag": "long-word",
+"word": "getirebildiğinizi",
+"start_err": -0.044819390163934436,
+"end_err": 0.038526937704917996
+},
+{
+"mode": "default",
+"id": "s09",
+"i": 3,
+"tag": "long-word",
+"word": "düşünüyorum.",
+"start_err": 0.018351732786885178,
+"end_err": 0.02950591475409814
+},
+{
+"mode": "default",
+"id": "s10",
+"i": 0,
+"tag": "long-word",
+"word": "Kullanıcılarımızın",
+"start_err": -0.0074197362130177524,
+"end_err": 0.006042282840236668
+},
+{
+"mode": "default",
+"id": "s10",
+"i": 1,
+"tag": "long-word",
+"word": "çoğu",
+"start_err": -0.07419736213017758,
+"end_err": 0.04570301420118339
+},
+{
+"mode": "default",
+"id": "s10",
+"i": 2,
+"tag": "long-word",
+"word": "güncellemeleri",
+"start_err": -0.014476719526627324,
+"end_err": -0.0044951130177515175
+},
+{
+"mode": "default",
+"id": "s10",
+"i": 3,
+"tag": "long-word",
+"word": "ertelemeyi",
+"start_err": -0.08473475798816588,
+"end_err": 0.02206627218934898
+},
+{
+"mode": "default",
+"id": "s10",
+"i": 4,
+"tag": "long-word",
+"word": "tercih",
+"start_err": -0.018053550295857868,
+"end_err": -0.03225247514792917
+},
+{
+"mode": "default",
+"id": "s10",
+"i": 5,
+"tag": "long-word",
+"word": "ediyor.",
+"start_err": -0.052312386390532595,
+"end_err": 0.06932805621301785
+},
+{
+"mode": "default",
+"id": "s11",
+"i": 0,
+"tag": "apostrophe",
+"word": "İstanbul'a",
+"start_err": -0.04410679905660375,
+"end_err": 0.014012905660377495
+},
+{
+"mode": "default",
+"id": "s11",
+"i": 1,
+"tag": "apostrophe",
+"word": "cuma",
+"start_err": -0.04644699999999968,
+"end_err": 0.06629268301886793
+},
+{
+"mode": "default",
+"id": "s11",
+"i": 2,
+"tag": "apostrophe",
+"word": "günü",
+"start_err": -0.05462712830188665,
+"end_err": 0.0008660566037737016
+},
+{
+"mode": "default",
+"id": "s11",
+"i": 3,
+"tag": "apostrophe",
+"word": "varacağız.",
+"start_err": -0.01928724528301884,
+"end_err": 0.06511920754717027
+},
+{
+"mode": "default",
+"id": "s12",
+"i": 0,
+"tag": "apostrophe",
+"word": "Ankara'dan",
+"start_err": -0.04504564475409836,
+"end_err": 0.02802831721311483
+},
+{
+"mode": "default",
+"id": "s12",
+"i": 1,
+"tag": "apostrophe",
+"word": "gelen",
+"start_err": -0.012322092622950809,
+"end_err": 0.02421494836065574
+},
+{
+"mode": "default",
+"id": "s12",
+"i": 2,
+"tag": "apostrophe",
+"word": "tren",
+"start_err": -0.016135461475409896,
+"end_err": 0.062146224590163834
+},
+{
+"mode": "default",
+"id": "s12",
+"i": 3,
+"tag": "apostrophe",
+"word": "yarım",
+"start_err": 0.004409080327868686,
+"end_err": 0.014681426229508299
+},
+{
+"mode": "default",
+"id": "s12",
+"i": 4,
+"tag": "apostrophe",
+"word": "saat",
+"start_err": -0.04584418852459016,
+"end_err": 0.03243754754098349
+},
+{
+"mode": "default",
+"id": "s12",
+"i": 5,
+"tag": "apostrophe",
+"word": "gecikti.",
+"start_err": -0.007912862295082146,
+"end_err": 0.11020673442622941
+},
+{
+"mode": "default",
+"id": "s13",
+"i": 0,
+"tag": "apostrophe",
+"word": "Ayşe'nin",
+"start_err": -0.054982503793103446,
+"end_err": 0.04429589655172417
+},
+{
+"mode": "default",
+"id": "s13",
+"i": 1,
+"tag": "apostrophe",
+"word": "dosyasını",
+"start_err": 0.003726931034482739,
+"end_err": -0.018701555172413786
+},
+{
+"mode": "default",
+"id": "s13",
+"i": 2,
+"tag": "apostrophe",
+"word": "Mehmet'e",
+"start_err": -0.03898603793103461,
+"end_err": -0.018173979310344812
+},
+{
+"mode": "default",
+"id": "s13",
+"i": 3,
+"tag": "apostrophe",
+"word": "ilettim.",
+"start_err": -0.03845846206896564,
+"end_err": 0.04534004827586191
+},
+{
+"mode": "default",
+"id": "s14",
+"i": 0,
+"tag": "apostrophe",
+"word": "Türkiye'de",
+"start_err": -0.0033750759405940522,
+"end_err": 0.04336646732673266
+},
+{
+"mode": "default",
+"id": "s14",
+"i": 1,
+"tag": "apostrophe",
+"word": "bu",
+"start_err": 0.002903596039603884,
+"end_err": 0.019609159108910923
+},
+{
+"mode": "default",
+"id": "s14",
+"i": 2,
+"tag": "apostrophe",
+"word": "hizmet",
+"start_err": -0.020853712178217743,
+"end_err": 0.03293957623762389
+},
+{
+"mode": "default",
+"id": "s14",
+"i": 3,
+"tag": "apostrophe",
+"word": "henüz",
+"start_err": 0.012708140594059447,
+"end_err": 0.008107541584158273
+},
+{
+"mode": "default",
+"id": "s14",
+"i": 4,
+"tag": "apostrophe",
+"word": "yok.",
+"start_err": -0.03235532970297039,
+"end_err": 0.1058897138613859
+},
+{
+"mode": "default",
+"id": "s15",
+"i": 0,
+"tag": "apostrophe",
+"word": "Google'ın",
+"start_err": -0.012789666521739143,
+"end_err": -0.003373604347826187
+},
+{
+"mode": "default",
+"id": "s15",
+"i": 1,
+"tag": "apostrophe",
+"word": "yeni",
+"start_err": -0.0639483326086957,
+"end_err": -0.013472967391304436
+},
+{
+"mode": "default",
+"id": "s15",
+"i": 2,
+"tag": "apostrophe",
+"word": "modeli",
+"start_err": -0.05385611956521752,
+"end_err": 0.04103786304347801
+},
+{
+"mode": "default",
+"id": "s15",
+"i": 3,
+"tag": "apostrophe",
+"word": "dün",
+"start_err": 0.0006547108695649229,
+"end_err": -0.021558197826087033
+},
+{
+"mode": "default",
+"id": "s15",
+"i": 4,
+"tag": "apostrophe",
+"word": "çıktı.",
+"start_err": -0.08213292608695677,
+"end_err": 0.0854492804347824
+},
+{
+"mode": "default",
+"id": "s16",
+"i": 0,
+"tag": "dotted-i",
+"word": "İzmir'deki",
+"start_err": -0.025940164864864862,
+"end_err": 0.029283584954954978
+},
+{
+"mode": "default",
+"id": "s16",
+"i": 1,
+"tag": "dotted-i",
+"word": "ofis",
+"start_err": -0.030963036666666666,
+"end_err": 0.04685433126126126
+},
+{
+"mode": "default",
+"id": "s16",
+"i": 2,
+"tag": "dotted-i",
+"word": "İkinci",
+"start_err": -0.01339229036036027,
+"end_err": 0.030536138738738616
+},
+{
+"mode": "default",
+"id": "s16",
+"i": 3,
+"tag": "dotted-i",
+"word": "Cadde",
+"start_err": -0.009628275675675813,
+"end_err": 0.034300223423423315
+},
+{
+"mode": "default",
+"id": "s16",
+"i": 4,
+"tag": "dotted-i",
+"word": "üzerinde.",
+"start_err": -0.025946398198198217,
+"end_err": 0.12048394324324319
+},
+{
+"mode": "default",
+"id": "s17",
+"i": 0,
+"tag": "dotted-i",
+"word": "Işıklar",
+"start_err": 0.014455081639344225,
+"end_err": 0.01343020327868849
+},
+{
+"mode": "default",
+"id": "s17",
+"i": 1,
+"tag": "dotted-i",
+"word": "yanınca",
+"start_err": -0.047095411475409854,
+"end_err": 0.03867010000000004
+},
+{
+"mode": "default",
+"id": "s17",
+"i": 2,
+"tag": "dotted-i",
+"word": "ılık",
+"start_err": -0.06220592459016405,
+"end_err": 0.065816631147541
+},
+{
+"mode": "default",
+"id": "s17",
+"i": 3,
+"tag": "dotted-i",
+"word": "bir",
+"start_err": 0.025466221311475357,
+"end_err": -0.0027053081967212123
+},
+{
+"mode": "default",
+"id": "s17",
+"i": 4,
+"tag": "dotted-i",
+"word": "rüzgâr",
+"start_err": -0.02288051311475403,
+"end_err": -0.036084391803278715
+},
+{
+"mode": "default",
+"id": "s17",
+"i": 5,
+"tag": "dotted-i",
+"word": "esti.",
+"start_err": -0.09661000655737717,
+"end_err": 0.12099142950819664
+},
+{
+"mode": "default",
+"id": "s18",
+"i": 0,
+"tag": "dotted-i",
+"word": "İnsanlar",
+"start_err": -0.034584026170212764,
+"end_err": 0.015143364893617006
+},
+{
+"mode": "default",
+"id": "s18",
+"i": 1,
+"tag": "dotted-i",
+"word": "ilk",
+"start_err": -0.06588057127659575,
+"end_err": 0.04478307446808516
+},
+{
+"mode": "default",
+"id": "s18",
+"i": 2,
+"tag": "dotted-i",
+"word": "başta",
+"start_err": 0.004271106382978784,
+"end_err": -0.011377186170212772
+},
+{
+"mode": "default",
+"id": "s18",
+"i": 3,
+"tag": "dotted-i",
+"word": "itiraz",
+"start_err": -0.09240112234042552,
+"end_err": 0.02764624893617018
+},
+{
+"mode": "default",
+"id": "s18",
+"i": 4,
+"tag": "dotted-i",
+"word": "etti.",
+"start_err": -0.03312170319148944,
+"end_err": 0.10125372021276591
+},
+{
+"mode": "default",
+"id": "s19",
+"i": 0,
+"tag": "number",
+"word": "Toplantı",
+"start_err": -0.0032844934343434218,
+"end_err": 0.03892839595959596
+},
+{
+"mode": "default",
+"id": "s19",
+"i": 2,
+"tag": "number",
+"word": "başlayacak.",
+"start_err": 0.015465733333333453,
+"end_err": 0.06987412929292947
+},
+{
+"mode": "default",
+"id": "s20",
+"i": 0,
+"tag": "number",
+"word": "Siparişinizin",
+"start_err": -0.0512612557377049,
+"end_err": 0.021063746994535615
+},
+{
+"mode": "default",
+"id": "s20",
+"i": 1,
+"tag": "number",
+"word": "tutarı",
+"start_err": -0.019031881420765062,
+"end_err": 0.08450656284153024
+},
+{
+"mode": "default",
+"id": "s20",
+"i": 3,
+"tag": "number",
+"word": "lira.",
+"start_err": 0.03299279890710416,
+"end_err": 0.08019425683060133
+},
+{
+"mode": "default",
+"id": "s21",
+"i": 0,
+"tag": "number",
+"word": "Takım",
+"start_err": 0.019049714615384628,
+"end_err": 0.05819379019230775
+},
+{
+"mode": "default",
+"id": "s21",
+"i": 1,
+"tag": "number",
+"word": "bu",
+"start_err": 0.038099439230769305,
+"end_err": 0.039736256346153964
+},
+{
+"mode": "default",
+"id": "s21",
+"i": 2,
+"tag": "number",
+"word": "sezon",
+"start_err": -0.020546796538461476,
+"end_err": 0.034077199038461625
+},
+{
+"mode": "default",
+"id": "s21",
+"i": 4,
+"tag": "number",
+"word": "Lig'e",
+"start_err": -0.02099922211538452,
+"end_err": 0.06131111923076915
+},
+{
+"mode": "default",
+"id": "s21",
+"i": 5,
+"tag": "number",
+"word": "düştü.",
+"start_err": 0.021122417307692265,
+"end_err": 0.029306552884615478
+},
+{
+"mode": "default",
+"id": "s22",
+"i": 0,
+"tag": "number",
+"word": "Randevunuz",
+"start_err": 0.0016728360810810763,
+"end_err": 0.005850748783783777
+},
+{
+"mode": "default",
+"id": "s22",
+"i": 2,
+"tag": "number",
+"word": "Mart",
+"start_err": -0.042686442567567484,
+"end_err": 0.04600712972972976
+},
+{
+"mode": "default",
+"id": "s22",
+"i": 4,
+"tag": "number",
+"word": "tarihinde.",
+"start_err": -0.04939441689189206,
+"end_err": 0.0648161918918917
+},
+{
+"mode": "default",
+"id": "s23",
+"i": 0,
+"tag": "number",
+"word": "Lütfen",
+"start_err": 0.025522988778625966,
+"end_err": -0.005380473816793907
+},
+{
+"mode": "default",
+"id": "s23",
+"i": 5,
+"tag": "number",
+"word": "numarasını",
+"start_err": 0.014382726717557581,
+"end_err": 0.0445116030534356
+},
+{
+"mode": "default",
+"id": "s23",
+"i": 6,
+"tag": "number",
+"word": "arayın.",
+"start_err": 0.024482022900763845,
+"end_err": 0.06914760076335913
+},
+{
+"mode": "default",
+"id": "s24",
+"i": 0,
+"tag": "number",
+"word": "Fiyatlar",
+"start_err": 0.03567880459893047,
+"end_err": 0.09006668181818189
+},
+{
+"mode": "default",
+"id": "s24",
+"i": 1,
+"tag": "number",
+"word": "yüzde",
+"start_err": -0.038325547005347516,
+"end_err": -0.016553777540107006
+},
+{
+"mode": "default",
+"id": "s24",
+"i": 3,
+"tag": "number",
+"word": "arttı,",
+"start_err": -0.05198305347593579,
+"end_err": 0.1060456791443849
+},
+{
+"mode": "default",
+"id": "s24",
+"i": 4,
+"tag": "number",
+"word": "yani",
+"start_err": -0.01150202139037404,
+"end_err": 0.014905319786096438
+},
+{
+"mode": "default",
+"id": "s24",
+"i": 6,
+"tag": "number",
+"word": "daha",
+"start_err": 0.02136338502673807,
+"end_err": 0.041562209625668256
+},
+{
+"mode": "default",
+"id": "s24",
+"i": 7,
+"tag": "number",
+"word": "pahalı.",
+"start_err": -0.01878471550802141,
+"end_err": 0.10058590855614957
+},
+{
+"mode": "default",
+"id": "s25",
+"i": 0,
+"tag": "number",
+"word": "Bu",
+"start_err": 0.0020994818181818697,
+"end_err": 0.05029738000000006
+},
+{
+"mode": "default",
+"id": "s25",
+"i": 1,
+"tag": "number",
+"word": "yıl",
+"start_err": -0.0098645518181818,
+"end_err": 0.09743707727272721
+},
+{
+"mode": "default",
+"id": "s25",
+"i": 3,
+"tag": "number",
+"word": "başvuru",
+"start_err": 0.004540577272727164,
+"end_err": 0.0013662545454544706
+},
+{
+"mode": "default",
+"id": "s25",
+"i": 4,
+"tag": "number",
+"word": "aldık.",
+"start_err": -0.058795677272727165,
+"end_err": 0.12942171818181825
+},
+{
+"mode": "default",
+"id": "s26",
+"i": 0,
+"tag": "abbrev",
+"word": "Dr.",
+"start_err": 0.010795466315789471,
+"end_err": 0.008558743684210501
+},
+{
+"mode": "default",
+"id": "s26",
+"i": 1,
+"tag": "abbrev",
+"word": "Yılmaz",
+"start_err": -0.051934677368421056,
+"end_err": 0.05887287368421046
+},
+{
+"mode": "default",
+"id": "s26",
+"i": 2,
+"tag": "abbrev",
+"word": "sizi",
+"start_err": -0.0016205473684210991,
+"end_err": 0.06457868947368406
+},
+{
+"mode": "default",
+"id": "s26",
+"i": 3,
+"tag": "abbrev",
+"word": "bekliyor.",
+"start_err": 0.024249742105262984,
+"end_err": 0.08067489473684186
+},
+{
+"mode": "default",
+"id": "s27",
+"i": 0,
+"tag": "abbrev",
+"word": "TBMM",
+"start_err": 0.027862567777777777,
+"end_err": 0.03714089222222228
+},
+{
+"mode": "default",
+"id": "s27",
+"i": 1,
+"tag": "abbrev",
+"word": "bugün",
+"start_err": 0.007727935555555621,
+"end_err": -0.0015641611111111287
+},
+{
+"mode": "default",
+"id": "s27",
+"i": 2,
+"tag": "abbrev",
+"word": "toplanmayacak.",
+"start_err": -0.04181277222222224,
+"end_err": 0.06963052777777778
+},
+{
+"mode": "default",
+"id": "s28",
+"i": 0,
+"tag": "abbrev",
+"word": "Paketiniz",
+"start_err": -0.01857595333333334,
+"end_err": 0.013932054999999943
+},
+{
+"mode": "default",
+"id": "s28",
+"i": 1,
+"tag": "abbrev",
+"word": "PTT",
+"start_err": -0.06656377833333338,
+"end_err": 0.0913319583333333
+},
+{
+"mode": "default",
+"id": "s28",
+"i": 2,
+"tag": "abbrev",
+"word": "şubesinde",
+"start_err": -0.06965970833333324,
+"end_err": 0.0247681500000001
+},
+{
+"mode": "default",
+"id": "s28",
+"i": 3,
+"tag": "abbrev",
+"word": "bekliyor.",
+"start_err": -0.015479766666666617,
+"end_err": 0.34675144999999974
+},
+{
+"mode": "default",
+"id": "s29",
+"i": 0,
+"tag": "abbrev",
+"word": "Prof.",
+"start_err": 0.01547997,
+"end_err": 0.09036836909909912
+},
+{
+"mode": "default",
+"id": "s29",
+"i": 1,
+"tag": "abbrev",
+"word": "Dr.",
+"start_err": 0.021752318918918823,
+"end_err": -0.0008412891891891316
+},
+{
+"mode": "default",
+"id": "s29",
+"i": 2,
+"tag": "abbrev",
+"word": "Kaya",
+"start_err": -0.061087910810810886,
+"end_err": 0.06777162432432426
+},
+{
+"mode": "default",
+"id": "s29",
+"i": 3,
+"tag": "abbrev",
+"word": "derse",
+"start_err": 0.007525002702702732,
+"end_err": 0.005013501801801823
+},
+{
+"mode": "default",
+"id": "s29",
+"i": 4,
+"tag": "abbrev",
+"word": "girmedi.",
+"start_err": -0.05523311981981971,
+"end_err": 0.06483952882882882
+},
+{
+"mode": "default",
+"id": "s30",
+"i": 0,
+"tag": "question",
+"word": "Siparişinizi",
+"start_err": -0.07405333324324324,
+"end_err": 0.03555904054054049
+},
+{
+"mode": "default",
+"id": "s30",
+"i": 1,
+"tag": "question",
+"word": "iptal",
+"start_err": -0.004605373873873941,
+"end_err": 0.019240918018017972
+},
+{
+"mode": "default",
+"id": "s30",
+"i": 2,
+"tag": "question",
+"word": "etmek",
+"start_err": -0.020923496396396457,
+"end_err": 0.016729417117117285
+},
+{
+"mode": "default",
+"id": "s30",
+"i": 3,
+"tag": "question",
+"word": "istiyor",
+"start_err": -0.003352790090090041,
+"end_err": -0.010466398198198279
+},
+{
+"mode": "default",
+"id": "s30",
+"i": 4,
+"tag": "question",
+"word": "musunuz?",
+"start_err": -0.030548605405405382,
+"end_err": 0.165250564864865
+},
+{
+"mode": "default",
+"id": "s31",
+"i": 0,
+"tag": "question",
+"word": "Bunu",
+"start_err": 0.043571241481481476,
+"end_err": 0.07509950518518521
+},
+{
+"mode": "default",
+"id": "s31",
+"i": 1,
+"tag": "question",
+"word": "daha",
+"start_err": 0.014898116296296282,
+"end_err": 0.1129334296296296
+},
+{
+"mode": "default",
+"id": "s31",
+"i": 2,
+"tag": "question",
+"word": "önce",
+"start_err": -0.007469348148148147,
+"end_err": 0.04412601518518522
+},
+{
+"mode": "default",
+"id": "s31",
+"i": 3,
+"tag": "question",
+"word": "denediniz",
+"start_err": 0.003991755925925933,
+"end_err": 0.04411238518518523
+},
+{
+"mode": "default",
+"id": "s31",
+"i": 4,
+"tag": "question",
+"word": "mi?",
+"start_err": -0.016089003703703586,
+"end_err": 0.1048820777777777
+},
+{
+"mode": "default",
+"id": "s32",
+"i": 0,
+"tag": "question",
+"word": "Yarın",
+"start_err": -0.02898750673758868,
+"end_err": 0.024036168581560324
+},
+{
+"mode": "default",
+"id": "s32",
+"i": 1,
+"tag": "question",
+"word": "gelebilir",
+"start_err": -0.01614645553191485,
+"end_err": -0.030973466666666782
+},
+{
+"mode": "default",
+"id": "s32",
+"i": 2,
+"tag": "question",
+"word": "misin,",
+"start_err": -0.07115609078014196,
+"end_err": 0.02995342836879411
+},
+{
+"mode": "default",
+"id": "s32",
+"i": 3,
+"tag": "question",
+"word": "yoksa",
+"start_err": -0.005291304255319096,
+"end_err": 0.03389831489361694
+},
+{
+"mode": "default",
+"id": "s32",
+"i": 4,
+"tag": "question",
+"word": "cuma",
+"start_err": -0.046466933333333404,
+"end_err": 0.07308803404255304
+},
+{
+"mode": "default",
+"id": "s32",
+"i": 5,
+"tag": "question",
+"word": "mı",
+"start_err": -0.027368526241134727,
+"end_err": 0.0161059255319147
+},
+{
+"mode": "default",
+"id": "s32",
+"i": 6,
+"tag": "question",
+"word": "daha",
+"start_err": -0.0039853865248229425,
+"end_err": -0.003659007092198685
+},
+{
+"mode": "default",
+"id": "s32",
+"i": 7,
+"tag": "question",
+"word": "iyi?",
+"start_err": -0.08402425531914925,
+"end_err": 0.06484464822695024
+},
+{
+"mode": "default",
+"id": "s33",
+"i": 0,
+"tag": "question",
+"word": "Adresiniz",
+"start_err": -0.049650335172413795,
+"end_err": 0.020800958620689647
+},
+{
+"mode": "default",
+"id": "s33",
+"i": 1,
+"tag": "question",
+"word": "hâlâ",
+"start_err": -0.019768006896551782,
+"end_err": 0.03680853448275867
+},
+{
+"mode": "default",
+"id": "s33",
+"i": 2,
+"tag": "question",
+"word": "aynı",
+"start_err": -0.12546732758620704,
+"end_err": -0.018712755172413775
+},
+{
+"mode": "default",
+"id": "s33",
+"i": 3,
+"tag": "question",
+"word": "mı?",
+"start_err": -0.059281720689655204,
+"end_err": 0.06081994827586201
+},
+{
+"mode": "default",
+"id": "s34",
+"i": 0,
+"tag": "short",
+"word": "Evet.",
+"start_err": -0.022460239999999992,
+"end_err": -0.010100749999999936
+},
+{
+"mode": "default",
+"id": "s35",
+"i": 0,
+"tag": "short",
+"word": "Tamam,",
+"start_err": 0.0039957329032258015,
+"end_err": 0.019725888709677508
+},
+{
+"mode": "default",
+"id": "s35",
+"i": 1,
+"tag": "short",
+"word": "anladım.",
+"start_err": -0.04444079354838715,
+"end_err": 0.029713970967741865
+},
+{
+"mode": "default",
+"id": "s36",
+"i": 0,
+"tag": "short",
+"word": "Hayır,",
+"start_err": -0.012244687611940308,
+"end_err": 0.08872332835820895
+},
+{
+"mode": "default",
+"id": "s36",
+"i": 1,
+"tag": "short",
+"word": "teşekkürler.",
+"start_err": -0.0009211992537313529,
+"end_err": 0.12523262388059697
+},
+{
+"mode": "default",
+"id": "s37",
+"i": 0,
+"tag": "short",
+"word": "Bir",
+"start_err": 0.0470561052631579,
+"end_err": 0.04522448947368418
+},
+{
+"mode": "default",
+"id": "s37",
+"i": 1,
+"tag": "short",
+"word": "dakika",
+"start_err": 0.0048955421052631065,
+"end_err": 0.028934315789473697
+},
+{
+"mode": "default",
+"id": "s37",
+"i": 2,
+"tag": "short",
+"word": "lütfen.",
+"start_err": -0.03155910526315786,
+"end_err": 0.08535936842105252
+},
+{
+"mode": "default",
+"id": "s38",
+"i": 0,
+"tag": "mixed",
+"word": "E-posta",
+"start_err": -0.024775542222222224,
+"end_err": 0.05261739666666665
+},
+{
+"mode": "default",
+"id": "s38",
+"i": 1,
+"tag": "mixed",
+"word": "adresinizi",
+"start_err": -0.007755520000000016,
+"end_err": 0.012358488888889019
+},
+{
+"mode": "default",
+"id": "s38",
+"i": 2,
+"tag": "mixed",
+"word": "ali",
+"start_err": -0.08826303888888876,
+"end_err": 0.04950622222222223
+},
+{
+"mode": "default",
+"id": "s38",
+"i": 3,
+"tag": "mixed",
+"word": "at",
+"start_err": 0.00925761111111112,
+"end_err": 0.021640188888888856
+},
+{
+"mode": "default",
+"id": "s38",
+"i": 4,
+"tag": "mixed",
+"word": "örnek",
+"start_err": -0.03873272777777781,
+"end_err": 0.049499411111111336
+},
+{
+"mode": "default",
+"id": "s38",
+"i": 5,
+"tag": "mixed",
+"word": "nokta",
+"start_err": 0.009250800000000226,
+"end_err": 0.015438633333333396
+},
+{
+"mode": "default",
+"id": "s38",
+"i": 6,
+"tag": "mixed",
+"word": "com",
+"start_err": -0.04493428333333327,
+"end_err": 0.026270672222222125
+},
+{
+"mode": "default",
+"id": "s38",
+"i": 7,
+"tag": "mixed",
+"word": "olarak",
+"start_err": -0.03410224444444454,
+"end_err": 0.018525688888888947
+},
+{
+"mode": "default",
+"id": "s38",
+"i": 8,
+"tag": "mixed",
+"word": "kaydettim.",
+"start_err": -0.021722922222222163,
+"end_err": 0.08972383333333322
+},
+{
+"mode": "default",
+"id": "s39",
+"i": 0,
+"tag": "mixed",
+"word": "WhatsApp",
+"start_err": -0.00928797666666667,
+"end_err": 0.01083604499999996
+},
+{
+"mode": "default",
+"id": "s39",
+"i": 1,
+"tag": "mixed",
+"word": "üzerinden",
+"start_err": -0.0294118716666667,
+"end_err": 0.02476806999999992
+},
+{
+"mode": "default",
+"id": "s39",
+"i": 2,
+"tag": "mixed",
+"word": "kısa",
+"start_err": -0.007739908333333156,
+"end_err": 0.06966000833333341
+},
+{
+"mode": "default",
+"id": "s39",
+"i": 3,
+"tag": "mixed",
+"word": "bir",
+"start_err": 0.009288133333333226,
+"end_err": -0.029411758333333538
+},
+{
+"mode": "default",
+"id": "s39",
+"i": 4,
+"tag": "mixed",
+"word": "mesaj",
+"start_err": -0.049535716666666785,
+"end_err": 0.04644015000000001
+},
+{
+"mode": "default",
+"id": "s39",
+"i": 5,
+"tag": "mixed",
+"word": "gönderdim.",
+"start_err": -0.01393172499999995,
+"end_err": 0.04024821666666645
+},
+{
+"mode": "default",
+"id": "s40",
+"i": 0,
+"tag": "mixed",
+"word": "Uygulamayı",
+"start_err": -0.045879279352518065,
+"end_err": -0.0006610287769783785
+},
+{
+"mode": "default",
+"id": "s40",
+"i": 1,
+"tag": "mixed",
+"word": "App",
+"start_err": -0.043536408633093604,
+"end_err": -0.004445925179856092
+},
+{
+"mode": "default",
+"id": "s40",
+"i": 2,
+"tag": "mixed",
+"word": "Store'dan",
+"start_err": -0.06458351510791371,
+"end_err": 0.036206392086330697
+},
+{
+"mode": "default",
+"id": "s40",
+"i": 3,
+"tag": "mixed",
+"word": "indirebilirsiniz.",
+"start_err": -0.05310878776978423,
+"end_err": 0.10481477985611454
+},
+{
+"mode": "normalized",
+"id": "s01",
+"i": 0,
+"tag": "plain",
+"word": "Yarın",
+"start_err": -0.03211328656716417,
+"end_err": -0.025642711791044825
+},
+{
+"mode": "normalized",
+"id": "s01",
+"i": 1,
+"tag": "plain",
+"word": "sabah",
+"start_err": -0.08594495059701501,
+"end_err": -0.022175332089552247
+},
+{
+"mode": "normalized",
+"id": "s01",
+"i": 2,
+"tag": "plain",
+"word": "erkenden",
+"start_err": -0.1025783171641792,
+"end_err": -0.012237377611940436
+},
+{
+"mode": "normalized",
+"id": "s01",
+"i": 3,
+"tag": "plain",
+"word": "yola",
+"start_err": -0.05243887014925375,
+"end_err": 0.00347475970149258
+},
+{
+"mode": "normalized",
+"id": "s01",
+"i": 4,
+"tag": "plain",
+"word": "çıkmamız",
+"start_err": -0.05682747910447761,
+"end_err": 0.010177641791044856
+},
+{
+"mode": "normalized",
+"id": "s01",
+"i": 5,
+"tag": "plain",
+"word": "gerekiyor.",
+"start_err": -0.0300238507462689,
+"end_err": 0.06031703880596995
+},
+{
+"mode": "normalized",
+"id": "s02",
+"i": 0,
+"tag": "plain",
+"word": "Bu",
+"start_err": 0.003190275463917508,
+"end_err": 0.06670529319587626
+},
+{
+"mode": "normalized",
+"id": "s02",
+"i": 1,
+"tag": "plain",
+"word": "akşam",
+"start_err": -0.013727696494845398,
+"end_err": 0.023612784432989753
+},
+{
+"mode": "normalized",
+"id": "s02",
+"i": 2,
+"tag": "plain",
+"word": "annemlere",
+"start_err": -0.056820205257731904,
+"end_err": -0.010066023711340244
+},
+{
+"mode": "normalized",
+"id": "s02",
+"i": 3,
+"tag": "plain",
+"word": "yemeğe",
+"start_err": -0.05028251855670118,
+"end_err": 0.0025380123711338243
+},
+{
+"mode": "normalized",
+"id": "s02",
+"i": 4,
+"tag": "plain",
+"word": "gideceğiz.",
+"start_err": -0.017570235051546534,
+"end_err": 0.14999042680412344
+},
+{
+"mode": "normalized",
+"id": "s03",
+"i": 0,
+"tag": "plain",
+"word": "Kargonuz",
+"start_err": -0.004711334347826088,
+"end_err": 0.10835885
+},
+{
+"mode": "normalized",
+"id": "s03",
+"i": 1,
+"tag": "plain",
+"word": "bugün",
+"start_err": 0.02759363260869563,
+"end_err": -0.02423102521739129
+},
+{
+"mode": "normalized",
+"id": "s03",
+"i": 2,
+"tag": "plain",
+"word": "öğleden",
+"start_err": -0.04442232956521741,
+"end_err": -0.0006752434782608674
+},
+{
+"mode": "normalized",
+"id": "s03",
+"i": 3,
+"tag": "plain",
+"word": "sonra",
+"start_err": -0.04105785217391311,
+"end_err": 0.0356685043478262
+},
+{
+"mode": "normalized",
+"id": "s03",
+"i": 4,
+"tag": "plain",
+"word": "teslim",
+"start_err": -0.0047141043478260425,
+"end_err": 0.008073021739130493
+},
+{
+"mode": "normalized",
+"id": "s03",
+"i": 5,
+"tag": "plain",
+"word": "edilecek.",
+"start_err": -0.01211828260869563,
+"end_err": 0.0807607173913043
+},
+{
+"mode": "normalized",
+"id": "s04",
+"i": 0,
+"tag": "plain",
+"word": "Lütfen",
+"start_err": 0.0019003425730994006,
+"end_err": -0.030146851754385917
+},
+{
+"mode": "normalized",
+"id": "s04",
+"i": 1,
+"tag": "plain",
+"word": "hattan",
+"start_err": -0.07034056520467835,
+"end_err": -0.020370922807017577
+},
+{
+"mode": "normalized",
+"id": "s04",
+"i": 2,
+"tag": "plain",
+"word": "ayrılmayın,",
+"start_err": -0.0697984497076024,
+"end_err": 0.0841850187134503
+},
+{
+"mode": "normalized",
+"id": "s04",
+"i": 3,
+"tag": "plain",
+"word": "sizi",
+"start_err": -0.06708498888888892,
+"end_err": 0.026065743859648993
+},
+{
+"mode": "normalized",
+"id": "s04",
+"i": 4,
+"tag": "plain",
+"word": "bir",
+"start_err": -0.014127969590643552,
+"end_err": -0.037212253216374336
+},
+{
+"mode": "normalized",
+"id": "s04",
+"i": 5,
+"tag": "plain",
+"word": "temsilciye",
+"start_err": -0.07740596666666644,
+"end_err": 0.01927455847953219
+},
+{
+"mode": "normalized",
+"id": "s04",
+"i": 6,
+"tag": "plain",
+"word": "bağlıyorum.",
+"start_err": -0.0008222982456138617,
+"end_err": 0.06951518362573061
+},
+{
+"mode": "normalized",
+"id": "s05",
+"i": 0,
+"tag": "plain",
+"word": "Hesabınızda",
+"start_err": -0.004876921398601408,
+"end_err": 0.02260991538461532
+},
+{
+"mode": "normalized",
+"id": "s05",
+"i": 1,
+"tag": "plain",
+"word": "son",
+"start_err": -0.07806534685314692,
+"end_err": 0.061143428671328603
+},
+{
+"mode": "normalized",
+"id": "s05",
+"i": 2,
+"tag": "plain",
+"word": "bir",
+"start_err": 0.02087332377622375,
+"end_err": -0.007057190909090849
+},
+{
+"mode": "normalized",
+"id": "s05",
+"i": 3,
+"tag": "plain",
+"word": "ayda",
+"start_err": -0.06746234825174824,
+"end_err": 0.0036568321678320803
+},
+{
+"mode": "normalized",
+"id": "s05",
+"i": 4,
+"tag": "plain",
+"word": "üç",
+"start_err": -0.07688337762237762,
+"end_err": 0.0592959125874124
+},
+{
+"mode": "normalized",
+"id": "s05",
+"i": 5,
+"tag": "plain",
+"word": "işlem",
+"start_err": -0.0011092447552449869,
+"end_err": 0.021944468531468697
+},
+{
+"mode": "normalized",
+"id": "s05",
+"i": 6,
+"tag": "plain",
+"word": "görünüyor.",
+"start_err": -0.018325636363636377,
+"end_err": 0.06502200979020989
+},
+{
+"mode": "normalized",
+"id": "s06",
+"i": 0,
+"tag": "long-word",
+"word": "Bu",
+"start_err": 0.025105957317073158,
+"end_err": 0.05304500560975606
+},
+{
+"mode": "normalized",
+"id": "s06",
+"i": 1,
+"tag": "long-word",
+"word": "belgeleri",
+"start_err": 0.012834639756097499,
+"end_err": 0.003959785365853619
+},
+{
+"mode": "normalized",
+"id": "s06",
+"i": 2,
+"tag": "long-word",
+"word": "çalıştırılamayacaklarından",
+"start_err": -0.01614539756097566,
+"end_err": 0.040671592682926416
+},
+{
+"mode": "normalized",
+"id": "s06",
+"i": 3,
+"tag": "long-word",
+"word": "dolayı",
+"start_err": 0.020566409756097137,
+"end_err": -0.024081368292682814
+},
+{
+"mode": "normalized",
+"id": "s06",
+"i": 4,
+"tag": "long-word",
+"word": "geri",
+"start_err": -0.06429173414634137,
+"end_err": -0.013038980487805052
+},
+{
+"mode": "normalized",
+"id": "s06",
+"i": 5,
+"tag": "long-word",
+"word": "gönderdik.",
+"start_err": -0.03314416341463433,
+"end_err": 0.08965479756097583
+},
+{
+"mode": "normalized",
+"id": "s07",
+"i": 0,
+"tag": "long-word",
+"word": "Afyonkarahisarlılaştıramadıklarımızdan",
+"start_err": -0.029262640645161292,
+"end_err": -0.02138896129032264
+},
+{
+"mode": "normalized",
+"id": "s07",
+"i": 1,
+"tag": "long-word",
+"word": "mısınız",
+"start_err": -0.0615373483870969,
+"end_err": 0.061600461290322706
+},
+{
+"mode": "normalized",
+"id": "s07",
+"i": 2,
+"tag": "long-word",
+"word": "diye",
+"start_err": 0.02145207419354822,
+"end_err": 0.020252419354839013
+},
+{
+"mode": "normalized",
+"id": "s07",
+"i": 3,
+"tag": "long-word",
+"word": "sordu.",
+"start_err": -0.06004435483870951,
+"end_err": 0.06938496774193537
+},
+{
+"mode": "normalized",
+"id": "s08",
+"i": 0,
+"tag": "long-word",
+"word": "Gözlemlenebilirliğin",
+"start_err": 0.0061333062264151,
+"end_err": -0.02454033490566021
+},
+{
+"mode": "normalized",
+"id": "s08",
+"i": 1,
+"tag": "long-word",
+"word": "artırılması",
+"start_err": -0.06484693867924518,
+"end_err": 0.014886062264151123
+},
+{
+"mode": "normalized",
+"id": "s08",
+"i": 2,
+"tag": "long-word",
+"word": "için",
+"start_err": -0.04557384339622628,
+"end_err": 0.022185933962264315
+},
+{
+"mode": "normalized",
+"id": "s08",
+"i": 3,
+"tag": "long-word",
+"word": "yeni",
+"start_err": -0.0014740943396223116,
+"end_err": 0.03999908490566062
+},
+{
+"mode": "normalized",
+"id": "s08",
+"i": 4,
+"tag": "long-word",
+"word": "bir",
+"start_err": -0.00030751886792401706,
+"end_err": -0.04382753018867902
+},
+{
+"mode": "normalized",
+"id": "s08",
+"i": 5,
+"tag": "long-word",
+"word": "panel",
+"start_err": -0.10428743584905664,
+"end_err": -0.01958766415094315
+},
+{
+"mode": "normalized",
+"id": "s08",
+"i": 6,
+"tag": "long-word",
+"word": "kurduk.",
+"start_err": -0.08004756981132033,
+"end_err": 0.004652101886792881
+},
+{
+"mode": "normalized",
+"id": "s09",
+"i": 0,
+"tag": "long-word",
+"word": "Sorumluluklarınızı",
+"start_err": -0.05615897465116276,
+"end_err": -0.00791631860465114
+},
+{
+"mode": "normalized",
+"id": "s09",
+"i": 1,
+"tag": "long-word",
+"word": "yerine",
+"start_err": -0.04823608604651164,
+"end_err": 0.00396470930232562
+},
+{
+"mode": "normalized",
+"id": "s09",
+"i": 2,
+"tag": "long-word",
+"word": "getirebildiğinizi",
+"start_err": -0.03635505813953488,
+"end_err": 0.032047611627906925
+},
+{
+"mode": "normalized",
+"id": "s09",
+"i": 3,
+"tag": "long-word",
+"word": "düşünüyorum.",
+"start_err": 0.011887727906976675,
+"end_err": 0.06984941860465144
+},
+{
+"mode": "normalized",
+"id": "s10",
+"i": 0,
+"tag": "long-word",
+"word": "Kullanıcılarımızın",
+"start_err": -0.03271332320754715,
+"end_err": 0.006419615094339748
+},
+{
+"mode": "normalized",
+"id": "s10",
+"i": 1,
+"tag": "long-word",
+"word": "çoğu",
+"start_err": -0.05404029056603765,
+"end_err": 0.03387278867924537
+},
+{
+"mode": "normalized",
+"id": "s10",
+"i": 2,
+"tag": "long-word",
+"word": "güncellemeleri",
+"start_err": -0.02658711698113203,
+"end_err": 0.0002792188679248131
+},
+{
+"mode": "normalized",
+"id": "s10",
+"i": 3,
+"tag": "long-word",
+"word": "ertelemeyi",
+"start_err": -0.06018068679245259,
+"end_err": 0.00261236981132118
+},
+{
+"mode": "normalized",
+"id": "s10",
+"i": 4,
+"tag": "long-word",
+"word": "tercih",
+"start_err": -0.0376942339622639,
+"end_err": -0.04908766981132029
+},
+{
+"mode": "normalized",
+"id": "s10",
+"i": 5,
+"tag": "long-word",
+"word": "ediyor.",
+"start_err": -0.06924097169811283,
+"end_err": 0.04028540377358514
+},
+{
+"mode": "normalized",
+"id": "s11",
+"i": 0,
+"tag": "apostrophe",
+"word": "İstanbul'a",
+"start_err": -0.040286144578313254,
+"end_err": 0.06451896048192773
+},
+{
+"mode": "normalized",
+"id": "s11",
+"i": 1,
+"tag": "apostrophe",
+"word": "cuma",
+"start_err": -0.016053328674698775,
+"end_err": 0.08129851072289163
+},
+{
+"mode": "normalized",
+"id": "s11",
+"i": 2,
+"tag": "apostrophe",
+"word": "günü",
+"start_err": -0.03955992301204825,
+"end_err": 0.03615814096385539
+},
+{
+"mode": "normalized",
+"id": "s11",
+"i": 3,
+"tag": "apostrophe",
+"word": "varacağız.",
+"start_err": -0.004128003614457754,
+"end_err": 0.04024784457831321
+},
+{
+"mode": "normalized",
+"id": "s12",
+"i": 0,
+"tag": "apostrophe",
+"word": "Ankara'dan",
+"start_err": -0.06409153823529423,
+"end_err": 0.04995211764705876
+},
+{
+"mode": "normalized",
+"id": "s12",
+"i": 1,
+"tag": "apostrophe",
+"word": "gelen",
+"start_err": -0.010489058823529573,
+"end_err": 0.026385635294117415
+},
+{
+"mode": "normalized",
+"id": "s12",
+"i": 2,
+"tag": "apostrophe",
+"word": "tren",
+"start_err": -0.013908482352941398,
+"end_err": 0.007486411764705769
+},
+{
+"mode": "normalized",
+"id": "s12",
+"i": 3,
+"tag": "apostrophe",
+"word": "yarım",
+"start_err": -0.032807705882353044,
+"end_err": 0.01340110588235266
+},
+{
+"mode": "normalized",
+"id": "s12",
+"i": 4,
+"tag": "apostrophe",
+"word": "saat",
+"start_err": -0.04704007058823545,
+"end_err": 0.05642168235294065
+},
+{
+"mode": "normalized",
+"id": "s12",
+"i": 5,
+"tag": "apostrophe",
+"word": "gecikti.",
+"start_err": -0.004019494117647238,
+"end_err": 0.11002401176470578
+},
+{
+"mode": "normalized",
+"id": "s13",
+"i": 0,
+"tag": "apostrophe",
+"word": "Ayşe'nin",
+"start_err": -0.03702621938144332,
+"end_err": 0.0453161595876288
+},
+{
+"mode": "normalized",
+"id": "s13",
+"i": 1,
+"tag": "apostrophe",
+"word": "dosyasını",
+"start_err": 0.025207912164948443,
+"end_err": 0.017860786597938105
+},
+{
+"mode": "normalized",
+"id": "s13",
+"i": 2,
+"tag": "apostrophe",
+"word": "Mehmet'e",
+"start_err": -0.022355708247422834,
+"end_err": 0.016579980412370965
+},
+{
+"mode": "normalized",
+"id": "s13",
+"i": 3,
+"tag": "apostrophe",
+"word": "ilettim.",
+"start_err": -0.023636514432989753,
+"end_err": 0.1051456845360823
+},
+{
+"mode": "normalized",
+"id": "s14",
+"i": 0,
+"tag": "apostrophe",
+"word": "Türkiye'de",
+"start_err": -0.010842535555555533,
+"end_err": 0.05107045333333338
+},
+{
+"mode": "normalized",
+"id": "s14",
+"i": 1,
+"tag": "apostrophe",
+"word": "bu",
+"start_err": 0.03094614777777782,
+"end_err": 0.032493091111111094
+},
+{
+"mode": "normalized",
+"id": "s14",
+"i": 2,
+"tag": "apostrophe",
+"word": "hizmet",
+"start_err": -0.007755520000000016,
+"end_err": 0.030939266666666798
+},
+{
+"mode": "normalized",
+"id": "s14",
+"i": 3,
+"tag": "apostrophe",
+"word": "henüz",
+"start_err": 0.010814961111111243,
+"end_err": 0.03712709999999997
+},
+{
+"mode": "normalized",
+"id": "s14",
+"i": 4,
+"tag": "apostrophe",
+"word": "yok.",
+"start_err": -0.023245816666666697,
+"end_err": 0.10523483333333328
+},
+{
+"mode": "normalized",
+"id": "s15",
+"i": 0,
+"tag": "apostrophe",
+"word": "Google'ın",
+"start_err": 0.001718491111111109,
+"end_err": -0.012624861481481453
+},
+{
+"mode": "normalized",
+"id": "s15",
+"i": 1,
+"tag": "apostrophe",
+"word": "yeni",
+"start_err": -0.05275912074074074,
+"end_err": -0.0120565777777778
+},
+{
+"mode": "normalized",
+"id": "s15",
+"i": 2,
+"tag": "apostrophe",
+"word": "modeli",
+"start_err": -0.052190837037037086,
+"end_err": 0.02290864814814808
+},
+{
+"mode": "normalized",
+"id": "s15",
+"i": 3,
+"tag": "apostrophe",
+"word": "dün",
+"start_err": 0.0028415185185184377,
+"end_err": -0.0028958185185183893
+},
+{
+"mode": "normalized",
+"id": "s15",
+"i": 4,
+"tag": "apostrophe",
+"word": "çıktı.",
+"start_err": -0.06309720740740743,
+"end_err": 0.08940217777777781
+},
+{
+"mode": "normalized",
+"id": "s16",
+"i": 0,
+"tag": "dotted-i",
+"word": "İzmir'deki",
+"start_err": -0.024940168888888888,
+"end_err": 0.022356895555555645
+},
+{
+"mode": "normalized",
+"id": "s16",
+"i": 1,
+"tag": "dotted-i",
+"word": "ofis",
+"start_err": -0.05848338222222216,
+"end_err": 0.03955514444444452
+},
+{
+"mode": "normalized",
+"id": "s16",
+"i": 2,
+"tag": "dotted-i",
+"word": "İkinci",
+"start_err": -0.01505530277777778,
+"end_err": 0.011603125000000158
+},
+{
+"mode": "normalized",
+"id": "s16",
+"i": 3,
+"tag": "dotted-i",
+"word": "Cadde",
+"start_err": -0.00860694444444432,
+"end_err": 0.018051483333333396
+},
+{
+"mode": "normalized",
+"id": "s16",
+"i": 4,
+"tag": "dotted-i",
+"word": "üzerinde.",
+"start_err": -0.04257872499999982,
+"end_err": 0.0902887166666666
+},
+{
+"mode": "normalized",
+"id": "s17",
+"i": 0,
+"tag": "dotted-i",
+"word": "Işıklar",
+"start_err": -0.00577233389830506,
+"end_err": 0.006165217118644151
+},
+{
+"mode": "normalized",
+"id": "s17",
+"i": 1,
+"tag": "dotted-i",
+"word": "yanınca",
+"start_err": -0.03397779135593215,
+"end_err": 0.1218709838983052
+},
+{
+"mode": "normalized",
+"id": "s17",
+"i": 2,
+"tag": "dotted-i",
+"word": "ılık",
+"start_err": 0.0031473457627120283,
+"end_err": 0.10573481186440681
+},
+{
+"mode": "normalized",
+"id": "s17",
+"i": 3,
+"tag": "dotted-i",
+"word": "bir",
+"start_err": 0.04552029915254252,
+"end_err": 0.028859569491525683
+},
+{
+"mode": "normalized",
+"id": "s17",
+"i": 4,
+"tag": "dotted-i",
+"word": "rüzgâr",
+"start_err": -0.011283438983050731,
+"end_err": -0.0010512152542372366
+},
+{
+"mode": "normalized",
+"id": "s17",
+"i": 5,
+"tag": "dotted-i",
+"word": "esti.",
+"start_err": -0.04119422372881365,
+"end_err": 0.06480381694915271
+},
+{
+"mode": "normalized",
+"id": "s18",
+"i": 0,
+"tag": "dotted-i",
+"word": "İnsanlar",
+"start_err": -0.037056194468085085,
+"end_err": -0.002808773404255338
+},
+{
+"mode": "normalized",
+"id": "s18",
+"i": 1,
+"tag": "dotted-i",
+"word": "ilk",
+"start_err": -0.08383270957446809,
+"end_err": 0.026830916170212715
+},
+{
+"mode": "normalized",
+"id": "s18",
+"i": 2,
+"tag": "dotted-i",
+"word": "başta",
+"start_err": 0.006574932127659583,
+"end_err": -0.009073390425531791
+},
+{
+"mode": "normalized",
+"id": "s18",
+"i": 3,
+"tag": "dotted-i",
+"word": "itiraz",
+"start_err": -0.04958535851063828,
+"end_err": -0.0021618031914893976
+},
+{
+"mode": "normalized",
+"id": "s18",
+"i": 4,
+"tag": "dotted-i",
+"word": "etti.",
+"start_err": -0.04267377127659566,
+"end_err": 0.06551783617021267
+},
+{
+"mode": "normalized",
+"id": "s19",
+"i": 0,
+"tag": "number",
+"word": "Toplantı",
+"start_err": -0.017630726111111106,
+"end_err": 0.04987642777777779
+},
+{
+"mode": "normalized",
+"id": "s19",
+"i": 1,
+"tag": "number",
+"word": "on",
+"start_err": -0.10105429722222214,
+"end_err": 0.061054875555555554
+},
+{
+"mode": "normalized",
+"id": "s19",
+"i": 2,
+"tag": "number",
+"word": "dört",
+"start_err": 0.0004246672222222303,
+"end_err": 0.03525357222222225
+},
+{
+"mode": "normalized",
+"id": "s19",
+"i": 3,
+"tag": "number",
+"word": "otuz'da",
+"start_err": -0.025376636111110962,
+"end_err": 0.021491861111111232
+},
+{
+"mode": "normalized",
+"id": "s19",
+"i": 4,
+"tag": "number",
+"word": "başlayacak.",
+"start_err": -0.018928277777777724,
+"end_err": 0.08555864722222228
+},
+{
+"mode": "normalized",
+"id": "s20",
+"i": 0,
+"tag": "number",
+"word": "Siparişinizin",
+"start_err": -0.0631765858108108,
+"end_err": 0.007939735135135129
+},
+{
+"mode": "normalized",
+"id": "s20",
+"i": 1,
+"tag": "number",
+"word": "tutarı",
+"start_err": -0.012142612837837907,
+"end_err": 0.0024967216216216226
+},
+{
+"mode": "normalized",
+"id": "s20",
+"i": 2,
+"tag": "number",
+"word": "iki",
+"start_err": -0.009637566216216253,
+"end_err": 0.015463350000000098
+},
+{
+"mode": "normalized",
+"id": "s20",
+"i": 3,
+"tag": "number",
+"word": "yüz",
+"start_err": -0.004618997972972938,
+"end_err": 0.060646514189189205
+},
+{
+"mode": "normalized",
+"id": "s20",
+"i": 4,
+"tag": "number",
+"word": "kırk",
+"start_err": 0.000399470270270319,
+"end_err": 0.06106273445945942
+},
+{
+"mode": "normalized",
+"id": "s20",
+"i": 5,
+"tag": "number",
+"word": "dokuz",
+"start_err": 0.02089803851351335,
+"end_err": 0.04306926283783774
+},
+{
+"mode": "normalized",
+"id": "s20",
+"i": 6,
+"tag": "number",
+"word": "virgül",
+"start_err": 0.002904566891891669,
+"end_err": 0.025075891216216117
+},
+{
+"mode": "normalized",
+"id": "s20",
+"i": 7,
+"tag": "number",
+"word": "dokuz",
+"start_err": 0.0049935432432430815,
+"end_err": 0.053522419594594695
+},
+{
+"mode": "normalized",
+"id": "s20",
+"i": 8,
+"tag": "number",
+"word": "lira.",
+"start_err": 0.013357723648648623,
+"end_err": 0.0648161918918917
+},
+{
+"mode": "normalized",
+"id": "s21",
+"i": 0,
+"tag": "number",
+"word": "Takım",
+"start_err": -0.014206413529411765,
+"end_err": 0.04807221117647059
+},
+{
+"mode": "normalized",
+"id": "s21",
+"i": 1,
+"tag": "number",
+"word": "bu",
+"start_err": 0.007641328823529414,
+"end_err": 0.008914905294117648
+},
+{
+"mode": "normalized",
+"id": "s21",
+"i": 2,
+"tag": "number",
+"word": "sezon",
+"start_err": -0.031515977058823585,
+"end_err": -0.0001973323529411708
+},
+{
+"mode": "normalized",
+"id": "s21",
+"i": 3,
+"tag": "number",
+"word": "üçüncü",
+"start_err": -0.060843655882352965,
+"end_err": 0.012179517647058713
+},
+{
+"mode": "normalized",
+"id": "s21",
+"i": 4,
+"tag": "number",
+"word": "Lig'e",
+"start_err": -0.04846680588235297,
+"end_err": 0.01727372352941181
+},
+{
+"mode": "normalized",
+"id": "s21",
+"i": 5,
+"tag": "number",
+"word": "düştü.",
+"start_err": -0.0029417176470587503,
+"end_err": 0.045130523529411715
+},
+{
+"mode": "normalized",
+"id": "s22",
+"i": 0,
+"tag": "number",
+"word": "Randevunuz",
+"start_err": 0.012037549629629607,
+"end_err": 0.06478070864197538
+},
+{
+"mode": "normalized",
+"id": "s22",
+"i": 1,
+"tag": "number",
+"word": "on",
+"start_err": -0.07396682962962964,
+"end_err": 0.01604579506172832
+},
+{
+"mode": "normalized",
+"id": "s22",
+"i": 2,
+"tag": "number",
+"word": "iki",
+"start_err": -0.02408769259259258,
+"end_err": 0.016618056790123514
+},
+{
+"mode": "normalized",
+"id": "s22",
+"i": 3,
+"tag": "number",
+"word": "Mart",
+"start_err": -0.023515430864197384,
+"end_err": -0.007463369135802367
+},
+{
+"mode": "normalized",
+"id": "s22",
+"i": 4,
+"tag": "number",
+"word": "iki",
+"start_err": -0.021223700617283958,
+"end_err": 0.03954879259259236
+},
+{
+"mode": "normalized",
+"id": "s22",
+"i": 5,
+"tag": "number",
+"word": "bin",
+"start_err": 0.019482048765431914,
+"end_err": 0.002854441975308486
+},
+{
+"mode": "normalized",
+"id": "s22",
+"i": 6,
+"tag": "number",
+"word": "yirmi",
+"start_err": -0.03727904567901241,
+"end_err": 0.02062637222222241
+},
+{
+"mode": "normalized",
+"id": "s22",
+"i": 7,
+"tag": "number",
+"word": "yedi",
+"start_err": -0.01950711543209893,
+"end_err": 0.010305377777777736
+},
+{
+"mode": "normalized",
+"id": "s22",
+"i": 8,
+"tag": "number",
+"word": "tarihinde.",
+"start_err": -0.029828109876543163,
+"end_err": 0.08942156296296266
+},
+{
+"mode": "normalized",
+"id": "s23",
+"i": 0,
+"tag": "number",
+"word": "Lütfen",
+"start_err": 0.040870894964028764,
+"end_err": -0.010359291366906387
+},
+{
+"mode": "normalized",
+"id": "s23",
+"i": 1,
+"tag": "number",
+"word": "sıfır",
+"start_err": -0.07049755575539562,
+"end_err": 0.04498871669064752
+},
+{
+"mode": "normalized",
+"id": "s23",
+"i": 2,
+"tag": "number",
+"word": "beş,",
+"start_err": 0.004896540431654661,
+"end_err": 0.052115229136690644
+},
+{
+"mode": "normalized",
+"id": "s23",
+"i": 3,
+"tag": "number",
+"word": "üç",
+"start_err": -0.02628758776978435,
+"end_err": 0.05924157158273391
+},
+{
+"mode": "normalized",
+"id": "s23",
+"i": 4,
+"tag": "number",
+"word": "iki.",
+"start_err": -0.000896692805755217,
+"end_err": 0.10367573776978412
+},
+{
+"mode": "normalized",
+"id": "s23",
+"i": 5,
+"tag": "number",
+"word": "bir",
+"start_err": 0.015916746402877546,
+"end_err": -0.011480082374100586
+},
+{
+"mode": "normalized",
+"id": "s23",
+"i": 6,
+"tag": "number",
+"word": "iki",
+"start_err": -0.05157225863309334,
+"end_err": 0.0448708125899282
+},
+{
+"mode": "normalized",
+"id": "s23",
+"i": 7,
+"tag": "number",
+"word": "üç.",
+"start_err": -0.03531353992805775,
+"end_err": 0.10300314316546766
+},
+{
+"mode": "normalized",
+"id": "s23",
+"i": 8,
+"tag": "number",
+"word": "dört",
+"start_err": 0.03172686870503627,
+"end_err": 0.06346568741007186
+},
+{
+"mode": "normalized",
+"id": "s23",
+"i": 9,
+"tag": "number",
+"word": "beş.",
+"start_err": 0.023373511151079107,
+"end_err": 0.1170319298561151
+},
+{
+"mode": "normalized",
+"id": "s23",
+"i": 10,
+"tag": "number",
+"word": "altı",
+"start_err": -0.07529949208633102,
+"end_err": -0.0016871615107914018
+},
+{
+"mode": "normalized",
+"id": "s23",
+"i": 11,
+"tag": "number",
+"word": "yedi.",
+"start_err": -0.04177933776978415,
+"end_err": 0.06735958093525163
+},
+{
+"mode": "normalized",
+"id": "s23",
+"i": 12,
+"tag": "number",
+"word": "numarasını",
+"start_err": -0.0013567392086333285,
+"end_err": 0.02659491007194248
+},
+{
+"mode": "normalized",
+"id": "s23",
+"i": 13,
+"tag": "number",
+"word": "arayın.",
+"start_err": 0.006548821942446104,
+"end_err": 0.02915476438848863
+},
+{
+"mode": "normalized",
+"id": "s24",
+"i": 0,
+"tag": "number",
+"word": "Fiyatlar",
+"start_err": -0.04553118235294115,
+"end_err": -6.329999999832303e-06
+},
+{
+"mode": "normalized",
+"id": "s24",
+"i": 1,
+"tag": "number",
+"word": "yüzde",
+"start_err": -0.04007250647058813,
+"end_err": -0.010936341764705704
+},
+{
+"mode": "normalized",
+"id": "s24",
+"i": 2,
+"tag": "number",
+"word": "on",
+"start_err": -0.051002518235294,
+"end_err": 0.05462475882352957
+},
+{
+"mode": "normalized",
+"id": "s24",
+"i": 3,
+"tag": "number",
+"word": "beş",
+"start_err": 0.014558582352941274,
+"end_err": 0.04460666470588248
+},
+{
+"mode": "normalized",
+"id": "s24",
+"i": 4,
+"tag": "number",
+"word": "arttı,",
+"start_err": -0.035525688235293895,
+"end_err": 0.018196652941176783
+},
+{
+"mode": "normalized",
+"id": "s24",
+"i": 5,
+"tag": "number",
+"word": "yani",
+"start_err": -0.021869523529411516,
+"end_err": 0.02547919411764732
+},
+{
+"mode": "normalized",
+"id": "s24",
+"i": 6,
+"tag": "number",
+"word": "yüzde",
+"start_err": 0.005446105882353169,
+"end_err": -0.013678464705881854
+},
+{
+"mode": "normalized",
+"id": "s24",
+"i": 7,
+"tag": "number",
+"word": "on",
+"start_err": -0.053744641176470154,
+"end_err": 0.05188280588235328
+},
+{
+"mode": "normalized",
+"id": "s24",
+"i": 8,
+"tag": "number",
+"word": "beş",
+"start_err": 0.03184971764705935,
+"end_err": 0.07282461176470623
+},
+{
+"mode": "normalized",
+"id": "s24",
+"i": 9,
+"tag": "number",
+"word": "daha",
+"start_err": 0.03275843529411837,
+"end_err": 0.04277352941176504
+},
+{
+"mode": "normalized",
+"id": "s24",
+"i": 10,
+"tag": "number",
+"word": "pahalı.",
+"start_err": -0.017325735294117184,
+"end_err": 0.060070764705882684
+},
+{
+"mode": "normalized",
+"id": "s25",
+"i": 0,
+"tag": "number",
+"word": "Bu",
+"start_err": -0.0032844934343434218,
+"end_err": 0.024390943131313153
+},
+{
+"mode": "normalized",
+"id": "s25",
+"i": 1,
+"tag": "number",
+"word": "yıl",
+"start_err": -0.036122314444444414,
+"end_err": 0.09662841868686867
+},
+{
+"mode": "normalized",
+"id": "s25",
+"i": 2,
+"tag": "number",
+"word": "bin",
+"start_err": 0.01594407525252528,
+"end_err": 0.003277350101010157
+},
+{
+"mode": "normalized",
+"id": "s25",
+"i": 3,
+"tag": "number",
+"word": "iki",
+"start_err": -0.037064821616161536,
+"end_err": 0.03845713737373735
+},
+{
+"mode": "normalized",
+"id": "s25",
+"i": 4,
+"tag": "number",
+"word": "yüz",
+"start_err": -0.0018850343434343442,
+"end_err": 0.02109933636363648
+},
+{
+"mode": "normalized",
+"id": "s25",
+"i": 5,
+"tag": "number",
+"word": "elli",
+"start_err": -0.03941392121212106,
+"end_err": 0.03141689191919195
+},
+{
+"mode": "normalized",
+"id": "s25",
+"i": 6,
+"tag": "number",
+"word": "başvuru",
+"start_err": -0.008925279797979746,
+"end_err": 0.02578338888888898
+},
+{
+"mode": "normalized",
+"id": "s25",
+"i": 7,
+"tag": "number",
+"word": "aldık.",
+"start_err": -0.054900954545454406,
+"end_err": 0.10083392929292945
+},
+{
+"mode": "normalized",
+"id": "s26",
+"i": 0,
+"tag": "abbrev",
+"word": "doktor",
+"start_err": 0.010716350256410254,
+"end_err": 0.007134654615384595
+},
+{
+"mode": "normalized",
+"id": "s26",
+"i": 1,
+"tag": "abbrev",
+"word": "Yılmaz",
+"start_err": -0.03335252487179491,
+"end_err": 0.01426930923076919
+},
+{
+"mode": "normalized",
+"id": "s26",
+"i": 2,
+"tag": "abbrev",
+"word": "sizi",
+"start_err": -0.026217870256410314,
+"end_err": 0.039269352051282014
+},
+{
+"mode": "normalized",
+"id": "s26",
+"i": 3,
+"tag": "abbrev",
+"word": "bekliyor.",
+"start_err": -0.0012178274358974894,
+"end_err": 0.10593843846153828
+},
+{
+"mode": "normalized",
+"id": "s27",
+"i": 0,
+"tag": "abbrev",
+"word": "TBMM",
+"start_err": 0.04163539724137931,
+"end_err": 0.04055780551724142
+},
+{
+"mode": "normalized",
+"id": "s27",
+"i": 1,
+"tag": "abbrev",
+"word": "bugün",
+"start_err": -1.116000000001005e-05,
+"end_err": -0.021900810344827604
+},
+{
+"mode": "normalized",
+"id": "s27",
+"i": 2,
+"tag": "abbrev",
+"word": "toplanmayacak.",
+"start_err": -0.06246977586206903,
+"end_err": 0.12647797931034477
+},
+{
+"mode": "normalized",
+"id": "s28",
+"i": 0,
+"tag": "abbrev",
+"word": "Paketiniz",
+"start_err": -0.009164060000000002,
+"end_err": 0.04371670000000005
+},
+{
+"mode": "normalized",
+"id": "s28",
+"i": 1,
+"tag": "abbrev",
+"word": "PTT",
+"start_err": 0.022540400000000016,
+"end_err": 0.13040549999999995
+},
+{
+"mode": "normalized",
+"id": "s28",
+"i": 2,
+"tag": "abbrev",
+"word": "şubesinde",
+"start_err": -0.03009050000000002,
+"end_err": 0.052016400000000074
+},
+{
+"mode": "normalized",
+"id": "s28",
+"i": 3,
+"tag": "abbrev",
+"word": "bekliyor.",
+"start_err": 0.011892400000000025,
+"end_err": 0.14043899999999976
+},
+{
+"mode": "normalized",
+"id": "s29",
+"i": 0,
+"tag": "abbrev",
+"word": "Prof.",
+"start_err": 0.0026919339130434677,
+"end_err": -0.027595462608695664
+},
+{
+"mode": "normalized",
+"id": "s29",
+"i": 1,
+"tag": "abbrev",
+"word": "doktor",
+"start_err": 0.02018950434782607,
+"end_err": 0.04239923913043464
+},
+{
+"mode": "normalized",
+"id": "s29",
+"i": 2,
+"tag": "abbrev",
+"word": "Kaya",
+"start_err": -0.018174673913043504,
+"end_err": 0.06326308695652161
+},
+{
+"mode": "normalized",
+"id": "s29",
+"i": 3,
+"tag": "abbrev",
+"word": "derse",
+"start_err": 0.022880478260869586,
+"end_err": -0.016829586956521814
+},
+{
+"mode": "normalized",
+"id": "s29",
+"i": 4,
+"tag": "abbrev",
+"word": "girmedi.",
+"start_err": -0.05721219565217406,
+"end_err": 0.08547202173913071
+},
+{
+"mode": "normalized",
+"id": "s30",
+"i": 0,
+"tag": "question",
+"word": "Siparişinizi",
+"start_err": -0.0744799013207547,
+"end_err": 0.03913292830188686
+},
+{
+"mode": "normalized",
+"id": "s30",
+"i": 1,
+"tag": "question",
+"word": "iptal",
+"start_err": -0.0011736754716981102,
+"end_err": 0.010799498113207795
+},
+{
+"mode": "normalized",
+"id": "s30",
+"i": 2,
+"tag": "question",
+"word": "etmek",
+"start_err": -0.029507105660377064,
+"end_err": 0.007292771698113487
+},
+{
+"mode": "normalized",
+"id": "s30",
+"i": 3,
+"tag": "question",
+"word": "istiyor",
+"start_err": -0.012860530188679054,
+"end_err": -0.02717395471698092
+},
+{
+"mode": "normalized",
+"id": "s30",
+"i": 4,
+"tag": "question",
+"word": "musunuz?",
+"start_err": -0.04732725660377324,
+"end_err": 0.06511920754717027
+},
+{
+"mode": "normalized",
+"id": "s31",
+"i": 0,
+"tag": "question",
+"word": "Bunu",
+"start_err": 0.010641580624999997,
+"end_err": 0.018374365624999972
+},
+{
+"mode": "normalized",
+"id": "s31",
+"i": 1,
+"tag": "question",
+"word": "daha",
+"start_err": -0.0019439937500000115,
+"end_err": 0.04158714062500002
+},
+{
+"mode": "normalized",
+"id": "s31",
+"i": 2,
+"tag": "question",
+"word": "önce",
+"start_err": 0.000950421874999996,
+"end_err": 0.008683226874999894
+},
+{
+"mode": "normalized",
+"id": "s31",
+"i": 3,
+"tag": "question",
+"word": "denediniz",
+"start_err": -0.011635132500000034,
+"end_err": 0.03671993124999995
+},
+{
+"mode": "normalized",
+"id": "s31",
+"i": 4,
+"tag": "question",
+"word": "mi?",
+"start_err": -0.04455350625000021,
+"end_err": 0.10637265625000003
+},
+{
+"mode": "normalized",
+"id": "s32",
+"i": 0,
+"tag": "question",
+"word": "Yarın",
+"start_err": -0.027198147567567554,
+"end_err": 0.021330708783783736
+},
+{
+"mode": "normalized",
+"id": "s32",
+"i": 1,
+"tag": "question",
+"word": "gelebilir",
+"start_err": -0.018833987162162225,
+"end_err": -0.033481676621621714
+},
+{
+"mode": "normalized",
+"id": "s32",
+"i": 2,
+"tag": "question",
+"word": "misin,",
+"start_err": -0.07364637256756756,
+"end_err": 0.05855763783783785
+},
+{
+"mode": "normalized",
+"id": "s32",
+"i": 3,
+"tag": "question",
+"word": "yoksa",
+"start_err": -0.013407573648648752,
+"end_err": 0.00876355067567558
+},
+{
+"mode": "normalized",
+"id": "s32",
+"i": 4,
+"tag": "question",
+"word": "cuma",
+"start_err": -0.05148349324324353,
+"end_err": 0.05729252702702725
+},
+{
+"mode": "normalized",
+"id": "s32",
+"i": 5,
+"tag": "question",
+"word": "mı",
+"start_err": -0.023036864864864892,
+"end_err": 0.04055589121621628
+},
+{
+"mode": "normalized",
+"id": "s32",
+"i": 6,
+"tag": "question",
+"word": "daha",
+"start_err": 0.00039119527027020595,
+"end_err": 0.031767115540540125
+},
+{
+"mode": "normalized",
+"id": "s32",
+"i": 7,
+"tag": "question",
+"word": "iyi?",
+"start_err": -0.08872697229729765,
+"end_err": 0.0602136439189187
+},
+{
+"mode": "normalized",
+"id": "s33",
+"i": 0,
+"tag": "question",
+"word": "Adresiniz",
+"start_err": -0.050400591276595796,
+"end_err": 0.00525466170212785
+},
+{
+"mode": "normalized",
+"id": "s33",
+"i": 1,
+"tag": "question",
+"word": "hâlâ",
+"start_err": -0.015001322340425505,
+"end_err": 0.07293420106382986
+},
+{
+"mode": "normalized",
+"id": "s33",
+"i": 2,
+"tag": "question",
+"word": "aynı",
+"start_err": -0.048601703191489376,
+"end_err": -0.014185959574467999
+},
+{
+"mode": "normalized",
+"id": "s33",
+"i": 3,
+"tag": "question",
+"word": "mı?",
+"start_err": -0.054697927659574486,
+"end_err": 0.06551783617021267
+},
+{
+"mode": "normalized",
+"id": "s34",
+"i": 0,
+"tag": "short",
+"word": "Evet.",
+"start_err": -0.04127777777777778,
+"end_err": 0.061935936666666636
+},
+{
+"mode": "normalized",
+"id": "s35",
+"i": 0,
+"tag": "short",
+"word": "Tamam,",
+"start_err": -0.019634998048780494,
+"end_err": 0.02981980780487803
+},
+{
+"mode": "normalized",
+"id": "s35",
+"i": 1,
+"tag": "short",
+"word": "anladım.",
+"start_err": -0.05098136878048781,
+"end_err": 0.009798339024390201
+},
+{
+"mode": "normalized",
+"id": "s36",
+"i": 0,
+"tag": "short",
+"word": "Hayır,",
+"start_err": -0.03406009,
+"end_err": 0.06499925000000001
+},
+{
+"mode": "normalized",
+"id": "s36",
+"i": 1,
+"tag": "short",
+"word": "teşekkürler.",
+"start_err": -0.03562575000000001,
+"end_err": 0.10985270000000003
+},
+{
+"mode": "normalized",
+"id": "s37",
+"i": 0,
+"tag": "short",
+"word": "Bir",
+"start_err": -0.009541582820512873,
+"end_err": 0.03451289897435894
+},
+{
+"mode": "normalized",
+"id": "s37",
+"i": 1,
+"tag": "short",
+"word": "dakika",
+"start_err": -0.005974280512820562,
+"end_err": 0.016640364102564087
+},
+{
+"mode": "normalized",
+"id": "s37",
+"i": 2,
+"tag": "short",
+"word": "lütfen.",
+"start_err": -0.04409040512820517,
+"end_err": 0.04520766923076902
+},
+{
+"mode": "normalized",
+"id": "s38",
+"i": 0,
+"tag": "mixed",
+"word": "E",
+"start_err": -0.040228503184713375,
+"end_err": 0.001577125222929937
+},
+{
+"mode": "normalized",
+"id": "s38",
+"i": 1,
+"tag": "mixed",
+"word": "posta",
+"start_err": -0.038651377961783445,
+"end_err": 0.020308419745222905
+},
+{
+"mode": "normalized",
+"id": "s38",
+"i": 2,
+"tag": "mixed",
+"word": "adresinizi",
+"start_err": -0.04003433503184717,
+"end_err": -0.005725976433121005
+},
+{
+"mode": "normalized",
+"id": "s38",
+"i": 3,
+"tag": "mixed",
+"word": "ali",
+"start_err": -0.10629723439490446,
+"end_err": 0.04238825286624204
+},
+{
+"mode": "normalized",
+"id": "s38",
+"i": 4,
+"tag": "mixed",
+"word": "at",
+"start_err": -0.03806875350318473,
+"end_err": 0.047119488535031895
+},
+{
+"mode": "normalized",
+"id": "s38",
+"i": 5,
+"tag": "mixed",
+"word": "örnek",
+"start_err": -0.03333751783439487,
+"end_err": 0.024045314649681515
+},
+{
+"mode": "normalized",
+"id": "s38",
+"i": 6,
+"tag": "mixed",
+"word": "nokta",
+"start_err": -0.016183188535031867,
+"end_err": 0.03656519235668787
+},
+{
+"mode": "normalized",
+"id": "s38",
+"i": 7,
+"tag": "mixed",
+"word": "com",
+"start_err": -0.043891814012738894,
+"end_err": 0.02739367324840769
+},
+{
+"mode": "normalized",
+"id": "s38",
+"i": 8,
+"tag": "mixed",
+"word": "olarak",
+"start_err": -0.03294908152866238,
+"end_err": 0.035279299363057515
+},
+{
+"mode": "normalized",
+"id": "s38",
+"i": 9,
+"tag": "mixed",
+"word": "kaydettim.",
+"start_err": -0.004949203821655868,
+"end_err": 0.029359054777069904
+},
+{
+"mode": "normalized",
+"id": "s39",
+"i": 0,
+"tag": "mixed",
+"word": "WhatsApp",
+"start_err": -0.05770415636363635,
+"end_err": 0.05205531818181819
+},
+{
+"mode": "normalized",
+"id": "s39",
+"i": 1,
+"tag": "mixed",
+"word": "üzerinden",
+"start_err": -0.028160590909090844,
+"end_err": 0.05239683181818178
+},
+{
+"mode": "normalized",
+"id": "s39",
+"i": 2,
+"tag": "mixed",
+"word": "kısa",
+"start_err": -0.027819077272727366,
+"end_err": 0.039374627272727336
+},
+{
+"mode": "normalized",
+"id": "s39",
+"i": 3,
+"tag": "mixed",
+"word": "bir",
+"start_err": -0.0007333272727272355,
+"end_err": -0.01902933636363624
+},
+{
+"mode": "normalized",
+"id": "s39",
+"i": 4,
+"tag": "mixed",
+"word": "mesaj",
+"start_err": -0.039083313636363526,
+"end_err": 0.042532349999999886
+},
+{
+"mode": "normalized",
+"id": "s39",
+"i": 5,
+"tag": "mixed",
+"word": "gönderdim.",
+"start_err": -0.017629581818181972,
+"end_err": 0.08016590909090926
+},
+{
+"mode": "normalized",
+"id": "s40",
+"i": 0,
+"tag": "mixed",
+"word": "Uygulamayı",
+"start_err": -0.05332076555555555,
+"end_err": 0.09029656666666663
+},
+{
+"mode": "normalized",
+"id": "s40",
+"i": 1,
+"tag": "mixed",
+"word": "App",
+"start_err": -0.010753780555555537,
+"end_err": -0.014194208333333291
+},
+{
+"mode": "normalized",
+"id": "s40",
+"i": 2,
+"tag": "mixed",
+"word": "Store'dan",
+"start_err": -0.07482441666666662,
+"end_err": -0.014626705555555342
+},
+{
+"mode": "normalized",
+"id": "s40",
+"i": 3,
+"tag": "mixed",
+"word": "indirebilirsiniz.",
+"start_err": -0.07525691388888878,
+"end_err": 0.06061850833333349
+}
+]

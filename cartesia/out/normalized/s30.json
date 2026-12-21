@@ -1,0 +1,24 @@
+{
+ "text": "Siparişinizi iptal etmek istiyor musunuz?",
+ "words": [
+  "Siparişinizi",
+  "iptal",
+  "etmek",
+  "istiyor",
+  "musunuz?"
+ ],
+ "start": [
+  0.04643991,
+  0.8049584,
+  1.0990778,
+  1.3777173,
+  1.6253968
+ ],
+ "end": [
+  0.8049584,
+  1.0990778,
+  1.3777173,
+  1.6253968,
+  2.120756
+ ]
+}

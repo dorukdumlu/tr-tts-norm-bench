@@ -414,6 +414,8 @@ recognizer `_`; `chirp_3` in `us`, `chirp_2` in `us-central1`, `long` in `global
 The audio is not in the repo (ESC-50 is non-commercial); `make_set.py` rebuilds the same clips from the two
 downloads.
 
+Cartesia sonic-3 Turkish word timestamps and price readings: [cartesia/](cartesia/README.md).
+
 ## The lines
 
 `data/tr_customer_lines.jsonl` has the written line and every reading I accept, for example:

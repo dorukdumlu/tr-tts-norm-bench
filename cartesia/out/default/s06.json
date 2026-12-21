@@ -1,0 +1,27 @@
+{
+ "text": "Bu belgeleri çalıştırılamayacaklarından dolayı geri gönderdik.",
+ "words": [
+  "Bu",
+  "belgeleri",
+  "çalıştırılamayacaklarından",
+  "dolayı",
+  "geri",
+  "gönderdik."
+ ],
+ "start": [
+  0.17027967,
+  0.29411942,
+  0.72755855,
+  2.012396,
+  2.2910354,
+  2.4922752
+ ],
+ "end": [
+  0.29411942,
+  0.72755855,
+  2.012396,
+  2.2910354,
+  2.4922752,
+  3.142434
+ ]
+}

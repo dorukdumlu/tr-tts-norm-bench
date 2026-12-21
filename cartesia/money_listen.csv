@@ -1,0 +1,25 @@
+﻿file,text,heard (write what you hear),correct (y/n)
+m01_r1.wav,"Toplam tutar 249,90 lira.",iki yüz kırk dokuz virgül dokuz lira,n
+m01_r2.wav,"Toplam tutar 249,90 lira.",iki yüz kırk dokuz virgül dokuz lira,n
+m02_r1.wav,Toplam tutar 249.90 lira.,iki dört dokuz ... (rakam rakam),n
+m02_r2.wav,Toplam tutar 249.90 lira.,"iki dört dokuz, dokuz sıfır lira",n
+m03_r1.wav,"Toplam tutar ₺249,90.",toplam tutar lira iki yüz kırk dokuz virgül dokuz Türk lirası,n
+m03_r2.wav,"Toplam tutar ₺249,90.",toplam tutar lira iki yüz kırk dokuz virgül dokuz,n
+m04_r1.wav,"Toplam tutar 249,90 TL.",iki yüz kırk dokuz virgül dokuz T,n
+m04_r2.wav,"Toplam tutar 249,90 TL.",iki yüz kırk dokuz virgül dokuz (TL okunmuyor),n
+m05_r1.wav,"Toplam tutar 12,50 TL.",,y
+m05_r2.wav,"Toplam tutar 12,50 TL.",on iki virgül beş,n
+m06_r1.wav,"Toplam tutar 1.250,75 lira.","bin iki yüz elli, yedi beş",n
+m06_r2.wav,"Toplam tutar 1.250,75 lira.","bin iki yüz elli, yedi beş",n
+m07_r1.wav,"Toplam tutar 0,99 lira.","sıfır, dokuz dokuz lira",n
+m07_r2.wav,"Toplam tutar 0,99 lira.","sıfır, dokuz dokuz lira",n
+m08_r1.wav,"Paketin ağırlığı 3,5 kilo.",,y
+m08_r2.wav,"Paketin ağırlığı 3,5 kilo.",,y
+m09_r1.wav,"Faiz oranı %3,5 oldu.",,y
+m09_r2.wav,"Faiz oranı %3,5 oldu.",,y
+m10_r1.wav,Toplam tutar 249 lira 90 kuruş.,,y
+m10_r2.wav,Toplam tutar 249 lira 90 kuruş.,,y
+m11_r1.wav,Toplam tutar 249 lira.,,y
+m11_r2.wav,Toplam tutar 249 lira.,,y
+m12_r1.wav,Toplam tutar iki yüz kırk dokuz lira doksan kuruş.,,y
+m12_r2.wav,Toplam tutar iki yüz kırk dokuz lira doksan kuruş.,,y

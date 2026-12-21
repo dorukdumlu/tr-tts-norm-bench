@@ -1,0 +1,30 @@
+{
+ "text": "Lütfen hattan ayrılmayın, sizi bir temsilciye bağlıyorum.",
+ "words": [
+  "Lütfen",
+  "hattan",
+  "ayrılmayın,",
+  "sizi",
+  "bir",
+  "temsilciye",
+  "bağlıyorum."
+ ],
+ "start": [
+  0.2012396,
+  0.57275885,
+  0.86687833,
+  1.7801965,
+  2.074316,
+  2.2136357,
+  2.8483145
+ ],
+ "end": [
+  0.54179895,
+  0.86687833,
+  1.4705971,
+  2.074316,
+  2.2136357,
+  2.8483145,
+  3.3591535
+ ]
+}

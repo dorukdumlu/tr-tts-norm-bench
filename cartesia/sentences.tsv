@@ -1,0 +1,41 @@
+id	tag	text
+s01	plain	Yarın sabah erkenden yola çıkmamız gerekiyor.
+s02	plain	Bu akşam annemlere yemeğe gideceğiz.
+s03	plain	Kargonuz bugün öğleden sonra teslim edilecek.
+s04	plain	Lütfen hattan ayrılmayın, sizi bir temsilciye bağlıyorum.
+s05	plain	Hesabınızda son bir ayda üç işlem görünüyor.
+s06	long-word	Bu belgeleri çalıştırılamayacaklarından dolayı geri gönderdik.
+s07	long-word	Afyonkarahisarlılaştıramadıklarımızdan mısınız diye sordu.
+s08	long-word	Gözlemlenebilirliğin artırılması için yeni bir panel kurduk.
+s09	long-word	Sorumluluklarınızı yerine getirebildiğinizi düşünüyorum.
+s10	long-word	Kullanıcılarımızın çoğu güncellemeleri ertelemeyi tercih ediyor.
+s11	apostrophe	İstanbul'a cuma günü varacağız.
+s12	apostrophe	Ankara'dan gelen tren yarım saat gecikti.
+s13	apostrophe	Ayşe'nin dosyasını Mehmet'e ilettim.
+s14	apostrophe	Türkiye'de bu hizmet henüz yok.
+s15	apostrophe	Google'ın yeni modeli dün çıktı.
+s16	dotted-i	İzmir'deki ofis İkinci Cadde üzerinde.
+s17	dotted-i	Işıklar yanınca ılık bir rüzgâr esti.
+s18	dotted-i	İnsanlar ilk başta itiraz etti.
+s19	number	Toplantı 14:30'da başlayacak.
+s20	number	Siparişinizin tutarı 249,90 lira.
+s21	number	Takım bu sezon 3. Lig'e düştü.
+s22	number	Randevunuz 12 Mart 2027 tarihinde.
+s23	number	Lütfen 0532 123 45 67 numarasını arayın.
+s24	number	Fiyatlar yüzde 15 arttı, yani %15 daha pahalı.
+s25	number	Bu yıl 1.250 başvuru aldık.
+s26	abbrev	Dr. Yılmaz sizi bekliyor.
+s27	abbrev	TBMM bugün toplanmayacak.
+s28	abbrev	Paketiniz PTT şubesinde bekliyor.
+s29	abbrev	Prof. Dr. Kaya derse girmedi.
+s30	question	Siparişinizi iptal etmek istiyor musunuz?
+s31	question	Bunu daha önce denediniz mi?
+s32	question	Yarın gelebilir misin, yoksa cuma mı daha iyi?
+s33	question	Adresiniz hâlâ aynı mı?
+s34	short	Evet.
+s35	short	Tamam, anladım.
+s36	short	Hayır, teşekkürler.
+s37	short	Bir dakika lütfen.
+s38	mixed	E-posta adresinizi ali at örnek nokta com olarak kaydettim.
+s39	mixed	WhatsApp üzerinden kısa bir mesaj gönderdim.
+s40	mixed	Uygulamayı App Store'dan indirebilirsiniz.
