@@ -7,6 +7,7 @@ A file is named <voice>__<asr>.json. A line counts when its number, month and un
 (bench/score.py); digits left in a transcript are expanded first (heard_right). "agree" counts lines every ASR of the same voice gets wrong: when they all fail, the audio itself is
 the likely cause, not the ASR.
 """
+import itertools
 import json
 import os
 import re
@@ -37,10 +38,29 @@ def heard_right(text, readings):
     if not re.search(r"\d", text):
         return judge(text, readings)["numbers"]
     text = re.sub(r"(\d),(\d)", r"\1 virgül \2", text)  # "1,5 dakika"
+    text = re.sub(r"(\d+)['’]([a-zçğıöşü]+)", lambda m: spell_number(int(m.group(1))) + m.group(2), text)  # "5'inde"
     text = re.sub(r"(\d+)\.(?=\s+[a-zçğıöşü])", lambda m: f" {ordinal(int(m.group(1)))} ", text)  # "12. katında"
-    one_by_one = re.sub(r"\d", lambda m: f" {DIGIT[int(m.group(0))]} ", text)
-    as_numbers = re.sub(r"\d+", lambda m: f" {spell_number(int(m.group(0)))} ", text)
-    return judge(one_by_one, readings)["numbers"] or judge(as_numbers, readings)["numbers"]
+    # each digit run may be read one by one ("0718"), as a number ("2450"), or zeros then a number ("0532" ->
+    # sıfır beş yüz otuz iki); runs are expanded independently, and any combination may match
+    runs = re.findall(r"\d+", text)
+    if len(runs) > 8:  # keep the search small; long digit strings are read one by one or as one number
+        one = re.sub(r"\d", lambda m: f" {DIGIT[int(m.group(0))]} ", text)
+        num = re.sub(r"\d+", lambda m: f" {spell_number(int(m.group(0)))} ", text)
+        return judge(one, readings)["numbers"] or judge(num, readings)["numbers"]
+
+    def options(run):
+        opts = {" ".join(DIGIT[int(c)] for c in run), spell_number(int(run))}
+        z = len(run) - len(run.lstrip("0"))
+        if 0 < z < len(run):
+            opts.add(" ".join(["sıfır"] * z + [spell_number(int(run[z:]))]))
+        return sorted(opts)
+
+    parts = re.split(r"\d+", text)
+    for combo in itertools.product(*[options(r) for r in runs]):
+        cand = parts[0] + "".join(f" {w} " + p for w, p in zip(combo, parts[1:]))
+        if judge(cand, readings)["numbers"]:
+            return True
+    return False
 
 
 items = OrderedDict()
