@@ -107,7 +107,7 @@ in any case. Which normalizer matters less than having one: the three are within
 on lines I wrote, where turkce-normalize also fixed failures I reported.
 
 Limits: one voice per provider except Google, one run per line, 67 lines. ElevenLabs normalization `"on"` was
-run on `eleven_flash_v2_5` only. The garbled ElevenLabs lines are what two ASRs wrote, not checked by ear.
+run on `eleven_flash_v2_5` only. The garbled ElevenLabs lines are what two ASRs wrote; I listened to two of them (`0718`, `1.000 TL`), and the audio itself is garbled.
 December 2026.
 
 ```bash
