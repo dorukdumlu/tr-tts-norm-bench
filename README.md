@@ -117,7 +117,10 @@ in any case. Which normalizer matters less than having one: the three are within
 on lines I wrote, and turkce-normalize includes fixes I contributed for failures on these lines.
 
 Limits: one voice per provider except Google and ElevenLabs Flash, one run per line, 67 lines. ElevenLabs normalization `"on"` was
-run on `eleven_flash_v2_5` only. The garbled ElevenLabs lines are what two ASRs wrote; I listened to two of them (`0718`, `1.000 TL`), and the audio itself is garbled.
+run on `eleven_flash_v2_5` only. The garbled ElevenLabs lines are what two ASRs wrote. To check the ASRs, I listened to 15 of the 44 Flash
+default misses, drawn with `random.seed(20261221)` (ids and what I heard: `results/tts_input/listen_el_default.json`). None had the right number (0 of 15, 95% interval 0–20%): 3 said
+a wrong number (`ctrl-02`, `dec-04`, `money-06`) and 12 were too garbled to make out one (`ctrl-07`, `ctrl-08`,
+`date-04`, `date-05`, `id-03`, `money-02`, `phone-02` to `phone-06`, `zero-01`).
 December 2026.
 
 ```bash

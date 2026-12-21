@@ -1,0 +1,54 @@
+{
+ "what": "15 random lines of the 44 that score_tts counts wrong for raw.el-flash-v2-5-daniel, listened to by Doruk on 2026-12-21 at 8 kHz before reading the ASR text. 'garbled': no number could be made out.",
+ "sample": "random.seed(20261221); random.sample([k for k,v in per_line['raw.el-flash-v2-5-daniel'].items() if not v[0]], 15)",
+ "verdicts": {
+  "ctrl-02": {
+   "verdict": "wrong",
+   "heard": "bir birki yüz elli kişi çalışıyor"
+  },
+  "ctrl-07": {
+   "verdict": "garbled"
+  },
+  "ctrl-08": {
+   "verdict": "garbled"
+  },
+  "date-04": {
+   "verdict": "garbled"
+  },
+  "date-05": {
+   "verdict": "garbled"
+  },
+  "dec-04": {
+   "verdict": "wrong",
+   "heard": "on beş yüzdede arttı"
+  },
+  "id-03": {
+   "verdict": "garbled"
+  },
+  "money-02": {
+   "verdict": "garbled"
+  },
+  "money-06": {
+   "verdict": "wrong",
+   "heard": "sıfır elli tl"
+  },
+  "phone-02": {
+   "verdict": "garbled"
+  },
+  "phone-03": {
+   "verdict": "garbled"
+  },
+  "phone-04": {
+   "verdict": "garbled"
+  },
+  "phone-05": {
+   "verdict": "garbled"
+  },
+  "phone-06": {
+   "verdict": "garbled"
+  },
+  "zero-01": {
+   "verdict": "garbled"
+  }
+ }
+}
