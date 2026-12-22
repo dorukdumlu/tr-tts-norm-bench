@@ -1,0 +1,12 @@
+{
+ "v-code": "Doğrulama kodunuz beş bin sekiz yüz yirmi altıncı.",
+ "v-count": "Toplam taksit sayısı on ikinci.",
+ "v-ellipsis": "Kalan borcunuz, bin iki yüz elli.",
+ "v-excl": "Kalan borcunuz bin iki yüz elli.",
+ "v-lira": "Kalan borcunuz bin iki yüz elli lira.",
+ "v-space": "Kalan borcunuz, bin iki yüz elli.",
+ "v-suffix": "Kalan borcunuz bin iki yüz ellidir.",
+ "v-tl-dec": "Kalan borcunuz bin iki yüz elli TL, yetmiş beş kuruş.",
+ "v-tl-sep": "Kalan borcunuz 1250 TL.",
+ "v-tl": "Kalan borcunuz bin iki yüz elli TL."
+}

@@ -100,6 +100,27 @@ does not accept it; it was not sent to `eleven_v3`).
 
   An LLM's reply ends a sentence with a period, often right after an amount. Google also drops `₺` before or after
   a number, and reads `20261114` as "yirmi milyon…".
+
+  I reported this to Google. Support suggested Gemini-TTS, SSML, or a normalization step. I tried each on the same
+  20 sentences, transcribed by Whisper large-v3-turbo (`asr/probe_period_alt.py`,
+  `results/tts_input/period_alt/`; the inputs and prompts of each run are in `inputs/`). Without the period no run
+  gave an ordinal (0 of 340 readings across both ASRs).
+
+  | engine, input | ordinal |
+  |---|---|
+  | Chirp 3: HD Kore, `streaming_synthesize` (period in the same chunk or a separate one) | 19/20 |
+  | gemini-2.5-flash-tts Kore, 3 runs / Charon / gemini-2.5-pro-tts Kore | 60/60 / 20/20 / 18/20 |
+  | gemini-2.5-flash-tts Kore with a style prompt asking for cardinals: English, 3 runs / Turkish | 48/60 / 8/20 |
+  | SSML `say-as cardinal` on Standard-A, WaveNet-E, Chirp 3: HD Kore | 0/60 |
+
+  With a prompt, Gemini-TTS sometimes speaks the prompt after the sentence (5 of 60 English, 2 of 20 Turkish; the
+  files run 12 to 16 s instead of about 3 s), and one Turkish-prompt reading of `Asgari ödeme tutarı 742` went on
+  listing other amounts for 15 s. I listened to both of those, and to `Toplam taksit sayısı 12.` on WaveNet-E ("on ikinci"); the transcripts match what is said. The three English-prompt runs disagreed on 8 of 20 sentences. Anything after the
+  number avoids the ordinal on WaveNet-E, streaming Chirp 3: HD and Gemini-TTS: a unit (`1250 TL.`), a suffix
+  (`1250'dir.`), `!`, `…`, or a space before the period. Counts and codes have no unit to add, and
+  `Toplam taksit sayısı 12.` and `Doğrulama kodunuz 5826.` stay ordinals on all three. Whisper writes some readings
+  as digits ("1250."), which in Turkish spelling is itself an ordinal; the score counts those as unknown, not as
+  right.
 - **Cartesia** reads amounts digit by digit (`2450.75 TL` as "iki dört beş sıfır yedi beş"),
   says `15%` as "on beş yüzde", reads `14.45'te` as "bir dört dört beş", and skipped a digit of
   `0850 222 23 35`.

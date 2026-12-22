@@ -1,0 +1,32 @@
+{
+ "prompt": null,
+ "split_period": false,
+ "voice": "tr-TR-Chirp3-HD-Kore",
+ "model": "gemini-2.5-flash-tts",
+ "inputs": {
+  "dot-01": "<speak>Kalan borcunuz <say-as interpret-as=\"cardinal\">1250</say-as>.</speak>",
+  "dot-02": "<speak>Bu ayki ekstre tutarınız <say-as interpret-as=\"cardinal\">3480</say-as>.</speak>",
+  "dot-03": "<speak>Kart limitiniz <say-as interpret-as=\"cardinal\">15000</say-as>.</speak>",
+  "dot-04": "<speak>Asgari ödeme tutarı <say-as interpret-as=\"cardinal\">742</say-as>.</speak>",
+  "dot-05": "<speak>İade edilen tutar <say-as interpret-as=\"cardinal\">99</say-as>.</speak>",
+  "dot-06": "<speak>Hesabınızdaki bakiye <say-as interpret-as=\"cardinal\">26310</say-as>.</speak>",
+  "dot-07": "<speak>Gecikme faizi tutarı <say-as interpret-as=\"cardinal\">58</say-as>.</speak>",
+  "dot-08": "<speak>Toplam taksit sayısı <say-as interpret-as=\"cardinal\">12</say-as>.</speak>",
+  "dot-09": "<speak>Kalan taksit sayısı <say-as interpret-as=\"cardinal\">7</say-as>.</speak>",
+  "dot-10": "<speak>Poliçe primi <say-as interpret-as=\"cardinal\">4200</say-as>.</speak>",
+  "dot-11": "<speak>Hasar dosyanızdaki ödeme <say-as interpret-as=\"cardinal\">18750</say-as>.</speak>",
+  "dot-12": "<speak>Puan bakiyeniz <say-as interpret-as=\"cardinal\">640</say-as>.</speak>",
+  "dot-13": "<speak>Bekleyen işlem sayısı <say-as interpret-as=\"cardinal\">3</say-as>.</speak>",
+  "dot-14": "<speak>Müşteri numaranızın son dört hanesi <say-as interpret-as=\"cardinal\">4821</say-as>.</speak>",
+  "dot-15": "<speak>Şube kodunuz <say-as interpret-as=\"cardinal\">312</say-as>.</speak>",
+  "dot-16": "<speak>Doğrulama kodunuz <say-as interpret-as=\"cardinal\">5826</say-as>.</speak>",
+  "dot-17": "<speak>Sıradaki müşteri sayısı <say-as interpret-as=\"cardinal\">4</say-as>.</speak>",
+  "dot-18": "<speak>Bu ay yapılan ödeme <say-as interpret-as=\"cardinal\">2100</say-as>.</speak>",
+  "dot-19": "<speak>Faiz tutarı <say-as interpret-as=\"cardinal\">365</say-as>.</speak>",
+  "dot-20": "<speak>Kartınızla yapılan harcama <say-as interpret-as=\"cardinal\">1999</say-as>.</speak>",
+  "time-dot": "<speak>Sizi saat 14.45'te arayacağız.</speak>",
+  "lira-sign": "<speak>Hesabınıza ₺250 iade yapıldı.</speak>",
+  "ord-03": "<speak>Taksit sayısı 3.</speak>",
+  "ord-real": "<speak>Bu sizin 3. taksitiniz.</speak>"
+ }
+}

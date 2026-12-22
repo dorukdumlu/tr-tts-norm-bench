@@ -1,0 +1,18 @@
+{
+ "prompt": null,
+ "split_period": false,
+ "voice": "tr-TR-Chirp3-HD-Kore",
+ "model": "gemini-2.5-flash-tts",
+ "inputs": {
+  "v-tl": "Kalan borcunuz 1250 TL.",
+  "v-tl-sep": "Kalan borcunuz 1.250 TL.",
+  "v-tl-dec": "Kalan borcunuz 1.250,75 TL.",
+  "v-lira": "Kalan borcunuz 1250 lira.",
+  "v-suffix": "Kalan borcunuz 1250'dir.",
+  "v-excl": "Kalan borcunuz 1250!",
+  "v-ellipsis": "Kalan borcunuz 1250…",
+  "v-space": "Kalan borcunuz 1250 .",
+  "v-count": "Toplam taksit sayısı 12.",
+  "v-code": "Doğrulama kodunuz 5826."
+ }
+}
