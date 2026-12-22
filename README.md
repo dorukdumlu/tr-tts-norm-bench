@@ -139,6 +139,20 @@ What to do: put a normalizer in front of any of these, and on ElevenLabs set `ap
 in any case. Which normalizer matters less than having one: the three are within two lines of each other here,
 on lines I wrote, and turkce-normalize includes fixes I contributed for failures on these lines.
 
+What `"on"` costs on ElevenLabs Flash v2.5, in time to the first audio byte (`asr/latency_elevenlabs.py`, five lines
+with numbers and five without, HTTP on a kept-alive connection and WebSocket with the connection already open):
+
+| API | lines | `auto`, median ms | `"on"`, median ms | median extra, same line and round (95%) | pairs |
+|---|---|---|---|---|---|
+| HTTP `/stream` | numbers | 202 | 266 | +59 (47 to 76) | 50 |
+| HTTP `/stream` | no numbers | 196 | 216 | +18 (10 to 26) | 50 |
+| WebSocket `/stream-input` | numbers | 326 | 360 | +42 (5 to 61) | 40 |
+| WebSocket `/stream-input` | no numbers | 284 | 305 | +22 (6 to 37) | 40 |
+
+One voice, one machine, one evening (2026-12-22), one request at a time. The intervals are bootstrap, over those
+pairs only. The totals depend on the network; the extra should depend on it less. Whether the audio was right was
+not checked in this run.
+
 Limits: one voice per provider except Google and ElevenLabs Flash, one run per line, 67 lines. ElevenLabs normalization `"on"` was
 run on `eleven_flash_v2_5` only. The garbled ElevenLabs lines are what two ASRs wrote. To check the ASRs, I listened to 15 of the 44 Flash
 default misses, drawn with `random.seed(20261221)` (ids and what I heard: `results/tts_input/listen_el_default.json`). None had the right number (0 of 15, 95% interval 0–20%): 3 said
@@ -158,6 +172,8 @@ python asr/probe_period.py --voice tr-TR-Standard-A --out audio/period/google-st
 python asr/transcribe.py balbal --audio audio/period/google-standard-a --out results/tts_input/period/google-standard-a__balbal-v2.json
 python asr/transcribe.py whisper --model large-v3-turbo --compute-type float32 --audio audio/period/google-standard-a --out results/tts_input/period/google-standard-a__whisper-large-v3-turbo.json
 python asr/probe_period.py --score results/tts_input/period/*.json
+python asr/latency_elevenlabs.py --api http --rounds 10 --out results/latency/elevenlabs-http.json   # and --api ws --rounds 8
+python asr/latency_elevenlabs.py --score results/latency/*.json
 python -m pytest tests   # the scoring rules
 ```
 
