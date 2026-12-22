@@ -94,9 +94,11 @@ does not accept it; it was not sent to `eleven_v3`).
   | `Hesabınıza ₺250 iade yapıldı.` | iki yüz elli iade yapıldı (no currency) |
 
   The rate, on 20 sentences ending in an amount, a count or a code, each sent with and without the period to the
-  four Google voices and transcribed by balbal-v2 (`asr/probe_period.py`, `results/tts_input/period/`): with the
-  period, 77 of 80 readings come back as ordinals; without it, 0 of 80. The 3 others are the same sentence
-  (`3480.`), heard as "seksen iki" on three voices.
+  four Google voices (`asr/probe_period.py`, `results/tts_input/period/`): with the period, balbal-v2 and Whisper
+  large-v3-turbo each hear 77 of 80 readings as ordinals, and every one of the 80 is heard as an ordinal by at
+  least one of them (74 by both). Without it, neither hears any (0 of 80). balbal-v2's 3 others are the same
+  sentence (`3480.`), written as "seksen iki" where Whisper has "sekseninci"; Whisper's 3 are readings it wrote in
+  digits ("4821."), which do not say what was heard.
 
   An LLM's reply ends a sentence with a period, often right after an amount. Google also drops `₺` before or after
   a number, and reads `20261114` as "yirmi milyon…".
@@ -104,7 +106,7 @@ does not accept it; it was not sent to `eleven_v3`).
   I reported this to Google. Support suggested Gemini-TTS, SSML, or a normalization step. I tried each on the same
   20 sentences, transcribed by Whisper large-v3-turbo (`asr/probe_period_alt.py`,
   `results/tts_input/period_alt/`; the inputs and prompts of each run are in `inputs/`). Without the period no run
-  gave an ordinal (0 of 340 readings across both ASRs).
+  gave an ordinal (0 of 380 readings across both ASRs).
 
   | engine, input | ordinal |
   |---|---|
@@ -154,8 +156,13 @@ python asr/transcribe.py whisper --model large-v3-turbo --audio audio/raw/google
 python asr/score_tts.py results/tts_input/asr
 python asr/probe_period.py --voice tr-TR-Standard-A --out audio/period/google-standard-a
 python asr/transcribe.py balbal --audio audio/period/google-standard-a --out results/tts_input/period/google-standard-a__balbal-v2.json
+python asr/transcribe.py whisper --model large-v3-turbo --compute-type float32 --audio audio/period/google-standard-a --out results/tts_input/period/google-standard-a__whisper-large-v3-turbo.json
 python asr/probe_period.py --score results/tts_input/period/*.json
+python -m pytest tests   # the scoring rules
 ```
+
+Each synth script writes a `manifest.json` (settings and inputs) next to the WAVs. It continues an interrupted
+folder only when they match, and stops otherwise.
 
 ## The other direction: does an ASR hear the numbers on a phone line?
 

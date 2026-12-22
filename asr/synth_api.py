@@ -17,6 +17,7 @@ import numpy as np
 import requests
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from manifest import claim  # noqa: E402
 from synth_input import PHONE_SR, inputs  # noqa: E402
 
 SR = 16000
@@ -61,8 +62,8 @@ def main():
     load_dotenv(args.keys)
     engine, model, voice = args.engine.split(":")
     call = {"elevenlabs": elevenlabs, "cartesia": cartesia}[engine]
-    os.makedirs(args.out, exist_ok=True)
     texts = inputs(args.source)
+    claim(args.out, {"engine": args.engine, "el_normalization": args.el_normalization}, texts)
     with open(os.path.join(args.out, "inputs.json"), "w", encoding="utf-8") as f:
         json.dump(texts, f, ensure_ascii=False, indent=1)
     for key, text in texts.items():

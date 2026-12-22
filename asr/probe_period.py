@@ -13,6 +13,10 @@ import json
 import os
 import re
 import sys
+from collections import defaultdict
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from manifest import claim  # noqa: E402
 
 SENTENCES = [
     "Kalan borcunuz 1250", "Bu ayki ekstre tutarınız 3480", "Kart limitiniz 15000",
@@ -34,11 +38,11 @@ def synth(voice, out):
     client = tts.TextToSpeechClient()
     cfg = tts.AudioConfig(audio_encoding=tts.AudioEncoding.LINEAR16, sample_rate_hertz=24000)
     sel = tts.VoiceSelectionParams(language_code="tr-TR", name=voice)
-    os.makedirs(out, exist_ok=True)
     texts = {}
     for i, s in enumerate(SENTENCES, 1):
         texts[f"dot-{i:02d}"] = s + "."
         texts[f"nodot-{i:02d}"] = s
+    claim(out, {"engine": "google", "voice": voice}, texts)
     with open(os.path.join(out, "inputs.json"), "w", encoding="utf-8") as f:
         json.dump(texts, f, ensure_ascii=False, indent=1)
     for k, t in texts.items():
@@ -50,12 +54,24 @@ def synth(voice, out):
 
 
 def score(paths):
+    """Per file, then over all voices: readings that any ASR, and every ASR, heard as an ordinal."""
+    votes = {"dot": defaultdict(list), "nodot": defaultdict(list)}  # kind -> (voice, id) -> one bool per ASR
     for p in paths:
-        heard = json.load(open(p, encoding="utf-8"))
+        with open(p, encoding="utf-8") as f:
+            heard = json.load(f)
+        voice = os.path.basename(p).split("__")[0]
         for kind in ("dot", "nodot"):
             keys = [k for k in heard if k.startswith(kind + "-")]
             ords = [k for k in keys if ORDINAL.search(heard[k])]
-            print(f"{os.path.basename(p)}  {kind:5}  ordinal {len(ords)}/{len(keys)}  {' '.join(ords)}")
+            # "1250." in Turkish spelling is itself an ordinal, so digits before a period do not say what was heard
+            digits = [k for k in keys if k not in ords and re.search(r"\d\.", heard[k])]
+            print(f"{os.path.basename(p)}  {kind:5}  ordinal {len(ords)}/{len(keys)}, digits (unknown) {len(digits)}"
+                  f"  not ordinal: {' '.join(k for k in keys if k not in ords) if kind == 'dot' else '-'}")
+            for k in keys:
+                votes[kind][(voice, k)].append(k in ords)
+    for kind, by in votes.items():
+        print(f"all voices  {kind:5}  any ASR {sum(map(any, by.values()))}/{len(by)}, "
+              f"every ASR {sum(map(all, by.values()))}/{len(by)}")
 
 
 if __name__ == "__main__":

@@ -25,6 +25,7 @@ import sys
 from xml.sax.saxutils import escape
 
 sys.path.insert(0, os.path.dirname(__file__))
+from manifest import claim  # noqa: E402
 from probe_period import ORDINAL, SENTENCES  # noqa: E402
 
 EXTRA = {
@@ -81,8 +82,9 @@ def synth(a):
             audio_encoding=tts.AudioEncoding.PCM, sample_rate_hertz=24000))
     else:
         sel = tts.VoiceSelectionParams(language_code="tr-TR", name=a.voice)
-    os.makedirs(a.out, exist_ok=True)
     inputs = texts(a.engine, a.set)
+    claim(a.out, {"engine": a.engine, "voice": a.voice, "model": a.model if a.engine == "gemini" else None,
+                  "prompt": a.prompt, "split_period": a.split_period}, inputs)
     with open(os.path.join(a.out, "inputs.json"), "w", encoding="utf-8") as f:
         json.dump({"prompt": a.prompt, "split_period": a.split_period, "voice": a.voice, "model": a.model,
                    "inputs": inputs}, f, ensure_ascii=False, indent=1)

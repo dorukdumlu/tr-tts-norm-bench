@@ -10,6 +10,10 @@ import argparse
 import io
 import json
 import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from manifest import claim  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(os.path.dirname(HERE), "data", "tr_customer_lines.jsonl")
@@ -29,9 +33,9 @@ def main():
     client = tts.TextToSpeechClient()
     voice = tts.VoiceSelectionParams(language_code="tr-TR", name=args.voice)
     config = tts.AudioConfig(audio_encoding=tts.AudioEncoding.LINEAR16, sample_rate_hertz=24000)
-    os.makedirs(args.out, exist_ok=True)
     with open(DATA, encoding="utf-8") as f:
         items = [json.loads(line) for line in f if line.strip()]
+    claim(args.out, {"engine": "google", "voice": args.voice}, {it["id"]: it["spoken"][0] for it in items})
     for item in items:
         path = os.path.join(args.out, item["id"] + ".wav")
         if os.path.exists(path):

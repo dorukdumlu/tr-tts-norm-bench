@@ -71,27 +71,33 @@ with open(os.path.join(ROOT, "data", "tr_customer_lines.jsonl"), encoding="utf-8
             items[it["id"]] = it
 cats = list(OrderedDict.fromkeys(it["cat"] for it in items.values()))
 
-runs = {}
-for path in sys.argv[1:]:
-    voice, asr = os.path.splitext(os.path.basename(path))[0].split("__")
-    with open(path, encoding="utf-8") as f:
-        heard = json.load(f)
-    runs[(voice, asr)] = {k: heard_right(heard[k], items[k]["spoken"]) for k in items}
 
-print("| voice | ASR | numbers heard right | " + " | ".join(cats) + " |")
-print("|" + "---|" * (3 + len(cats)))
-for (voice, asr), ok in runs.items():
-    per = defaultdict(lambda: [0, 0])
-    for k, v in ok.items():
-        per[items[k]["cat"]][0] += v
-        per[items[k]["cat"]][1] += 1
-    cells = " | ".join(f"{per[c][0]}/{per[c][1]}" for c in cats)
-    print(f"| {voice} | {asr} | {sum(ok.values())}/{len(ok)} | {cells} |")
+def main(paths):
+    runs = {}
+    for path in paths:
+        voice, asr = os.path.splitext(os.path.basename(path))[0].split("__")
+        with open(path, encoding="utf-8") as f:
+            heard = json.load(f)
+        runs[(voice, asr)] = {k: heard_right(heard[k], items[k]["spoken"]) for k in items}
 
-by_voice = defaultdict(list)
-for (voice, asr), ok in runs.items():
-    by_voice[voice].append(ok)
-for voice, oks in by_voice.items():
-    if len(oks) > 1:
-        all_fail = [k for k in items if not any(ok[k] for ok in oks)]
-        print(f"\n{voice}: every ASR wrong on {len(all_fail)} lines: {', '.join(all_fail)}")
+    print("| voice | ASR | numbers heard right | " + " | ".join(cats) + " |")
+    print("|" + "---|" * (3 + len(cats)))
+    for (voice, asr), ok in runs.items():
+        per = defaultdict(lambda: [0, 0])
+        for k, v in ok.items():
+            per[items[k]["cat"]][0] += v
+            per[items[k]["cat"]][1] += 1
+        cells = " | ".join(f"{per[c][0]}/{per[c][1]}" for c in cats)
+        print(f"| {voice} | {asr} | {sum(ok.values())}/{len(ok)} | {cells} |")
+
+    by_voice = defaultdict(list)
+    for (voice, asr), ok in runs.items():
+        by_voice[voice].append(ok)
+    for voice, oks in by_voice.items():
+        if len(oks) > 1:
+            all_fail = [k for k in items if not any(ok[k] for ok in oks)]
+            print(f"\n{voice}: every ASR wrong on {len(all_fail)} lines: {', '.join(all_fail)}")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

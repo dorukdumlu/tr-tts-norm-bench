@@ -12,6 +12,7 @@ import sys
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from manifest import claim  # noqa: E402
 from synth_input import PHONE_SR, inputs  # noqa: E402
 
 
@@ -27,8 +28,8 @@ def main():
     from piper import PiperVoice
 
     voice = PiperVoice.load(args.model)
-    os.makedirs(args.out, exist_ok=True)
     texts = inputs(args.source)
+    claim(args.out, {"engine": "piper", "model": os.path.basename(args.model)}, texts)
     with open(os.path.join(args.out, "inputs.json"), "w", encoding="utf-8") as f:
         json.dump(texts, f, ensure_ascii=False, indent=1)
     for key, text in texts.items():
